@@ -31496,6 +31496,42 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1150-01-01-moreska",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-11-29T14:14:56.499Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Moreška",
+        "en": "Moreška",
+        "de": "Moreška",
+        "it": "Moreška",
+        "sl": "Moreška",
+        "fr": "Moreška",
+        "date": "1150-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1150-01-01-moreska"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The date '1150-01-01' is listed as the date of the event, but the text mentions that the first recorded performance of Moreška was in 1150 in Lleida, Spain, not that the event itself started on that date. The event's start date is actually mentioned as 1666, when it was performed on the island of Korčula. This discrepancy suggests that the extracted date may be incorrect.",
+        "The title 'Moreška' is listed, but the text actually uses the title 'Moreška Korčula - Sword Dance' in the initial section. This could indicate that the title extraction was incomplete or inaccurate.",
+        "The venue 'Korčula' is listed, but the text also mentions the specific location 'Knežev prolaz 1, 20260 Korčula, Hrvatska' in the footer. This suggests that the extracted venue may be incomplete or inaccurate.",
+        "The category 'folklore' is listed, but the text actually describes the event as a 'sword dance' and mentions the preservation of a traditional Croatian folk dance. This could indicate that the category extraction was incomplete or inaccurate."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

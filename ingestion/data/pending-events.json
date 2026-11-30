@@ -31532,6 +31532,43 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-korcula-racisce-2027-08-18-concert-queen-sensation",
+      "sourceId": "visit-korcula-racisce",
+      "sourceUrl": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+      "discoveredAt": "2026-11-30T17:03:25.725Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Koncert Kraljica Sensacija",
+        "en": "Concert Queen Sensation",
+        "de": "Konzert Königin Sensation",
+        "it": "Concerto Regina Sensazione",
+        "sl": "Koncert Kraljica Sensacija",
+        "fr": "Concert Reine Sensation",
+        "date": "2027-08-18",
+        "town": "racisce",
+        "venue": "Korčula",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-korcula-racisce-2027-08-18-concert-queen-sensation"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "Although the extracted title is 'Concert Queen Sensation', the source page text actually uses the phrase 'Concert Queen Sensation' as a standalone event title, which is not necessarily the same as the title of the event on the page. The page does not explicitly state that 'Koncert Kraljica Sensacija' is the title in the Croatian language. Therefore, it is unclear whether the title was accurately translated or if it is a direct copy from the source page.",
+        "Although the extracted date is '2027-08-18', the source page text does not explicitly state that the event 'Concert Queen Sensation' will occur on this date. However, it is mentioned as an event in August, but the exact date is not specified until the event is selected. The extracted date is likely correct, but it was not directly extracted from the source page text.",
+        "Although the extracted venue is 'Korčula', the source page text does not explicitly state that the event 'Concert Queen Sensation' will occur in Korčula. However, it is mentioned as an event in the section 'Events in August' which lists events in Račišće. The extracted venue is likely correct, but it was not directly extracted from the source page text.",
+        "Although the extracted category is 'kids', the source page text does not explicitly state that the event 'Concert Queen Sensation' is a children's event. The category is likely incorrect, as the event is actually listed in the 'Other events' section, which includes various types of events.",
+        "Although the extracted town is 'racisce', the source page text does not explicitly state that the event 'Concert Queen Sensation' will occur in Račišće. However, it is mentioned as an event in the section 'Events in August' which lists events in Račišće. The extracted town is likely correct, but it was not directly extracted from the source page text."
+      ],
+      "blockingReasons": [
+        "source-override-always-review"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

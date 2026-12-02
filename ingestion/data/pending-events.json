@@ -31569,6 +31569,156 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-korcula-racisce-2027-03-21-vela-setemana-holy-week",
+      "sourceId": "visit-korcula-racisce",
+      "sourceUrl": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+      "discoveredAt": "2026-12-02T00:10:33.401Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Vela setemana (Holy Week)",
+        "en": "Holy Week",
+        "de": "Heilige Woche",
+        "it": "Settimana Santa",
+        "sl": "Svetno veko",
+        "fr": "Semaine sainte",
+        "date": "2027-03-21",
+        "endDate": "2027-03-29",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "kids",
+          "folklore"
+        ],
+        "source": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-korcula-racisce-2027-03-21-vela-setemana-holy-week"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The candidate's date '2027-03-21' does not match the start date '21.03.2027' listed in the source page's events section, which suggests the correct date might be '21.03.2027' rather than '2027-03-21'.",
+        "The candidate's 'endDate' field is set to '2027-03-29', but the source page lists 'Vela setemana (Holy Week)' as occurring from '21.03.2027 - 29.03.2027', which is inconsistent with the candidate's 'endDate'.",
+        "The candidate's 'title_hr' field is set to 'Vela setemana (Holy Week)', but the source page lists the event as 'Vela setemana (Holy Week)' in both English and Croatian, suggesting that 'Vela setemana (Holy Week)' might be the correct title rather than 'Holy Week'."
+      ],
+      "blockingReasons": [
+        "source-override-always-review"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-11-27-advent-in-lumbarda",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-02T00:10:33.401Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Advent u Lumbardi",
+        "en": "Advent in Lumbarda",
+        "de": "Der Advent in Lumbardia",
+        "it": "L'Avvento in Lumbardia",
+        "sl": "Advent v Lumbardiji",
+        "fr": "L'Advent en Lumbardie",
+        "date": "2026-11-27",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-11-27-advent-in-lumbarda"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The extracted candidate's title field contains 'Advent u Lumbardi' and 'Advent in Lumbardi', which are both present in the source page text. However, the source page text has a heading 'Advent' with a subheading 'Advent u Lumbardi' (which translates to 'Advent in Lumbarda') on the same line, suggesting that 'Advent in Lumbarda' might be a more accurate translation of the event title. The candidate's title field could be improved to reflect this.",
+        "The extracted candidate's date field states '2026-11-27', which is present in the source page text. However, the source page text also mentions 'Privatni iznajmljivači' (Private renters) and 'Online edukacija za iznajmljivače' (Online education for renters) with dates '27. studenoga 2026.' and '27. listopada 2026.' respectively. This could suggest that the date '2026-11-27' might be for a different event, and the candidate's date field could be improved to reflect this.",
+        "The extracted candidate's category field states 'kids', which is not explicitly mentioned in the source page text. However, the source page text does mention 'Lumbarajske užance' (Lumbarajske activities) which could imply that the event is for families or children. The candidate's category field could be improved to reflect this.",
+        "The extracted candidate's venue field states 'Lumbarda', which is present in the source page text. However, the source page text also mentions 'Prvi žal bb, 20263 Lumbarda' as the address of the Turistička zajednica Općine Lumbarda (Tourist Board of Lumbarda). This could suggest that the venue field could be improved to include the full address or at least the correct postal code.",
+        "The extracted candidate's town field states 'lumbarda', which is present in the source page text. However, the source page text also mentions '20263 Lumbarda' as the postal code, which could suggest that the town field could be improved to include the correct postal code or at least the correct spelling of the town name.",
+        "The extracted candidate's category field states 'kids', which is not explicitly mentioned in the source page text. However, the source page text does mention 'Lumbarajske užance' (Lumbarajske activities) which could imply that the event is for families or children. The candidate's category field could be improved to reflect this.",
+        "The extracted candidate's fields do not contain any obvious errors or inconsistencies. However, the source page text does contain a lot of information about the tourist board and the town of Lumbarda, which could suggest that the candidate's fields could be improved to include more context or information about the event."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "duplicate-id"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-06-01-kroz-stoljeca",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-02T00:10:33.401Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Kroz stoljeća",
+        "en": "Kroz stoljeća",
+        "de": "Durch die Jahrhunderte",
+        "it": "Per secoli",
+        "sl": "Skoz stoletja",
+        "fr": "Au fil des siècles",
+        "date": "2026-06-01",
+        "time": "Povijesni pregled",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-06-01-kroz-stoljeca"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field 'Kroz stoljeća' is correct, but it seems like it was duplicated in the title field for both Croatian and English languages. The source page text does have 'Kroz stoljeća' as a section title.",
+        "The date field '2026-06-01' seems to match with the 'Izvedbe sezone 2026' in the source page text, but there is no explicit mention of 'Povijesni pregled' being a specific event on that date.",
+        "The time field 'Povijesni pregled' seems to be a section title rather than an event time. There is no clear indication of what time the event takes place.",
+        "The venue field 'Korčula' is correct, but it's worth noting that the source page text has multiple mentions of Korčula as a location, including 'Korčula · od 1883.' and 'Korčula, Hrvatska'. It's not clear if this is the specific venue for the event.",
+        "The town field 'korcula' seems to match with the source page text, but it's worth noting that the source page text has the full name 'Korčula' rather than just 'korcula'.",
+        "The category field 'folklore' seems to match with the source page text, but it's worth noting that the source page text has multiple categories such as 'Moreška', 'Puhački orkestar', 'Klapa', and 'Zbor'. It's not clear if this is the specific category for the event."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-06-01-performances-are-moved-to",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/tickets",
+      "discoveredAt": "2026-12-02T00:10:33.401Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Izvedbe se sele u",
+        "en": "Performances are moved to",
+        "de": "Aufführungen werden ausgewählt",
+        "it": "Le rappresentazioni vengono selezionate",
+        "sl": "Izvedbe se izbirajo",
+        "fr": "Les représentations sont sélectionnées",
+        "date": "2026-06-01",
+        "town": "korcula",
+        "venue": "Centar za kulturu, Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/tickets",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-06-01-performances-are-moved-to"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "date",
+        "venue"
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

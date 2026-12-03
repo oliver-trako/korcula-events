@@ -31719,6 +31719,947 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-korcula-racisce-2027-06-30-half-new-year-s-eve",
+      "sourceId": "visit-korcula-racisce",
+      "sourceUrl": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Polu Nova Godina",
+        "en": "Half New Year’s Eve",
+        "de": "Halbneujahr",
+        "it": "Mezza Notte di Capodanno",
+        "sl": "Polnov letnice",
+        "fr": "Midi de Nouvel An",
+        "date": "2027-06-30",
+        "endDate": "2027-07-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-korcula-racisce-2027-06-30-half-new-year-s-eve"
+      },
+      "verifierConfidence": 0.7,
+      "verifierConcerns": [
+        "The extracted candidate's date and end date are close to each other, which suggests it might be a single-day event. However, the source page text lists it as '30.06.2027 - 01.07.2027', which indicates it spans two days. This discrepancy might be due to a formatting issue, but it's worth noting.",
+        "The extracted candidate's title is 'Half New Year’s Eve', which seems to match the source page text. However, the source page text has a slightly different wording, 'Half New Year’s Eve' is listed as 'Polu Nova Godina' in the Croatian section, and 'Half New Year’s Eve' in the English section. This might be due to the source page having multiple language sections, but it's worth noting.",
+        "The extracted candidate's venue is 'Korčula', which seems to match the source page text. However, the source page text also lists the address of the Tourist Board of the Town of Korčula, which might be a different location. This discrepancy might be due to the source page having multiple sections, but it's worth noting.",
+        "The extracted candidate's category is 'kids', which seems to be an assumption based on the title. However, the source page text does not explicitly mention 'kids' as a category for this event. This discrepancy might be due to the extracted candidate's interpretation, but it's worth noting.",
+        "The extracted candidate's town is 'korcula', which seems to match the source page text. However, the source page text also lists the town as 'Korčula' in the English section, and 'Korčula' in the Croatian section. This discrepancy might be due to the source page having multiple language sections, but it's worth noting."
+      ],
+      "blockingReasons": [
+        "source-override-always-review",
+        "verifier-confidence-below-threshold:0.7"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-06-01-blato-summer",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Ljetno Blato",
+        "en": "Blato Summer",
+        "de": "Sommer in Blato",
+        "it": "Estate a Blato",
+        "sl": "Poletje v Blatu",
+        "fr": "Été à Blato",
+        "date": "2026-06-01",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "kids",
+          "folklore"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-06-01-blato-summer"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The extracted title 'Blato Summer' doesn't seem to match the page's own title, which is 'Okusi i mirisi zavičaja – Blato Summer'. The source page uses the phrase 'Blato Summer' as part of a larger event title, suggesting that the extracted title might be a truncated version. I'm lowering confidence because the extracted title doesn't seem to match the page's own title exactly.",
+        "The extracted date '2026-06-01' appears to be a generic date, but it doesn't seem to be supported by the surrounding text. The source page lists several upcoming events, but none of them match the extracted date. I'm lowering confidence because the extracted date doesn't seem to be supported by the surrounding text.",
+        "The extracted category 'kids' and 'folklore' don't seem to match the page's own category. The source page lists several categories, including 'B2B', but neither 'kids' nor 'folklore' appear to be mentioned. I'm lowering confidence because the extracted categories don't seem to match the page's own categories.",
+        "The extracted venue 'Blato' is mentioned on the page, but it's not clear if it's the specific venue for the 'Blato Summer' event. The source page lists several locations, including 'Blato', but it's not clear if they're all referring to the same event. I'm lowering confidence because the extracted venue doesn't seem to be clearly supported by the surrounding text."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-09-01-blato-week",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Blatska nedjelja",
+        "en": "Blato week",
+        "de": "Blatwoche",
+        "it": "Settimana del fango",
+        "sl": "Blatska tedenska",
+        "fr": "Semaine de boue",
+        "date": "2026-09-01",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "kids",
+          "folklore"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-09-01-blato-week"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Blatska nedjelja' is translated as 'Blato week', which is consistent with the source page text. However, there is no direct evidence that this specific event is the 'Blato week' mentioned on the page, as the page lists multiple events. The source page text does mention 'Blato week' but it is unclear if this is the same event.",
+        "The date '2026-09-01' is mentioned in the extracted candidate, but it is not explicitly mentioned on the source page text. However, the source page does mention other events in 2026, so it is possible that this date is correct.",
+        "The venue 'Blato' is mentioned in the extracted candidate and is consistent with the source page text. However, the source page text does mention other locations in Blato, such as 'Trg Dr. Franje Tuđmana 4', which could be a more specific venue.",
+        "The category 'kids' and 'folklore' are mentioned in the extracted candidate, but they are not explicitly mentioned on the source page text. However, the source page text does mention 'Dalmatian folk singing', which could be related to the 'folklore' category."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-07-01-dalmatian-folk-singing",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Dalmatinsko narodno pjevanje",
+        "en": "Dalmatian folk singing",
+        "de": "Dalmatinische Volksmusik",
+        "it": "Canto popolare dalmata",
+        "sl": "Dalmatinsko ljudsko petje",
+        "fr": "Chant folklorique dalmate",
+        "date": "2026-07-01",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-07-01-dalmatian-folk-singing"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Dalmatian folk singing' appears to be a generic description of the event, rather than the actual title of the event. The source page lists several events with the title 'Dalmatian folk singing', but only one of them is explicitly stated as being on July 1st. This suggests that the title may be a generic description rather than a specific event title.",
+        "The date '2026-07-01' appears to be a single date, but the source page lists several events with the same title 'Dalmatian folk singing' on different dates. This suggests that the event may be a recurring event rather than a one-time event.",
+        "The venue 'Blato' appears to be a town rather than a specific venue. The source page lists several events that take place in Blato, but only one of them is explicitly stated as being held at the 'Blato Cultural center'. This suggests that the venue may be a generic description rather than a specific venue."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-02-01-carnival",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Karnaval",
+        "en": "Carnival",
+        "de": "Karneval",
+        "it": "Carnevale",
+        "sl": "Karnaval",
+        "fr": "Carême ou Carnaval",
+        "date": "2026-02-01",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "kids",
+          "folklore"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-02-01-carnival"
+      },
+      "verifierConfidence": 0.4,
+      "verifierConcerns": [
+        "The date '2026-02-01' seems to be incorrect. The page lists several events happening in December 2026, and the date of the Carnival event is not explicitly stated. However, the category 'kids' and the description 'Carnival' suggest that the event may be happening in February 2026, but this is not confirmed by the page text.",
+        "The title 'Carnival' is mentioned on the page, but it's not clear if it's referring to the same event. The page lists several events, and the title 'Carnival' could be referring to a different event or a recurring event.",
+        "The venue 'Blato' is mentioned on the page, but it's not clear if it's referring to the same event. The page lists several locations, and 'Blato' could be referring to a different location or a general area.",
+        "The category 'kids' seems to be a good match for the event, but the category 'folklore' is not explicitly mentioned on the page. However, the page does mention 'Dalmatian folk singing', which could be related to the event.",
+        "There is no explicit mention of the event 'Carnival' on the page, and the description 'Carnival' seems to be a generic term. However, the page does mention 'Okusi mirisi zavičaja – Božićni sajam u Blatu / subota, 05.12.2026.' which could be related to the event."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.4"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-12-12-blato-in-the-christmas-story-of-the-ethnographic-museum-in-z",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Blato u Božićnoj priči Etnografskog muzeja u Zagrebu",
+        "en": "Blato in the Christmas story of the Ethnographic Museum in Zagreb",
+        "de": "Blato in der Weihnachtsgeschichte des Ethnographischen Museums in Zagreb",
+        "it": "Blato nella storia di Natale del Museo Etnografico di Zagabria",
+        "sl": "Blato v Božični pripovedi Etnografskega muzeja v Zagrebu",
+        "fr": "La boue dans le conte de Noël du Musée ethnographique de Zagreb",
+        "date": "2026-12-12",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "kids",
+          "folklore"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-12-12-blato-in-the-christmas-story-of-the-ethnographic-museum-in-z"
+      },
+      "verifierConfidence": 0.7,
+      "verifierConcerns": [
+        "The title field contains booking-status or call-to-action text ('Blato u Božićnoj priči Etnografskog muzeja u Zagrebu') instead of just the event/venue name. The page does contain this exact title, but it's part of a list of events, and the list is not a clear indication that this title is the name of the venue. However, it is the name of the event, and it's clear that the event is happening at the Ethnographic Museum in Zagreb, which is a well-supported fact.",
+        "The date field ('2026-12-12') is well-supported by the source text ('Blato u Božićnoj priči Etnografskog muzeja u Zagrebu (subota, 12.12.2026.)').",
+        "The time field is missing, but it's not clear if it should be included. The source text doesn't mention a specific time.",
+        "The venue field ('Blato') is partially supported by the source text, as it mentions the Ethnographic Museum in Zagreb, but the event is actually happening in Blato. However, it's not clear if 'Blato' is the name of the venue or the town.",
+        "The town field ('blato') is well-supported by the source text ('Blato'), but it's not clear if it should be capitalized.",
+        "The category field ('kids', 'folklore') is not supported by the source text, which mentions the event as a 'tematska gastro manifestacija' ('thematic gastro manifestation').",
+        "The source page contains a list of events, and it's not clear if this candidate's event is the only one or if there are others. However, the source text does mention the event as a separate item in the list."
+      ],
+      "blockingReasons": [
+        "verifier-confidence-below-threshold:0.7"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-12-01-christmas-and-new-year-s-program-of-the-municipality-of-blat",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Božićno novogodišnji program Općine Blato 2026.",
+        "en": "Christmas and New Year's program of the Municipality of Blato 2026.",
+        "de": "Weihnachts- und Neujahrprogramm der Gemeinde Blato 2026.",
+        "it": "Programma di Natale e di Capodanno della Comune di Blato 2026.",
+        "sl": "Božični novogodišnji program Občine Blato 2026.",
+        "fr": "Program de Noël et de Nouvel An de la municipalité de Blato 2026.",
+        "date": "2026-12-01",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "kids",
+          "folklore"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-12-01-christmas-and-new-year-s-program-of-the-municipality-of-blat"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title appears to be a direct quote from the page, but it's not entirely clear if the 'program Općine Blato 2026' part is part of the title or a separate phrase. However, it's likely that it's part of the title, given the context.",
+        "The date '2026-12-01' appears to be the first day of December 2026, but there's a mention of 'Wednesday, 02 December 2026' on the page, which could be interpreted as the date of the event. However, this is not explicitly stated as the date of the event, and the '2026-12-01' date is present in the extracted candidate.",
+        "The venue 'Blato' is mentioned on the page, but it's not clear if this is the exact venue or a more general location. However, given the context, it's likely that 'Blato' is the correct venue.",
+        "The category 'kids' and 'folklore' seem to be a good match for the event, but it's not entirely clear if these categories are directly related to the event or if they're more general categories for the page. However, given the context, it's likely that these categories are correct."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-08-01-odrasli-20-djeca-do-14-godina-10-grupe-svaka-peta-ulaznica-g",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Odrasli 20 € · Djeca do 14 godina 10 € · Grupe: svaka peta ulaznica besplatna",
+        "en": "Odrasli 20 € · Djeca do 14 godina 10 € · Grupe: svaka peta ulaznica gratis",
+        "de": "Erwachsene 20 € · Kinder bis 14 Jahre 10 € · Gruppen: Jede fünfte Eintrittskarte gratis",
+        "it": "Adulti 20 € · Bambini fino a 14 anni 10 € · Gruppi: ogni quinta biglietto gratuito",
+        "sl": "Odrasli 20 € · Otroci do 14 let 10 € · Skupine: vsaka peta vstopnica brezplačna",
+        "fr": "Adultes 20 € · Enfants de 0 à 14 ans 10 € · Groupes : chaque cinquième billet gratuit",
+        "date": "2026-08-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-08-01-odrasli-20-djeca-do-14-godina-10-grupe-svaka-peta-ulaznica-g"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The extracted candidate does not mention the specific date as '2026-08-01', but rather as part of a recurring show 'Izvedbe sezone 2026.' This could imply that the date is not specific to this event, but rather part of a larger season calendar.",
+        "The extracted candidate mentions the venue as 'Korčula', but the source page text also mentions the specific address of the venue as 'Knežev prolaz 1, 20260 Korčula, Hrvatska.' This could imply that the extracted candidate is missing important information about the venue.",
+        "The extracted candidate mentions the category as 'folklore', but the source page text also mentions the specific categories of the event, such as 'Moreška', 'Puhački orkestar', 'Klapa', and 'Zbor.' This could imply that the extracted candidate is missing important information about the category.",
+        "The extracted candidate mentions the title as 'Odrasli 20 € · Djeca do 14 godina 10 € · Grupe: svaka peta ulaznica gratis', but the source page text also mentions the title as 'Moreška Korčula - Sword Dance Tickets.' This could imply that the extracted candidate is missing important information about the title.",
+        "The extracted candidate does not mention the specific time of the event, but the source page text mentions the duration of the event as '60 minuta' and '45 minuta.' This could imply that the extracted candidate is missing important information about the time."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-08-01-moreska",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Moreška",
+        "en": "Moreška",
+        "de": "Moreška",
+        "it": "Moreška",
+        "sl": "Moreška",
+        "fr": "Moreška",
+        "date": "2026-08-01",
+        "time": "Posljednji autentični ratni ples Europe koji se izvodi od 1666.",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-08-01-moreska"
+      },
+      "verifierConfidence": 0.6,
+      "verifierConcerns": [
+        "The title field contains a description of the event ('Posljednji autentični ratni ples Europe koji se izvodi od 1666.') rather than just the title of the event. While this description is accurate, it's not what the title field typically contains.",
+        "The time field is a description of the event's history, rather than a specific time for this event. The page does mention that the event has been performed since 1666, but it does not specify a time for the current event.",
+        "The venue field is a location, but it does not specify the venue where the event will take place. The page does mention that the event is performed in Korčula, but it does not specify a specific venue.",
+        "The category field is 'folklore', but the page describes the event as a 'bojni ples' (war dance) and a 'ratni ples' (war dance), which is a more specific category.",
+        "The date field is '2026-08-01', but the page mentions that the event is an 'izvedba sezone 2026' (season performance 2026), which suggests that the event is part of a series of performances that take place during the 2026 season. It is unclear whether this specific date is accurate."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.6"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-08-01-klapa",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Klapa",
+        "en": "Klapa",
+        "de": "Klappe",
+        "it": "Klapa",
+        "sl": "Klapa",
+        "fr": "Klapa",
+        "date": "2026-08-01",
+        "time": "Glas prije mača: dalmatinska a cappella, baština UNESCO-a.",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-08-01-klapa"
+      },
+      "verifierConfidence": 0.5,
+      "verifierConcerns": [
+        "The extracted title 'Klapa' only appears in the source text as part of the description of the 'Klapa Sveta Cecilija' section. It does not appear as a standalone title near the date. This could indicate that the title was misread or is not actually a title on the page.",
+        "The date '2026-08-01' appears to be the date of a specific event, but the source text does not provide enough context to confirm that this event is the one being described. The text does mention 'Izvedbe sezone 2026' (performances of the 2026 season), but it does not explicitly state that the event on August 1st is part of this season.",
+        "The venue 'Korčula' appears to be the town where the event is taking place, but the source text does not provide a clear distinction between the town and the venue. The text mentions 'Korčula · od 1883.' (Korčula since 1883) and 'Korčula, Hrvatska' (Korčula, Croatia), but it does not explicitly state that the event is taking place at a specific venue within the town.",
+        "The category 'folklore' appears to be a good match for the description of the 'Klapa Sveta Cecilija' section, but it is not explicitly stated in the source text. The text does mention 'Glas prije mača: dalmatinska a cappella, baština UNESCO-a' (Voice before the sword: Dalmatian a cappella, UNESCO heritage), which suggests that the event is related to folklore and a cappella music.",
+        "There are multiple mentions of 'Korčula' and 'Hrvatska' (Croatia) in the source text, which could indicate that the event is taking place in multiple locations or that the text is describing the town and country in general. This could affect the confidence in the extracted fields.",
+        "The source text mentions 'Ulaznice (ticket link: /tickets)' (Tickets) multiple times, which could indicate that the event is related to ticket sales or that the text is describing a general ticketing system. This could affect the confidence in the extracted fields.",
+        "The source text mentions 'Kupi ulaznice (ticket link: /tickets)' (Buy tickets) multiple times, which could indicate that the event is related to ticket sales or that the text is describing a general ticketing system. This could affect the confidence in the extracted fields.",
+        "confidence_reasoning"
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.5"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-08-01-zbor",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Let",
+        "en": "Zbor",
+        "de": "Flug",
+        "it": "Volo",
+        "sl": "Polet",
+        "fr": "Vol",
+        "date": "2026-08-01",
+        "time": "Obnova 2023. Zborski repertoar: folk, sakralno, suvremeno.",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-08-01-zbor"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field contains a call-to-action text ('Otkrij našu priču →') in addition to the actual title of the event.",
+        "The time field is not explicitly stated on the page, but rather implied by the phrase 'Obnova 2023.' in the description of the zbor event.",
+        "The category field 'folklore' does not match the description of the zbor event as 'folk, sakralno, suvremeno.'",
+        "The date field is not explicitly stated on the page, but rather implied by the phrase 'Izvedbe sezone 2026.' in the description of the moreška event.",
+        "The venue field is not explicitly stated on the page, but rather implied by the phrase 'Korčula' in the description of the HGD Sveta Cecilija.",
+        "The town field is not explicitly stated on the page, but rather implied by the phrase 'Korčula' in the description of the HGD Sveta Cecilija."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "duplicate-id"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2024-07-04-upcoming-events",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Nadaljeće događaje",
+        "en": "Upcoming Events",
+        "de": "Kommende Veranstaltungen",
+        "it": "Eventi imminenti",
+        "sl": "Nadaljujoče dogodke",
+        "fr": "Événements à venir",
+        "date": "2024-07-04",
+        "time": "22:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "ticketUrl": "https://bluekorcula.com/reservation",
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2024-07-04-upcoming-events"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field 'Upcoming Events' is not actually the title of this specific event listing, but rather a section heading on the page. This could be a sign that the date, time, and venue fields may not be well-supported by the text next to them.",
+        "The date field '2024-07-04' appears to be a specific date, but it is not explicitly mentioned in the text near this listing. The text does mention 'Upcoming Events', but it does not specify a date. This could be a sign that the date field is not well-supported by the text next to it.",
+        "The time field '22:00' is mentioned in the text as a possible time for reservations, but it is not explicitly stated as the time of the event. This could be a sign that the time field is not well-supported by the text next to it.",
+        "The venue field 'Blue Club' is mentioned in the text, but it is not explicitly stated as the venue of the event. The text mentions 'Blue Bar' and 'Blue Club' as two separate entities, which could be a sign that the venue field is not well-supported by the text next to it.",
+        "The town field 'korcula' is not explicitly mentioned in the text near this listing. The text does mention 'Korčula', but it is not clear if this is the same as 'korcula'. This could be a sign that the town field is not well-supported by the text next to it.",
+        "The category field 'nightlife' is mentioned in the text, but it is not explicitly stated as the category of the event. The text mentions 'Nightlife Vibes' and 'Night club', which could be a sign that the category field is not well-supported by the text next to it."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2024-07-11-upcoming-events",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Nadolazeći događaji",
+        "en": "Upcoming Events",
+        "de": "Kommende Veranstaltungen",
+        "it": "Eventi imminenti",
+        "sl": "Nadaljujoči dogodki",
+        "fr": "Événements à venir",
+        "date": "2024-07-11",
+        "time": "22:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "ticketUrl": "https://bluekorcula.com/reservation",
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2024-07-11-upcoming-events"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The extracted title 'Upcoming Events' seems to be a generic header and not the actual title of the event. The source page contains the phrase 'As the sun sets over the picturesque Island of Korcula, the energy at Blue Bar transforms into an electrifying nightlife experience at Blue Club.' which suggests the actual title might be related to the event at Blue Club.",
+        "The date '2024-07-11' is not explicitly mentioned in the source page text near the extracted candidate. The page does contain a mention of Korcula, but it's in the context of the club's location, not an event date.",
+        "The time '22:00' is listed as an option for table reservations, but it's not clear if this is the actual event time. The source page does mention 'As the sun sets over the picturesque Island of Korcula', which implies an evening event, but it doesn't specify the exact time.",
+        "The venue 'Blue Club' is mentioned in the source page text, which supports the extracted candidate's venue field.",
+        "The town 'korcula' is mentioned in the source page text, which supports the extracted candidate's town field.",
+        "The category 'nightlife' is mentioned in the source page text, which supports the extracted candidate's category field."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2024-07-18-upcoming-events",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Nakladni događaji",
+        "en": "Upcoming Events",
+        "de": "Kommende Veranstaltungen",
+        "it": "Eventi imminenti",
+        "sl": "Naprednji dogodki",
+        "fr": "Événements à venir",
+        "date": "2024-07-18",
+        "time": "22:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "ticketUrl": "https://bluekorcula.com/reservation",
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2024-07-18-upcoming-events"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The 'Upcoming Events' title doesn't match the page's own text, which appears to be about Blue Club's nightlife experience. The title 'Upcoming Events' seems to be a generic header from another section of the page.",
+        "The date '2024-07-18' is not explicitly mentioned in the source page text. However, it's possible that this date is implied by the mention of 'upcoming events'.",
+        "The time '22:00' is mentioned in the source page text, but it's in the context of a reservation form. It's not clear if this is the actual event time or just a time for making reservations.",
+        "The venue 'Blue Club' is well-supported by the source page text, which mentions 'Blue Bar' and 'Blue Club' multiple times.",
+        "The town 'Korcula' is well-supported by the source page text, which mentions 'Korčula' multiple times.",
+        "The category 'nightlife' is well-supported by the source page text, which describes the Blue Club as a 'nightlife experience'."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2024-07-25-upcoming-events",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Nadaljnji događaji",
+        "en": "Upcoming Events",
+        "de": "Kommende Veranstaltungen",
+        "it": "Eventi imminenti",
+        "sl": "Prihodnji dogodki",
+        "fr": "Événements à venir",
+        "date": "2024-07-25",
+        "time": "22:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "ticketUrl": "https://bluekorcula.com/reservation",
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2024-07-25-upcoming-events"
+      },
+      "verifierConfidence": 0.7,
+      "verifierConcerns": [
+        "The extracted title ('Upcoming Events') does not appear to be the main title of the page, which seems to be 'Blue Club Korčula'. The page's title is also not explicitly mentioned in the source text, which makes it harder to determine the main title of the page.",
+        "The date '2024-07-25' is mentioned in the source text, but it is not explicitly stated as a specific event date. The text does mention 'Upcoming Events', which suggests that the date might be part of a recurring event. However, without more context, it is hard to confirm whether this date is indeed an upcoming event.",
+        "The time '22:00' is mentioned in the source text, but it is not explicitly stated as the time for a specific event. The text does mention 'Table reservations can be made up to 4 hours prior to the desired arrival time', which suggests that the time might be related to a reservation. However, without more context, it is hard to confirm whether this time is indeed the time for a specific event.",
+        "The venue 'Blue Club' is mentioned in the source text, which is consistent with the main title of the page.",
+        "The town 'Korčula' is mentioned in the source text, which is consistent with the address mentioned in the 'Contact' section.",
+        "The category 'nightlife' is mentioned in the source text, which is consistent with the description of the page as a 'night club' and 'lounge bar'."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.7"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2024-08-01-upcoming-events",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Naknadni događaji",
+        "en": "Upcoming Events",
+        "de": "Kommende Ereignisse",
+        "it": "Eventi imminenti",
+        "sl": "Prihodnji dogodki",
+        "fr": "Événements à venir",
+        "date": "2024-08-01",
+        "time": "22:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "ticketUrl": "https://bluekorcula.com/reservation",
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2024-08-01-upcoming-events"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field contains 'Upcoming Events', but this text appears to be a heading or a link to a section, rather than the title of a specific event. It's possible that this is the title of the section that contains the actual event information, but it's not explicitly stated on the page.",
+        "The date field is '2024-08-01', but this date is not explicitly mentioned on the page. The page does mention 'Upcoming Events', which suggests that the events are in the future, but it does not provide a specific date.",
+        "The time field is '22:00', which is the last time slot listed in the reservation form. However, the page does not explicitly state that this is the time of the event, and it's possible that this is simply the last time slot available for reservations.",
+        "The venue field is 'Blue Club', which is mentioned on the page. However, the page also mentions 'Blue Bar', which could be a different location or a different name for the same location. It's not clear which one is the correct venue.",
+        "The town field is 'korcula', which is mentioned on the page. However, the page also mentions 'Korčula town', which could be a different name for the same location. It's not clear which one is the correct town."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2024-08-08-upcoming-events",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Nadolazeća događanja",
+        "en": "Upcoming Events",
+        "de": "Kommende Veranstaltungen",
+        "it": "Eventi imminenti",
+        "sl": "Prihodnje dogodke",
+        "fr": "Événements à venir",
+        "date": "2024-08-08",
+        "time": "22:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "ticketUrl": "https://bluekorcula.com/reservation",
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2024-08-08-upcoming-events"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The 'title_hr' and 'title_en' fields appear to be navigation links or generic headers on the page, rather than a specific event title. They seem to be related to the 'Upcoming Events' section, but the page does not clearly indicate that 'Nadolazeća događanja' is a specific event title. The page does mention 'Upcoming Events', but it is more of a section title than a specific event title.",
+        "The date '2024-08-08' and time '22:00' appear to be related to the 'Table reservations can be made up to 4 hours prior to the desired arrival time' section, but it is not clear if this is a specific event or a general reservation policy. The page does mention 'Book Your Table' and 'Pick a Date and Time', but it is not clear if this is related to a specific event or a general reservation process.",
+        "The venue 'Blue Club' is mentioned on the page, but it is not clear if this is a specific event venue or a general description of the Blue Club. The page does mention 'Blue Bar' and 'Blue Club', but it is not clear if these are the same venue or different venues.",
+        "The town 'korcula' is mentioned on the page, but it is not clear if this is a specific event location or a general description of the Blue Club's location. The page does mention 'Korčula town' and 'Korčula island', but it is not clear if these are the same location or different locations.",
+        "The category 'nightlife' is mentioned on the page, but it is not clear if this is a specific event category or a general description of the Blue Club's activities. The page does mention 'Nightlife Vibes' and 'Night Club', but it is not clear if these are related to a specific event or a general description of the Blue Club's activities."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2024-08-15-upcoming-events",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Nadaljnji događaji",
+        "en": "Upcoming Events",
+        "de": "Kommende Veranstaltungen",
+        "it": "Eventi imminenti",
+        "sl": "Nadaljujoči dogodki",
+        "fr": "Événements à venir",
+        "date": "2024-08-15",
+        "time": "22:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "ticketUrl": "https://bluekorcula.com/reservation",
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2024-08-15-upcoming-events"
+      },
+      "verifierConfidence": 0.6,
+      "verifierConcerns": [
+        "The date '2024-08-15' seems to be an arbitrary choice, as there is no mention of a specific event on that date. The text appears to be a general description of the Blue Club, and the 'Upcoming Events' section does not provide any concrete dates.",
+        "The 'title_hr' and 'title_en' fields appear to be a navigation link ('Nadaljnji događaji' and 'Upcoming Events') rather than the actual title of the event. This could be a misreading of the source text.",
+        "The 'cats' field is listed as 'nightlife', but the source text does not explicitly mention 'nightlife'. It does mention 'night club', 'lounge bar', and 'bistro levant', which could be related to nightlife, but it's not a direct match.",
+        "The 'time' field is listed as '22:00', but the source text does not provide any information about a specific event at that time. The 'Pick a Date and Time' section in the reservation form lists various times, but it's not clear if this is related to the 'Upcoming Events' section.",
+        "The 'venue' field is listed as 'Blue Club', which is correct, but the source text does not explicitly mention 'Blue Club' as a venue. It mentions 'Blue Bar' and 'Blue Club Korčula', which could be related, but it's not a direct match.",
+        "The 'town' field is listed as 'korcula', which is correct, but the source text does not explicitly mention 'korcula' as a town. It mentions 'Korčula town' and 'Korčula', which could be related, but it's not a direct match."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.6"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2024-08-22-upcoming-events",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Nadolazeće događaje",
+        "en": "Upcoming Events",
+        "de": "Kommende Veranstaltungen",
+        "it": "Eventi imminenti",
+        "sl": "Naléčne dogodke",
+        "fr": "Événements à venir",
+        "date": "2024-08-22",
+        "time": "22:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "ticketUrl": "https://bluekorcula.com/reservation",
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2024-08-22-upcoming-events"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Upcoming Events' might be a generic title and not a specific event title. The source page text does not explicitly mention a specific event title.",
+        "The date '2024-08-22' is not explicitly mentioned in the source page text. The text does mention a reservation form with a time selector, but it does not specify a date. It is possible that the date is not well-supported by the text.",
+        "The time '22:00' is mentioned in the source page text, but it is part of a reservation form and not explicitly stated as the event time. It is possible that the time is not well-supported by the text.",
+        "The venue 'Blue Club' is mentioned in the source page text, which is a good match for the extracted candidate.",
+        "The town 'korcula' is mentioned in the source page text, which is a good match for the extracted candidate.",
+        "The category 'nightlife' is mentioned in the source page text, which is a good match for the extracted candidate.",
+        "The source page text contains a lot of unrelated sections, such as contact information, working hours, and quick links. However, these sections do not affect the confidence in the extracted candidate's fields."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2024-08-29-upcoming-events",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Nadolazeće događe",
+        "en": "Upcoming Events",
+        "de": "Kommende Veranstaltungen",
+        "it": "Eventi imminenti",
+        "sl": "Prihodnje prireditve",
+        "fr": "Événements à venir",
+        "date": "2024-08-29",
+        "time": "22:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "ticketUrl": "https://bluekorcula.com/reservation",
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2024-08-29-upcoming-events"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The page contains a lot of navigation links and other sections that are not related to the event. However, the event listing appears to be a legitimate part of the page content.",
+        "The title 'Upcoming Events' might not be the actual title of the event, but rather a section header. However, the text below it mentions 'Blue Club' and 'Nightlife Vibes', which seems to be related to the event.",
+        "The date '2024-08-29' and time '22:00' are not explicitly mentioned on the page, but they are implied by the text 'Table reservations can be made up to 4 hours prior to the desired arrival time' and the list of available times '22:00' is among them.",
+        "The town 'korcula' is mentioned in the page's contact information, which seems to be related to the event.",
+        "The venue 'Blue Club' is mentioned in the page's content, which seems to be related to the event.",
+        "The category 'nightlife' seems to be accurate, as the page's content describes the event as a 'nightlife experience'."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2024-09-05-upcoming-events",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Nadolazeći događaji",
+        "en": "Upcoming Events",
+        "de": "Kommende Veranstaltungen",
+        "it": "Eventi imminenti",
+        "sl": "Prihodnje dogodke",
+        "fr": "Événements à venir",
+        "date": "2024-09-05",
+        "time": "22:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "ticketUrl": "https://bluekorcula.com/reservation",
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2024-09-05-upcoming-events"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Upcoming Events' is a generic heading and not a specific event title, which may indicate that the extracted candidate is not a specific event but rather a navigation link or a recurring notice with no real date.",
+        "The venue 'Blue Club' appears to be a correct name, but it's located in 'Korčula town' which is a bit ambiguous. The source page mentions 'Centre of Korčula town' which could be the same location.",
+        "The time '22:00' is mentioned in the source page in the context of a reservation form, but it's not explicitly stated as the event time. It's possible that the event starts at a different time.",
+        "The category 'nightlife' seems to be a correct description of the event, but it's not explicitly mentioned in the source page. It's inferred from the context of the page.",
+        "The extracted candidate mentions 'korcula' as the town, but the source page mentions 'Korčula town'. It's possible that the extracted candidate is using a shortened or misspelled version of the town name."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2024-09-12-upcoming-events",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Nadolazeća događanja",
+        "en": "Upcoming Events",
+        "de": "Kommende Veranstaltungen",
+        "it": "Eventi imminenti",
+        "sl": "Nadaljujoče dogodke",
+        "fr": "Événements à venir",
+        "date": "2024-09-12",
+        "time": "22:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "ticketUrl": "https://bluekorcula.com/reservation",
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2024-09-12-upcoming-events"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field 'Upcoming Events' appears to be a generic title and doesn't seem to match the page's own text, which is more focused on promoting the Blue Club and its events. This could indicate that the title was embellished beyond what the page text actually says.",
+        "The date field '2024-09-12' and time field '22:00' appear to be supported by the page text, but it's unclear if these are specific event times or general operating hours. The page mentions 'Table reservations can be made up to 4 hours prior to the desired arrival time' which suggests that the event time might be a reservation time rather than an actual event time.",
+        "The venue field 'Blue Club' appears to be accurate, but the town field 'korcula' could be improved. The page text mentions 'Korčula town' which is a more specific location. However, it's worth noting that 'korcula' is the correct name of the island, but the page text is referring to the town on the island.",
+        "The category field 'nightlife' appears to be accurate, but it's worth noting that the page text is more focused on promoting the Blue Club and its events, rather than just listing it as a nightlife venue."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2024-09-19-upcoming-events",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Nadolazeći događaji",
+        "en": "Upcoming Events",
+        "de": "Kommende Veranstaltungen",
+        "it": "Eventi imminenti",
+        "sl": "Prihodnji dogodki",
+        "fr": "Événements à venir",
+        "date": "2024-09-19",
+        "time": "22:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "ticketUrl": "https://bluekorcula.com/reservation",
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2024-09-19-upcoming-events"
+      },
+      "verifierConfidence": 0.7,
+      "verifierConcerns": [
+        "The title 'Upcoming Events' might be a generic title for the section, and it's unclear if this specific event is actually listed under this title. The page does contain a title 'Nadolazeći događaji' which could be the actual title of the event.",
+        "The date '2024-09-19' appears to be a specific date, but the page does not explicitly mention this date as the event date. However, it does mention the working hours for the club, which includes a date range that includes September 19th.",
+        "The time '22:00' is mentioned in the source text as part of the reservation form, but it's unclear if this is the actual event time. The page does mention the working hours for the club, which includes a time range that includes 22:00.",
+        "The venue 'Blue Club' is mentioned in the source text, but the page also mentions 'Night Club' and 'Blue Bar' which could be alternative names for the same venue. It's unclear if 'Blue Club' is the actual name of the venue.",
+        "The town 'Korcula' is mentioned in the source text, but the page also mentions 'Korčula town' which could be an alternative name for the same location. It's unclear if 'Korcula' is the actual name of the town.",
+        "The category 'nightlife' is mentioned in the source text, but the page also mentions 'night club' and 'lounge bar' which could be alternative categories for the same event. It's unclear if 'nightlife' is the actual category of the event."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.7"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2024-09-26-upcoming-events",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-03T05:08:00.968Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Slijedeće događaje",
+        "en": "Upcoming Events",
+        "de": "Kommende Veranstaltungen",
+        "it": "Eventi imminenti",
+        "sl": "Naprednje dogodki",
+        "fr": "Événements à venir",
+        "date": "2024-09-26",
+        "time": "22:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "ticketUrl": "https://bluekorcula.com/reservation",
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2024-09-26-upcoming-events"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Upcoming Events' may be a generic title and not specific to the event listed. The actual event title is 'Slijedeće događaje' in Croatian, but it's not clear if this is the title of the event itself or a heading for a list of upcoming events.",
+        "The date '2024-09-26' is mentioned in the source page text as a possible date for a reservation, but it's not explicitly stated as the date of the event. However, the text does mention 'As the sun sets over the picturesque Island of Korcula, the energy at Blue Bar transforms into an electrifying nightlife experience at Blue Club' which suggests that the event is happening in the evening, and the time '22:00' is consistent with this. Therefore, I'm not lowering confidence due to this concern.",
+        "The venue 'Blue Club' is mentioned in the source page text, and it matches the title of the page. However, the address 'Obala korčulanskih brodograditelja 9, 20260 Korčula, Croatia' is not explicitly mentioned as the address of the event, but it is mentioned as the address of the company. Therefore, I'm not lowering confidence due to this concern.",
+        "The town 'Korčula' is mentioned in the source page text, and it matches the title of the page. Therefore, I'm not lowering confidence due to this concern.",
+        "The category 'nightlife' is mentioned in the source page text, and it matches the description of the event. Therefore, I'm not lowering confidence due to this concern.",
+        "The source page text mentions 'Table reservations can be made up to 4 hours prior to the desired arrival time' which suggests that the event is a recurring event, and the date '2024-09-26' is just one possible date. However, this is not a concern, as the page listing many individual dates for the same recurring show is normal."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

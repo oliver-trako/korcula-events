@@ -32660,6 +32660,146 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-centar-kulture-korcula-2026-12-04-kino-behemoth-friday-4-12-20-00-12",
+      "sourceId": "centar-kulture-korcula",
+      "sourceUrl": "https://kulturakorcula.hr/kino-najave/",
+      "discoveredAt": "2026-12-04T06:05:10.200Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "KINO / BEHEMOTH! / Petak / 4.12. / 20:00 / 12+",
+        "en": "KINO / BEHEMOTH! / Friday / 4.12. / 20:00 / 12+",
+        "de": "KINO / BEHEMOTH! / Freitag / 4.12. / 20:00 / 12+",
+        "it": "CINEMA / BEHEMOTH! / Venerdì / 4.12. / 20:00 / 12+",
+        "sl": "KINO / BEHEMOTH! / Petek / 4.12. / 20:00 / 12+",
+        "fr": "CINÉMA / BEHEMOTH! / Vendredi / 4.12. / 20:00 / 12+",
+        "date": "2026-12-04",
+        "time": "20:00",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://kulturakorcula.hr/kino-najave/",
+        "extractionMethod": "ai",
+        "id": "ai-centar-kulture-korcula-2026-12-04-kino-behemoth-friday-4-12-20-00-12"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'KINO / BEHEMOTH! / Petak / 4.12. / 20:00 / 12+' in the extracted candidate seems to match the title 'Drama / KINO / BEHEMOTH! / Petak / 4.12. / 20:00 / 12+' in the source page, but the source page has a category 'Drama' whereas the extracted candidate has a category 'folklore'. This discrepancy in categories could be a concern, but it's not a major issue as the title and date match.",
+        "The date '4.12.' in the extracted candidate seems to match the date 'Petak / 4.12.' in the source page, but the source page also mentions 'Početak prikazivanja: 03.12.2026.' which suggests that the event may have already happened. This could be a concern, but it's not a major issue as the date in the extracted candidate is still in the future.",
+        "The town and venue 'korcula' and 'Korčula' in the extracted candidate seem to match the location mentioned in the source page, but the source page also mentions 'Centar za kulturu Korčula' which is a specific venue, not just the town of Korčula. This could be a concern, but it's not a major issue as the extracted candidate still mentions the correct town and venue.",
+        "The time '20:00' in the extracted candidate seems to match the time '20:00' in the source page, but the source page also mentions 'Žanr: Drama2h 6min' which suggests that the event is 2 hours and 6 minutes long. This could be a concern, but it's not a major issue as the extracted candidate still mentions the correct time."
+      ],
+      "blockingReasons": [
+        "fuzzy-duplicate"
+      ],
+      "duplicateMatches": [
+        {
+          "eventId": "ai-centar-kulture-korcula-2026-12-04-behemoth-friday-4-12-20-00-12",
+          "title": "Behemoth! / Friday / 4.12. / 20:00 / 12+",
+          "date": "2026-12-04",
+          "time": "20:00",
+          "venue": "Korčula",
+          "score": 1,
+          "reasons": [
+            "same date",
+            "same town",
+            "same time",
+            "same venue",
+            "similar title"
+          ]
+        }
+      ],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-10-27-private-accommodation-providers",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-04T06:05:10.200Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Privatni iznajmljivači",
+        "en": "Private accommodation providers",
+        "de": "Private Vermieter",
+        "it": "Affittuali privati",
+        "sl": "Osebni najemniki",
+        "fr": "Propriétaires privés",
+        "date": "2026-10-27",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-10-27-private-accommodation-providers"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The date '2026-10-27' seems to be incorrect. The extracted-candidate date is '2026-10-27', but the source-page-text has '27. listopada 2026.' which seems to be in the Croatian format, 'dan.mjesec.godina'. If this is the case, the date should be '2026-10-27' in the extracted-candidate, but the correct date is '27. listopada 2026.' which is '27 October 2026'.",
+        "The venue 'Lumbarda' seems to be incorrect. The extracted-candidate has 'Lumbarda', but the source-page-text has 'Želite saznati više o Lumbardi...' which seems to be referring to the town of Lumbarda, but also mentioning the web page's name 'visitlumbarda.eu'. This could be a possible reason for the discrepancy.",
+        "The category 'kids' seems to be incorrect. The extracted-candidate has 'kids', but the source-page-text has 'Online edukacija za iznajmljivače' which seems to be referring to an education event for private accommodation providers, not specifically for kids."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-12-05-okusi-mirisi-zavicaja-bozicni-sajam-u-blatu-saturday-05-12-2",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-04T06:05:10.200Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Okusi mirisi zavičaja – Božićni sajam u Blatu / subota, 05.12.2026.",
+        "en": "Okusi mirisi zavičaja – Božićni sajam u Blatu / Saturday, 05.12.2026.",
+        "de": "Geschmack der Heimatdufte – Weihnachtsmarkt in Blato / Samstag, 05.12.2026.",
+        "it": "Il gusto dei profumi della patria – Fiera di Natale a Blato / sabato, 05.12.2026.",
+        "sl": "Okusi domačih vonjov – Božični saj v Blatu / sobota, 05.12.2026.",
+        "fr": "Saveurs des parfums de la patrie – Marché de Noël à Blato / samedi, 05.12.2026.",
+        "date": "2026-12-05",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-12-05-okusi-mirisi-zavicaja-bozicni-sajam-u-blatu-saturday-05-12-2"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The extracted candidate's date and time ('05.12.2026') appears to match the date listed on the page ('subota, 05.12.2026'), which is in the same format and language. However, the time is not explicitly mentioned in the source text, only as part of a sentence ('Okusi mirisi zavičaja – Božićni sajam u Blatu / subota, 05.12.2026'). This could imply that the time is not explicitly stated on the page, but rather inferred from the context. Nevertheless, the date appears to be well-supported by the text.",
+        "The title and description of the event ('Okusi mirisi zavičaja – Božićni sajam u Blatu / Saturday, 05.12.2026.') seem to be well-supported by the source text, which mentions the event ('Okusi mirisi zavičaja – Božićni sajam u Blatu / subota, 05.12.2026.') in the same context.",
+        "The venue and town ('Blato') appear to be well-supported by the source text, which mentions 'Blato' in various contexts throughout the page.",
+        "The category ('folklore') does not seem to match the description of the event in the source text, which mentions a 'tematska gastro manifestacija' (thematic gastro manifestation). This could be a concern, but it is not a clear-cut error, and the term 'folklore' might be a reasonable approximation given the context.",
+        "There is no clear indication of when the event took place relative to the stated page context, but the fact that it appears on the page with other announcements suggests it is an upcoming event, not a past one."
+      ],
+      "blockingReasons": [
+        "fuzzy-duplicate"
+      ],
+      "duplicateMatches": [
+        {
+          "eventId": "ai-tz-blato-2026-12-05-okusi-mirisi-zavicaja-christmas-fair-in-blato-saturday-05-12",
+          "title": "Okusi mirisi zavičaja – Christmas fair in Blato / Saturday, 05.12.2026.",
+          "date": "2026-12-05",
+          "venue": "Blato",
+          "score": 0.87,
+          "reasons": [
+            "same date",
+            "same town",
+            "overlapping category",
+            "same venue",
+            "similar title"
+          ]
+        }
+      ],
+      "status": "needs-review"
     }
   ]
 }

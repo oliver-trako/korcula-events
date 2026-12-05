@@ -32800,6 +32800,790 @@
         }
       ],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-centar-kulture-korcula-2026-11-25-kul-kviz-me-unarodni-dan-mediterana-wednesday-25-11",
+      "sourceId": "centar-kulture-korcula",
+      "sourceUrl": "https://kulturakorcula.hr/kino-najave/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Kul kviz / MEĐUNARODNI DAN MEDITERANA / srijeda / 25.11.",
+        "en": "Kul kviz / MEĐUNARODNI DAN MEDITERANA / Wednesday / 25.11.",
+        "de": "Kul kviz / MEĐUNARODNI DAN MEDITERANA / Mittwoch / 25.11.",
+        "it": "Kul kviz / MEĐUNARODNI DAN MEDITERANA / Mercoledì / 25.11.",
+        "sl": "Kul kviz / MEĐUNARODNI DAN MEDITERANA / Srijeda / 25.11.",
+        "fr": "Kul kviz / MEĐUNARODNI DAN MEDITERANA / Mercredi / 25.11.",
+        "date": "2026-11-25",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://kulturakorcula.hr/kino-najave/",
+        "extractionMethod": "ai",
+        "id": "ai-centar-kulture-korcula-2026-11-25-kul-kviz-me-unarodni-dan-mediterana-wednesday-25-11"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field contains a generic call to action ('Kul kviz / MEĐUNARODNI DAN MEDITERANA') instead of just the event name.",
+        "The title field does not exactly match the page's own text ('Kul kviz / MEĐUNARODNI DAN MEDITERANA' vs 'Radionica / Kul kviz / MEĐUNARODNI DAN MEDITERANA').",
+        "The date field is not explicitly stated in the source page text near this listing, only in a different section of the page ('28. studenoga – Dana Mediterana')."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-04-bozicna-radionica-sasavog-majstora",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Božićna radionica šašavog majstora",
+        "en": "Božićna radionica šašavog majstora",
+        "de": "Weihnachtswerkstatt des verrückten Meisters",
+        "it": "Bottega di Natale del maestro folle",
+        "sl": "Božična delavnica šašavega mojstra",
+        "fr": "Atelier de Noël du maître fou",
+        "date": "2026-12-04",
+        "time": "Weekday · Time · Božićna radionica šašavog majstora",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "folklore",
+          "kids"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-04-bozicna-radionica-sasavog-majstora"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The extracted date '2026-12-04' is not explicitly mentioned in the source page text, but rather appears in a list of events below the main content. However, it is mentioned in the list of events, which seems to be a reasonable place to extract the date from.",
+        "The extracted time 'Weekday · Time · Božićna radionica šašavog majstora' appears to be a repetition of the event title and does not seem to be a clear and unambiguous time. The source page text does mention a time for the event, but it is not in the same format as the extracted time. The time mentioned in the source page text is '4. prosinca 2026.', which is a clear and unambiguous date and time.",
+        "The extracted venue 'Lumbarda' is not explicitly mentioned in the source page text as the venue for the event. However, it is mentioned as the location of the event, and the event title does mention 'Lumbarda'. The source page text does mention 'Lumbarda' in several places, but it is not clear whether it is referring to the venue for the event.",
+        "The extracted category 'folklore' and 'kids' do not seem to be explicitly mentioned in the source page text as categories for the event. However, the event title does mention 'šašavog majstora', which could imply a folkloric theme. The source page text does mention 'Lumbarajska psefizma' and 'Lumbarajske užance', which could be related to folklore and kids, but it is not clear whether they are referring to the same event.",
+        "The source page text does mention a cookie notice and a privacy policy, but they do not seem to be related to the event extraction."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-04-lumparova-adventska-kucica",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Lumparova adventska kućica",
+        "en": "Lumparova adventska kućica",
+        "de": "Lumparovs Weihnachtszelt",
+        "it": "La capanna di Natale di Lumparova",
+        "sl": "Lumparova božična koča",
+        "fr": "La cabane de Noël de Lumparova",
+        "date": "2026-12-04",
+        "time": "Weekday · Time · Lumparova adventska kućica",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "folklore",
+          "kids"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-04-lumparova-adventska-kucica"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The page has multiple listings for different events, but the extracted candidate does not clearly match any of the other listings in terms of date, time, venue, or category.",
+        "The title of the extracted candidate ('Lumparova adventska kućica') appears to be a direct translation of the Croatian title on the page, but it's not clear if the English title is an official translation or a machine-generated one.",
+        "The time field of the extracted candidate is incomplete ('Weekday · Time · Lumparova adventska kućica') and does not match any of the other listings on the page.",
+        "The town field of the extracted candidate is 'lumbarda', which is not a standard spelling of the location. The correct spelling is 'Lumbarda'.",
+        "The category field of the extracted candidate includes 'kids', but the page does not explicitly mention this category for the event. It only mentions 'Advent' and 'Zabava' (entertainment).",
+        "There is no explicit mention of the event's date and time on the page, only a list of events with dates and times. The extracted candidate's date and time may be incorrect.",
+        "The page has a cookie notice and a privacy policy, but they are not related to the event. However, the page does have a section for 'Događanja' (events) which includes the extracted candidate's event."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-12-02-christmas-new-year-s-program-of-the-municipality-of-blato-20",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Božićno novogodišnji program Općine Blato 2026.",
+        "en": "Christmas-New Year's Program of the Municipality of Blato 2026.",
+        "de": "Weihnachtsneujahrsprogramm der Gemeinde Blato 2026.",
+        "it": "Programma di Natale-Epifania del Comune di Blato 2026.",
+        "sl": "Božični novogodišnji program Občine Blato 2026.",
+        "fr": "Programme de Noël-Jour de l'an de la Commune de Blato 2026.",
+        "date": "2026-12-02",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "festival"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-12-02-christmas-new-year-s-program-of-the-municipality-of-blato-20"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The extracted candidate mentions 'Božićno novogodišnji program Općine Blato 2026.', but this phrase is also present on the page as a separate event on the same day, Wednesday, 02 December 2026. This could imply that the extracted candidate is not an independent event, but rather a part of a larger event or a listing. However, the text does support the extracted candidate's fields (title, date, time, venue, town, category) as accurate, so I'm not lowering the confidence significantly.",
+        "The extracted candidate's category is 'festival', but the page describes the event as a 'Božićno novogodišnji program', which can be translated to 'Christmas-New Year's Program'. While 'festival' is a broad term that could encompass this type of event, the specific description on the page doesn't strongly suggest a traditional festival. However, this is not a concrete error, and the category could still be correct.",
+        "There is no clear indication that the extracted candidate is an advertisement or a navigation link. The page appears to be a legitimate tourist information website, and the extracted candidate's fields seem to be accurate based on the text."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1150-01-01-1150",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "1150.",
+        "en": "1150",
+        "de": "1150.",
+        "it": "1150.",
+        "sl": "1150.",
+        "fr": "1150.",
+        "date": "1150-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1150-01-01-1150"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field '1150' seems to be a date mentioned in the source text, rather than the actual title of the event. The source text mentions 'Moreška Korčula - Sword Dance Tickets' as a heading, which seems to be the actual title of the event.",
+        "The date field '1150-01-01' seems to be a specific date mentioned in the source text, rather than the actual date of the event. The source text mentions 'Izvedbe sezone 2026' which suggests that the event is part of a 2026 season.",
+        "The venue field 'Korčula' seems to be a location mentioned in the source text, but it's not clear if it's the specific venue for this event. The source text mentions 'Korčula, Hrvatska' as the location of the organization, but it's not clear if this is the specific venue for this event.",
+        "The category field 'folklore' seems to be a general category that doesn't match the specific type of event mentioned in the source text. The source text mentions 'Moreška Korčula - Sword Dance' which seems to be a specific type of cultural event.",
+        "The source text mentions 'Ulaznice (ticket link: /tickets)' which suggests that the event is related to ticket sales. This might be relevant information for the event, but it's not clear if it's a specific concern for the fields mentioned in the candidate."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1150-01-01-lleida-spain",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Lleida, Španjolska",
+        "en": "Lleida, Spain",
+        "de": "Lleida, Spanien",
+        "it": "Lleida, Spagna",
+        "sl": "Lleida, Španija",
+        "fr": "Lleida, Espagne",
+        "date": "1150-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1150-01-01-lleida-spain"
+      },
+      "verifierConfidence": 0.6,
+      "verifierConcerns": [
+        "The date '1150-01-01' is suspiciously specific for a historical event mentioned in a page about a traditional dance that has been performed for centuries. The page does mention '1150' as the year of the first recorded performance of Moreška in Lleida, but it does not provide a specific date of January 1st. This could be an error in the extraction.",
+        "The title 'Lleida, Španjolska' and 'Lleida, Spain' appear to be the location of the first recorded performance of Moreška, but they do not match the title of the event listed in the extracted candidate. The title should be more specific to the event, such as 'First recorded performance of Moreška in Lleida'.",
+        "The category 'folklore' is not supported by the page text, which mentions Moreška as a traditional dance and a cultural heritage of Korčula. A more accurate category would be 'traditional dance' or 'cultural heritage'."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.6"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1150-01-01-stipe-nobilo-moreska",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Stipe Nobilo, „Moreška“",
+        "en": "Stipe Nobilo, „Moreška“",
+        "de": "Stipe Nobilo, „Moreška“",
+        "it": "Stipe Nobilo, „Moreška“",
+        "sl": "Stipe Nobilo, „Moreška“",
+        "fr": "Stipe Nobilo, « Moreška »",
+        "date": "1150-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1150-01-01-stipe-nobilo-moreska"
+      },
+      "verifierConfidence": 0.7,
+      "verifierConcerns": [
+        "The date '1150-01-01' seems to be a generic date and not specific to this event. The page text mentions 'Stipe Nobilo, „Moreška“' in the context of 'Lleida, Španjolska' with the date '1150', but it is not clear if this is the same event as the one listed in the extracted candidate.",
+        "The venue 'Korčula' is correct, but it is not clear if the page text is referring to the same 'Korčula' as the extracted candidate. The page text mentions 'Korčula' in the context of 'Hrvatski narodni preporod' and 'Obnova društva', but it is not clear if this is the same location as the one listed in the extracted candidate.",
+        "The category 'folklore' seems to be correct, but it is not clear if the page text is referring to the same type of event as the extracted candidate. The page text mentions 'Moreška Korčula - Sword Dance' and 'Tradicija bojnog plesa i glazbe', which suggests that the event is a traditional sword dance, but it is not clear if this is the same type of event as the one listed in the extracted candidate."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.7"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1666-01-01-1666",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "1666.",
+        "en": "1666",
+        "de": "1666.",
+        "it": "1666.",
+        "sl": "1666.",
+        "fr": "1666.",
+        "date": "1666-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1666-01-01-1666"
+      },
+      "verifierConfidence": 0.5,
+      "verifierConcerns": [
+        "The title field '1666' is a date, but it seems to be extracted as the title. The actual title of the event is not clear from the source page text.",
+        "The date field '1666-01-01' seems to be a specific date, but the source page text mentions '1666' as a year with a specific date '7. ožujka' mentioned in the same paragraph. It is unclear if the event takes place on January 1st or March 7th.",
+        "The venue field 'Korčula' is correct, but the source page text mentions 'Korčula' as a town, and it is not clear if the venue is specifically the 'Korčula' mentioned in the text or a different location within the town.",
+        "The category field 'folklore' seems to be correct, but the source page text mentions 'Moreška' as a traditional sword dance, which could be classified under multiple categories.",
+        "The source page text mentions multiple sections, including 'Povijest' (History), 'Sekcije' (Sections), and 'Iskustvo' (Experience), which could be related to the event, but it is unclear how they are connected to the specific event mentioned in the extracted candidate."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.5"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1666-03-07-arrival-on-the-island",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Dolazak na otok",
+        "en": "Arrival on the island",
+        "de": "Ankunft auf der Insel",
+        "it": "Arrivo sull'isola",
+        "sl": "Prihod na otok",
+        "fr": "Arrivée sur l'île",
+        "date": "1666-03-07",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1666-03-07-arrival-on-the-island"
+      },
+      "verifierConfidence": 0.6,
+      "verifierConcerns": [
+        "The title field contains booking-status text ('Kupi ulaznice') instead of just the event/venue name.",
+        "The date field appears to be supported by the source text, but the page contains multiple dates for the same event, which might be a red flag.",
+        "The category field appears to be folklore, but the page contains a section about the event's history, which might be a better description.",
+        "The venue field appears to be supported by the source text, but the page contains a section about the event's location, which might be a better description.",
+        "The town field appears to be supported by the source text, but the page contains a section about the event's location, which might be a better description.",
+        "The page contains a section about the event's history, which might be a better description than the category field.",
+        "The page contains a section about the event's location, which might be a better description than the venue and town fields."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.6"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1883-01-01-1883",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "1883.",
+        "en": "1883",
+        "de": "1883.",
+        "it": "1883.",
+        "sl": "1883.",
+        "fr": "1883.",
+        "date": "1883-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1883-01-01-1883"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field is in two languages, but the extracted title only has one language version ('1883').",
+        "The date field is '1883-01-01' but the source text has a different date 'od 1883.' which might imply that the date is not a specific date but rather a starting year.",
+        "The venue field is 'Korčula' but the source text has 'Korčula · od 1883.' which might imply that the venue is not just 'Korčula' but rather 'Korčula · since 1883'.",
+        "The category field is 'folklore' but the source text has a section about 'Moreška' which is a traditional sword dance and 'Klapa Sveta Cecilija' which is a Dalmatian a cappella group, so the category might be more specific.",
+        "The source text has a section about the history of 'Moreška' which includes dates '1150', '1666', '1883', '1991' so the extracted date '1883-01-01' might not be accurate."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1883-01-01-establishment-of-the-society",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Osnutak društva",
+        "en": "Establishment of the society",
+        "de": "Gründung der Gesellschaft",
+        "it": "Fondazione della società",
+        "sl": "Ustanovitev društva",
+        "fr": "Fondation de la société",
+        "date": "1883-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1883-01-01-establishment-of-the-society"
+      },
+      "verifierConfidence": 0.6,
+      "verifierConcerns": [
+        "The date '1883-01-01' might be incorrect, as the page mentions 'Korčula · od 1883.' which could indicate a start of an era or a year, but not necessarily the exact date of January 1st.",
+        "The venue 'Korčula' might be too general, as the page mentions 'Korčula, Hrvatska' later on, which could indicate a more specific location.",
+        "The category 'folklore' might be too broad, as the page mentions 'Moreška Korčula - Sword Dance Tickets' which could indicate a more specific type of event.",
+        "The title 'Establishment of the society' might be too general, as the page mentions 'Osnutak društva' which could indicate a more specific event, and the description mentions 'Korčulansko pjevačko društvo „Sveta Cecilija",
+        ".",
+        "There is no clear indication of the time of the event, which might be a concern."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.6"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1991-01-01-1991",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "1991.",
+        "en": "1991",
+        "de": "1991.",
+        "it": "1991.",
+        "sl": "1991.",
+        "fr": "1991.",
+        "date": "1991-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1991-01-01-1991"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The extracted date '1991-01-01' does not match any date mentioned in the source page text, which mentions '1991' in the context of the HGD Sveta Cecilija's revival, but does not specify the exact date. This discrepancy could indicate that the extracted date is incorrect.",
+        "The extracted title '1991' is a single number, which is not how the page text presents the information. The page text mentions '1991' in the context of the HGD Sveta Cecilija's revival, but also mentions other events and dates, such as '1883', '1666', and '1150'. This could indicate that the extracted title is too narrow or does not accurately represent the content of the page.",
+        "The extracted venue 'Korčula' is a town, but the page text mentions 'Korčula' as a location, but also includes the phrase 'Knežev prolaz 1, 20260 Korčula' which suggests that the venue is a specific address within the town. This could indicate that the extracted venue is too broad or does not accurately represent the location.",
+        "The extracted category 'folklore' does not match the content of the page, which appears to be about a specific cultural tradition or event, rather than a general category of folklore. This could indicate that the extracted category is incorrect or too broad."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1991-01-01-renewal-of-the-society",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Obnova društva",
+        "en": "Renewal of the society",
+        "de": "Erneuerung der Gesellschaft",
+        "it": "Rinnovamento della società",
+        "sl": "Obnova družbe",
+        "fr": "Renouveau de la société",
+        "date": "1991-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1991-01-01-renewal-of-the-society"
+      },
+      "verifierConfidence": 0.7,
+      "verifierConcerns": [
+        "The title 'Renewal of the society' doesn't appear in the source page text. The correct title is 'Obnova društva' in Croatian or 'Obnova društva' and 'Renewal of the society' in English, but only in the context of the event in 1991. The source page text also mentions 'Moreška Korčula - Sword Dance Tickets' which is a different event.",
+        "The date '1991-01-01' is not explicitly mentioned in the source page text. The event 'Obnova društva' is mentioned as happening in 1991, but the exact date is not specified.",
+        "The venue 'Korčula' is correct, but it's not explicitly mentioned in the source page text. The correct phrase is 'Korčula · od 1883.' which implies that the event is taking place in Korčula, but it's not a direct mention of the venue.",
+        "The category 'folklore' is not explicitly mentioned in the source page text. The event 'Obnova društva' is related to the Moreška tradition, which is a cultural and historical event, but it's not a direct mention of the category 'folklore'."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.7"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1150-01-01-1150",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "1150.",
+        "en": "1150",
+        "de": "1150.",
+        "it": "1150.",
+        "sl": "1150.",
+        "fr": "1150.",
+        "date": "1150-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1150-01-01-1150"
+      },
+      "verifierConfidence": 0.3,
+      "verifierConcerns": [
+        "The date '1150-01-01' appears to be a specific date, but the source text does not support this. The source text mentions '1150' as a year, but it does not specify the date. This could be a case of the date being inferred or assumed, rather than being explicitly stated.",
+        "The venue 'Korčula' is correct, but the source text also mentions 'Lleida, Španjolska' as the location where the Moreška tradition originated in the year 1150. This could be a case of the event being held in multiple locations, but it's not clear from the source text which one is the main location.",
+        "The category 'folklore' is correct, but the source text also mentions 'bojni ritual' (war ritual) and 'kultura baština' (cultural heritage), which could be more specific and accurate categories.",
+        "There is no explicit mention of the event 'Moreška Korčula - Sword Dance' being held on the date '1150-01-01' in the source text. The source text mentions the year 1150 as the origin of the Moreška tradition, but it does not specify the date of the event.",
+        "The source text mentions multiple dates and events related to the Moreška tradition, but it's not clear which one is the specific event being referred to in the extracted candidate. This could be a case of the extracted candidate being a generic or recurring event, rather than a specific one-time event."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.3"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1150-01-01-lleida-spain",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Lleida, Španjolska",
+        "en": "Lleida, Spain",
+        "de": "Lleida, Spanien",
+        "it": "Lleida, Spagna",
+        "sl": "Lleida, Španija",
+        "fr": "Lleida, Espagne",
+        "date": "1150-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1150-01-01-lleida-spain"
+      },
+      "verifierConfidence": 0.2,
+      "verifierConcerns": [
+        "The title field appears to be a translation of 'Lleida, Španjolska' from the source page's Croatian text. However, the source page does not explicitly state that this is the title of an event. Instead, it appears to be a historical note about the origins of the Moreška dance.",
+        "The date field is '1150-01-01', but the source page does not explicitly state that this is the date of the event. Instead, it appears to be a historical note about the origins of the Moreška dance, which is mentioned in two separate sections of the page. The second mention of the date is not explicitly linked to the event, but rather appears to be a standalone historical note.",
+        "The town field is 'korcula', but the source page does not explicitly state that this is the location of the event. Instead, it appears to be the name of the island where the Moreška dance is performed.",
+        "The venue field is 'Korčula', but the source page does not explicitly state that this is the venue of the event. Instead, it appears to be the name of the island where the Moreška dance is performed.",
+        "The category field is 'folklore', but the source page does not explicitly state that this is the category of the event. Instead, it appears to be a general description of the Moreška dance as a traditional folk dance.",
+        "The source page does not explicitly state that the event is a performance of the Moreška dance, but rather appears to be a general description of the dance and its history."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.2"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1666-01-01-1666",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "1666.",
+        "en": "1666",
+        "de": "1666.",
+        "it": "1666.",
+        "sl": "1666.",
+        "fr": "1666.",
+        "date": "1666-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1666-01-01-1666"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The date '1666-01-01' seems to match the date '1666' mentioned in the source page text, but the page text actually mentions 'Korčula, 7. ožujka' (which translates to 'Korčula, 7th March') as the date. This could be a mismatch between the extracted date and the actual date mentioned in the source page text.",
+        "The title '1666' seems to match the title '1666' mentioned in the source page text, but the page text actually mentions 'Moreška' as the main event, and '1666' is just a historical note. This could be a mismatch between the extracted title and the actual title mentioned in the source page text.",
+        "The venue 'Korčula' seems to match the venue mentioned in the source page text, but the page text actually mentions 'Korčula, Hrvatska' as the full location. This could be a mismatch between the extracted venue and the actual venue mentioned in the source page text.",
+        "The category 'folklore' seems to match the description of the event mentioned in the source page text, but the page text actually mentions 'posljednji autentični ratni ples Europe koji se izvodi od 1666.' (which translates to 'the last authentic war dance in Europe that has been performed since 1666.') as the main description. This could be a mismatch between the extracted category and the actual category mentioned in the source page text."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1666-03-07-arrival-on-the-island",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Dolazak na otok",
+        "en": "Arrival on the island",
+        "de": "Ankunft auf der Insel",
+        "it": "Arrivo sull'isola",
+        "sl": "Prihod na otok",
+        "fr": "Arrivée sur l'île",
+        "date": "1666-03-07",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1666-03-07-arrival-on-the-island"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The date 1666-03-07 appears to be correct according to the source text, but it's worth noting that the page also mentions that the same event (arrival on the island) was already happening in 1666, specifically on March 7th, which might imply that the event has already occurred in the past, rather than being a future event.",
+        "The title 'Arrival on the island' is a translation of 'Dolazak na otok', which is a phrase that appears on the page, but it's not entirely clear whether this is the exact title of the event, or just a phrase used in the text to describe it.",
+        "The category 'folklore' seems to be a reasonable fit, given the cultural and historical context of the event, but it's worth noting that the page also mentions that the event is a traditional sword dance, which might be a more specific category.",
+        "The venue 'Korčula' appears to be correct, but it's worth noting that the page also mentions that the event is taking place in Korčula, which might imply that the venue is not just a geographical location, but also a specific performance space or theater.",
+        "The town 'Korčula' appears to be correct, but it's worth noting that the page also mentions that the event is taking place in Korčula, which might imply that the town and venue are one and the same.",
+        "There is no clear indication of the time of the event, which might be a concern, given that the page mentions that the event has been taking place since 1666, which might imply that the time is not fixed, but rather varies depending on the specific performance or season."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1883-01-01-1883",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "1883.",
+        "en": "1883",
+        "de": "1883.",
+        "it": "1883.",
+        "sl": "1883.",
+        "fr": "1883.",
+        "date": "1883-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1883-01-01-1883"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The 'date' field is not explicitly mentioned in the provided source text. The text mentions 'od 1883.' which could imply 'since 1883', but it's not clear if this is the same date as the one mentioned in the extracted candidate. This could be a misinterpretation of the source text.",
+        "The 'venue' field is not explicitly mentioned in the provided source text. The text mentions 'Korčula' multiple times, but it's not clear if this is the specific venue for the event mentioned in the extracted candidate. This could be a misinterpretation of the source text.",
+        "The category 'folklore' seems to be a reasonable match for the event described in the source text, but it's not explicitly mentioned. The text does mention 'tradicija bojnog plesa i glazbe' which could be translated to 'tradition of the sword dance and music', which is related to folklore. However, it's not a direct match.",
+        "The extracted candidate mentions a specific date '1883-01-01' which is not explicitly mentioned in the source text. The text mentions 'od 1883.' which could imply 'since 1883', but it's not clear if this is the same date as the one mentioned in the extracted candidate. This could be a misinterpretation of the source text.",
+        "The extracted candidate mentions a specific time which is not explicitly mentioned in the source text. The text mentions 'izvedbe sezone 2026' which could imply 'performances of the season 2026', but it's not clear if this is the same time as the one mentioned in the extracted candidate. This could be a misinterpretation of the source text."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1883-01-01-establishment-of-the-society",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Osnutak društva",
+        "en": "Establishment of the society",
+        "de": "Gründung der Gesellschaft",
+        "it": "Fondazione della società",
+        "sl": "Ustanovitev društva",
+        "fr": "Fondation de la société",
+        "date": "1883-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1883-01-01-establishment-of-the-society"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The page contains multiple mentions of '1883' as a year, but the 'date' field in the candidate only specifies '1883-01-01'. It's unclear whether this is the specific date being referred to or a more general reference to the year. The text near this listing does not clearly support the specific date '1883-01-01'.",
+        "The title 'Establishment of the society' seems to be a translation of 'Osnutak društva', but the source page text does not explicitly state 'Establishment of the society' as the title. Instead, it appears as a subheading under the main title 'Moreška Korčula - Sword Dance Tickets'. The text near this listing does not clearly support the title 'Establishment of the society'."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1991-01-01-1991",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "1991.",
+        "en": "1991",
+        "de": "1991.",
+        "it": "1991.",
+        "sl": "1991.",
+        "fr": "1991.",
+        "date": "1991-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1991-01-01-1991"
+      },
+      "verifierConfidence": 0.5,
+      "verifierConcerns": [
+        "The title '1991' may be an abbreviation or a shortened version of the actual title, which could be '1991 - Obnova društva' or something similar. The source text mentions '1991' as a year, but it's not clear if it's the full title.",
+        "The date '1991-01-01' may not be accurate. The source text mentions '1991' as a year, but it's not clear if it's a specific date or a range of dates. Additionally, the source text mentions 'Slobodna Hrvatska' (Free Croatia) as the event, which could imply a different date or a range of dates.",
+        "The venue 'Korčula' may be correct, but it's not clear if it's the exact venue or a broader location. The source text mentions 'Korčula' as the location, but it's not clear if it's the specific venue where the event takes place.",
+        "The category 'folklore' may not be accurate. The source text mentions 'moreška', 'puhački orkestar', 'klapa', and 'zbor', which could imply different categories or subcategories.",
+        "There is no explicit mention of the time of the event in the source text. It's possible that the event takes place at a specific time, but it's not clear what that time is.",
+        "The source text mentions 'izvedbe sezone 2026' (performances of the 2026 season), which could imply that the event takes place in 2026, not 1991. This could be a discrepancy between the extracted candidate and the source text."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.5"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-1991-01-01-renewal-of-the-society",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-05T14:30:52.925Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Obnova društva",
+        "en": "Renewal of the society",
+        "de": "Wiederherstellung der Gesellschaft",
+        "it": "Rinascita della società",
+        "sl": "Obnova družbe",
+        "fr": "Renaissance de la société",
+        "date": "1991-01-01",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-1991-01-01-renewal-of-the-society"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field 'Renewal of the society' may be an embellishment of the original text, which only mentions 'Obnova društva' (Renewal of the society) without specifying the English translation.",
+        "The category field 'folklore' does not match the page's description, which focuses on the Moreška tradition and its cultural significance.",
+        "The venue field 'Korčula' is correct, but it may be worth noting that the page also mentions other locations, such as Lleida, Spain, which is relevant to the history of the Moreška tradition.",
+        "The date field '1991-01-01' appears to be correct, but it may be worth noting that the page mentions multiple dates and events, including the founding of the HGD Sveta Cecilija in 1883 and the renewal of the society in 1991.",
+        "The town field 'korcula' is correct, but it may be worth noting that the page also mentions the island of Korčula, which is a larger geographical area than the town of Korčula."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

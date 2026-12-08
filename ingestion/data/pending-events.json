@@ -34977,6 +34977,110 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-07-christmas-fair-lipa-ric",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-08T17:05:11.591Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Božićni sajam – Lipa rič",
+        "en": "Christmas Fair – Lipa rič",
+        "de": "Weihnachtsmarkt – Lipa singt",
+        "it": "Mercatino di Natale – Lipa canta",
+        "sl": "Božični sajam – Lipa pev",
+        "fr": "Marché de Noël – Lipa chante",
+        "date": "2026-12-07",
+        "time": "N/A",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "kids",
+          "festival"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-07-christmas-fair-lipa-ric"
+      },
+      "verifierConfidence": 0.95,
+      "verifierConcerns": [],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-04-christmas-workshop-of-the-merry-craftsman",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-08T17:05:11.591Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Božićna radionica šašavog majstora",
+        "en": "Christmas Workshop of the Merry Craftsman",
+        "de": "Weihnachtswerkstatt des verrückten Meisters",
+        "it": "Bottega di Natale del maestro pazzo",
+        "sl": "Božična delavnica šašavega mojstra",
+        "fr": "Atelier de Noël du maître fou",
+        "date": "2026-12-04",
+        "time": "N/A",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "kids",
+          "festival"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-04-christmas-workshop-of-the-merry-craftsman"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The extracted candidate mentions that the event is a 'Christmas Workshop of the Merry Craftsman', but the source page text only mentions 'Božićna radionica šašavog majstora' which translates to 'Christmas Workshop of the Merry Craftsman' as well. However, the source page text does not explicitly mention the word 'merry'. It's possible that the extracted candidate's title is slightly embellished or that the source page text uses a different word for 'merry'."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-12-12-blato-u-bozicnoj-prici-etnografskog-muzeja-u-zagrebu-saturda",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-08T17:05:11.591Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Blato u Božićnoj priči Etnografskog muzeja u Zagrebu (subota, 12.12.2026.)",
+        "en": "Blato u Božićnoj priči Etnografskog muzeja u Zagrebu (Saturday, 12.12.2026.)",
+        "de": "Blato u Božićnoj priči Etnografskog muzeja u Zagrebu (Samstag, 12.12.2026.)",
+        "it": "Blato u Božićnoj priči Etnografskog muzeja u Zagrebu (sabato, 12.12.2026.)",
+        "sl": "Blato v božični pripovedi Etnografskega muzeja v Zagrebu (sobota, 12.12.2026.)",
+        "fr": "La boue dans l'histoire de Noël du Musée ethnographique de Zagreb (samedi, 12.12.2026.)",
+        "date": "2026-12-12",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-12-12-blato-u-bozicnoj-prici-etnografskog-muzeja-u-zagrebu-saturda"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The date '12.12.2026' appears to be mentioned in the event description, but the source page also mentions an event 'Okusi mirisi zavičaja – Božićni sajam u Blatu / subota, 05.12.2026.' which is held on a different date. It's unclear if the extracted date is correct or if it's referring to a different event.",
+        "The title 'Blato u Božićnoj priči Etnografskog muzeja u Zagrebu' appears to be a direct quote from the source page, but it's not entirely clear if the extracted title is a translation or an original text. The source page also mentions 'Božićno novogodišnji program Općine Blato 2026.' which could be related to the event.",
+        "The venue 'Blato' is mentioned in the event description, but the source page also mentions 'Trg Dr. Franje Tuđmana 4' as the address of the Turistička Zajednica Općine Blato. It's unclear if the extracted venue is correct or if it's referring to a different location.",
+        "The category 'folklore' appears to be a general term and not a specific category mentioned in the source page. The source page mentions 'Događanja' (Events) as a category, but it's not clear if the extracted category is related to the event."
+      ],
+      "blockingReasons": [
+        "duplicate-id"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

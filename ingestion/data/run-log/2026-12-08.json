@@ -1,0 +1,2999 @@
+{
+  "runDate": "2026-12-08",
+  "shadow": false,
+  "sources": [
+    {
+      "sourceId": "visit-korcula",
+      "url": "https://visitkorcula.eu/en/events/",
+      "published": 0,
+      "review": 3
+    },
+    {
+      "sourceId": "visit-korcula-racisce",
+      "url": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+      "published": 0,
+      "review": 10
+    },
+    {
+      "sourceId": "centar-kulture-korcula",
+      "url": "https://kulturakorcula.hr/kino-najave/",
+      "published": 2,
+      "review": 16
+    },
+    {
+      "sourceId": "visit-lumbarda",
+      "url": "https://www.visitlumbarda.eu/",
+      "published": 0,
+      "review": 4
+    },
+    {
+      "sourceId": "tz-vela-luka",
+      "url": "https://tzvelaluka.hr/",
+      "published": 0,
+      "review": 3
+    },
+    {
+      "sourceId": "tz-blato",
+      "url": "https://tzo-blato.hr/en/",
+      "published": 0,
+      "review": 3
+    },
+    {
+      "sourceId": "visit-orebic",
+      "url": "https://visitorebic-croatia.hr/",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/",
+      "published": 0,
+      "review": 7
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/tickets",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "blue-korcula",
+      "url": "https://bluekorcula.com/club",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "blue-korcula",
+      "url": "https://core-event.co/en/search?query=Kor%C4%8Dula",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "la-banya",
+      "url": "https://labanya.hr",
+      "published": 0,
+      "review": 4
+    },
+    {
+      "sourceId": "core-event-korcula",
+      "url": "https://core-event.co/en/search?query=Kor%C4%8Dula",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "core-event-korcula",
+      "url": "https://core-event.co/en/search?query=Korcula",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "adriatic-pearl-weekly-events",
+      "url": "https://adriaticpearlkorcula.com/weeklyevents",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/zrnovo/",
+      "published": 0,
+      "review": 1
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/pupnat/",
+      "published": 0,
+      "review": 2
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/cara/",
+      "published": 0,
+      "review": 2
+    },
+    {
+      "sourceId": "zrnovo-local-sources",
+      "url": "https://www.zrnovo.com/",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "cara-zavalatica-local-sources",
+      "url": "https://www.korculainfo.com/cara/",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "smokvica-brna-expanded",
+      "url": "https://visitsmokvicabrna.com/",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "aminess-korcula-entertainment",
+      "url": "https://www.aminess.com/en/accommodation/hotels-and-resorts/korcula/marko-polo-hotel-by-aminess/aminess-entertainment/",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "hajduk-split-fixtures",
+      "url": "https://hajduk.hr/utakmice",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "hajduk-split-fixtures",
+      "url": "https://www.sofascore.com/football/team/hnk-hajduk-split/2036",
+      "published": 0,
+      "review": 0
+    }
+  ],
+  "errors": [
+    {
+      "sourceId": "visit-orebic",
+      "url": "https://visitorebic-croatia.hr/",
+      "stage": "fetch",
+      "error": "socket hang up"
+    },
+    {
+      "sourceId": "blue-korcula",
+      "url": "https://core-event.co/en/search?query=Kor%C4%8Dula",
+      "stage": "fetch",
+      "error": "Safe retrieval blocked: http-error:403"
+    },
+    {
+      "sourceId": "core-event-korcula",
+      "url": "https://core-event.co/en/search?query=Kor%C4%8Dula",
+      "stage": "fetch",
+      "error": "Safe retrieval blocked: http-error:403"
+    },
+    {
+      "sourceId": "core-event-korcula",
+      "url": "https://core-event.co/en/search?query=Korcula",
+      "stage": "fetch",
+      "error": "Safe retrieval blocked: http-error:403"
+    },
+    {
+      "sourceId": "adriatic-pearl-weekly-events",
+      "url": "https://adriaticpearlkorcula.com/weeklyevents",
+      "stage": "fetch",
+      "error": "Safe retrieval blocked: http-error:404"
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/cara/",
+      "stage": "translate",
+      "candidateId": "ai-korculainfo-guides-2023-07-25-sveti-jakov-pilgrimage-25-7",
+      "error": "Model call failed: http-error:429:{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (7ef45b5c-07eb-4e82-bfe3-79112fcd94fe)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/cara/",
+      "stage": "verify",
+      "candidateId": "ai-korculainfo-guides-2023-07-25-sveti-jakov-pilgrimage-25-7",
+      "error": "Model call failed: http-error:429:{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (363607e0-c176-49b2-8d8e-36a48107e949)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/cara/",
+      "stage": "translate",
+      "candidateId": "ai-korculainfo-guides-2023-09-01-harvest-season",
+      "error": "Model call failed: http-error:429:{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (aba63845-6f96-41f7-b10c-64534b3aeb40)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/cara/",
+      "stage": "verify",
+      "candidateId": "ai-korculainfo-guides-2023-09-01-harvest-season",
+      "error": "Model call failed: http-error:429:{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (489b9ec5-5a1c-436d-9162-b4335bbde503)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "sourceId": "zrnovo-local-sources",
+      "url": "https://www.zrnovo.com/",
+      "stage": "extract",
+      "error": "Model call failed: http-error:429:{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (1b1c0f9c-409b-49c8-840d-b28fb72fe5c2)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "sourceId": "cara-zavalatica-local-sources",
+      "url": "https://www.korculainfo.com/cara/",
+      "stage": "extract",
+      "error": "Model call failed: http-error:429:{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (868c180d-79ee-473c-b5f3-19b9f9b40367)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "sourceId": "smokvica-brna-expanded",
+      "url": "https://visitsmokvicabrna.com/",
+      "stage": "extract",
+      "error": "Model call failed: http-error:429:{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (5959e877-36f1-4c5e-bd99-568ddd3205ae)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "sourceId": "aminess-korcula-entertainment",
+      "url": "https://www.aminess.com/en/accommodation/hotels-and-resorts/korcula/marko-polo-hotel-by-aminess/aminess-entertainment/",
+      "stage": "extract",
+      "error": "Model call failed: http-error:429:{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (8d46f38e-9418-4630-a993-3fbbff49518b)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "sourceId": "hajduk-split-fixtures",
+      "url": "https://hajduk.hr/utakmice",
+      "stage": "extract",
+      "error": "Model call failed: http-error:429:{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (54830322-0fe2-4673-a117-1754188455c3)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "sourceId": "hajduk-split-fixtures",
+      "url": "https://www.sofascore.com/football/team/hnk-hajduk-split/2036",
+      "stage": "fetch",
+      "error": "Safe retrieval blocked: http-error:403"
+    }
+  ],
+  "rejectedCandidates": [
+    {
+      "sourceId": "tz-blato",
+      "url": "https://tzo-blato.hr/en/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Božićno novogodišnji program Općine Blato 2026.",
+        "en": "Božićno novogodišnji program Općine Blato 2026.",
+        "de": "Božićno novogodišnji program Općine Blato 2026.",
+        "it": "Božićno novogodišnji program Općine Blato 2026.",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "time": "",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Prosinac nam donosi najljepše blagdanske trenutke",
+          "de": "Der Dezember bringt uns die schönsten Weihnachtsmomente",
+          "it": "Il mese di dicembre porta con sé i più bei momenti di Natale",
+          "sl": "",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Moreška",
+        "en": "Moreška",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Posljednji autentični ratni ples Europe koji se izvodi od 1666.",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Puhački orkestar",
+        "en": "Puhački orkestar",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Mjedeni zvuk svake izvedbe od 1937. godine.",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Klapa Sveta Cecilija",
+        "en": "Klapa Sveta Cecilija",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Glas prije mača: dalmatinska a cappella, baština UNESCO-a.",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Zbor",
+        "en": "Zbor",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Obnova 2023. Zborski repertoar: folk, sakralno, suvremeno.",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Privatne izvedbe",
+        "en": "Privatne izvedbe",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Dovedite morešku svojoj skupini",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Moreška iskustvo",
+        "en": "Moreška iskustvo",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "kids"
+        ],
+        "desc": {
+          "hr": "Intimni edukativni susret s kostimima, mačevima i dijalogom.",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Bliski susret s tradicijom",
+        "en": "Bliski susret s tradicijom",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "kids"
+        ],
+        "desc": {
+          "hr": "Baština i regalia: kostimi i željezni mačevi izbliza",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/tickets",
+      "reason": "title-is-a-schedule-roundup:Sezona 2026: sve izvedbe",
+      "candidate": {
+        "hr": "Sezona 2026: sve izvedbe",
+        "en": "2026 Season Schedule",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "korcula",
+        "venue": "Ljetno kino, Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Večer otvara klapa, a zatim se moreška pleše uz puhaći orkestar, uz govorni uvod u priču na nekoliko jezika prije same borbe.",
+          "de": "",
+          "it": "",
+          "sl": "",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "blue-korcula",
+      "url": "https://bluekorcula.com/club",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Nightlife Vibes",
+        "en": "Nightlife Vibes",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "korcula",
+        "venue": "Blue Centar Korčula",
+        "cats": [
+          "nightlife"
+        ],
+        "desc": {
+          "hr": "Upoznajte elektrificirajuću noćnu zabavu u Blue Clubu.",
+          "de": "",
+          "it": "",
+          "sl": "",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/zrnovo/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Feast of Sveti Martin",
+        "en": "Feast of the village’s patron saint",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "time": "",
+        "town": "lumbarda",
+        "venue": "Sveti Martin church in Kampus",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "The feast of the village’s patron saint, celebrated at the Sveti Martin church in Kampus.",
+          "de": "",
+          "it": "",
+          "sl": "",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/zrnovo/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Wine making",
+        "en": "Autumn grape harvest and winemaking",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "time": "",
+        "town": "lumbarda",
+        "venue": "Žrnovo",
+        "cats": [
+          "kids"
+        ],
+        "desc": {
+          "hr": "Autumn grape harvest and winemaking is a village tradition still practised in Žrnovo.",
+          "de": "",
+          "it": "",
+          "sl": "",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/pupnat/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Kumpanija",
+        "en": "Kumpanija",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "pupnat",
+        "venue": "Pupnat",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Pupnat je jedno od pet sela na Korčuli koje čuva tradicionalni kumpanija. Izveduje se u ljeto.",
+          "sl": "",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/cara/",
+      "reason": "missing-venue",
+      "candidate": {
+        "hr": "Kumpanija",
+        "en": "Kumpanija",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "cara",
+        "venue": "",
+        "cats": [
+          "kids"
+        ],
+        "desc": {
+          "hr": "Korčulanski kumpanija, jedan od najstarijih i najznačajnijih korčulanskih folklornih uzorka.",
+          "fr": "Le kumpanija de Korčula, l'un des plus anciens et des plus importants des modèles folkloriques de Korčula."
+        }
+      }
+    }
+  ],
+  "totals": {
+    "published": 2,
+    "review": 55,
+    "aiCalls": 183
+  },
+  "aiUsage": [
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:b8534a3ae18c8187cb8e58bc9f051815f5334a51be5df927a8f3773e879f8f51",
+      "promptChars": 11311,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2839,
+        "completion_tokens": 335,
+        "total_tokens": 3174,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.373321533203125
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:b8534a3ae18c8187cb8e58bc9f051815f5334a51be5df927a8f3773e879f8f51",
+      "promptChars": 245,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 83,
+        "completion_tokens": 79,
+        "total_tokens": 162,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.0963990688323975
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:b8534a3ae18c8187cb8e58bc9f051815f5334a51be5df927a8f3773e879f8f51",
+      "promptChars": 4459,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1173,
+        "completion_tokens": 200,
+        "total_tokens": 1373,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 11.804638862609863
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:b8534a3ae18c8187cb8e58bc9f051815f5334a51be5df927a8f3773e879f8f51",
+      "promptChars": 236,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 83,
+        "completion_tokens": 81,
+        "total_tokens": 164,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.166134834289551
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:b8534a3ae18c8187cb8e58bc9f051815f5334a51be5df927a8f3773e879f8f51",
+      "promptChars": 4450,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1175,
+        "completion_tokens": 263,
+        "total_tokens": 1438,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 14.009549140930176
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:b8534a3ae18c8187cb8e58bc9f051815f5334a51be5df927a8f3773e879f8f51",
+      "promptChars": 241,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 84,
+        "completion_tokens": 85,
+        "total_tokens": 169,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.3097245693206787
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:b8534a3ae18c8187cb8e58bc9f051815f5334a51be5df927a8f3773e879f8f51",
+      "promptChars": 4461,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1177,
+        "completion_tokens": 351,
+        "total_tokens": 1528,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 17.08615493774414
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 11782,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3061,
+        "completion_tokens": 1608,
+        "total_tokens": 4669,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 68.67438507080078
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 216,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 81,
+        "completion_tokens": 56,
+        "total_tokens": 137,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.2862019538879395
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 4938,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1400,
+        "completion_tokens": 389,
+        "total_tokens": 1789,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 19.329570770263672
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 231,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 79,
+        "completion_tokens": 67,
+        "total_tokens": 146,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.661510944366455
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 4935,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1397,
+        "completion_tokens": 269,
+        "total_tokens": 1666,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 15.133076667785645
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 220,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 52,
+        "total_tokens": 132,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.1426119804382324
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 4934,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1396,
+        "completion_tokens": 286,
+        "total_tokens": 1682,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 15.721711158752441
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 218,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 56,
+        "total_tokens": 136,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.28208327293396
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 4939,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1397,
+        "completion_tokens": 535,
+        "total_tokens": 1932,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 24.40791893005371
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 245,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 83,
+        "completion_tokens": 79,
+        "total_tokens": 162,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.0963990688323975
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 4965,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1405,
+        "completion_tokens": 415,
+        "total_tokens": 1820,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 20.256729125976562
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 236,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 83,
+        "completion_tokens": 84,
+        "total_tokens": 167,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.270738124847412
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 4954,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1407,
+        "completion_tokens": 220,
+        "total_tokens": 1627,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 13.465738296508789
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 241,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 84,
+        "completion_tokens": 83,
+        "total_tokens": 167,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.2399888038635254
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 4956,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1405,
+        "completion_tokens": 332,
+        "total_tokens": 1737,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 17.36269760131836
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 239,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 83,
+        "completion_tokens": 62,
+        "total_tokens": 145,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.503645896911621
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 4944,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1402,
+        "completion_tokens": 457,
+        "total_tokens": 1859,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 21.708820343017578
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 256,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 84,
+        "completion_tokens": 106,
+        "total_tokens": 190,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 4.0419487953186035
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 4994,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1412,
+        "completion_tokens": 322,
+        "total_tokens": 1734,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 17.042850494384766
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 233,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 67,
+        "total_tokens": 147,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.6656293869018555
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7e3ec13365f89fbdcaed61b44c18d2e570205c78dd8018beaac4f4c2a4c6f4da",
+      "promptChars": 4941,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1399,
+        "completion_tokens": 298,
+        "total_tokens": 1697,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 16.152481079101562
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 17225,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 5312,
+        "completion_tokens": 3379,
+        "total_tokens": 8691,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 139.69619750976562
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 39,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6810930967330933
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10331,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3633,
+        "completion_tokens": 477,
+        "total_tokens": 4110,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 31.594690322875977
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 39,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6810930967330933
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10331,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3633,
+        "completion_tokens": 183,
+        "total_tokens": 3816,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 21.343547821044922
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 213,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 39,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6810930967330933
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10328,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 256,
+        "total_tokens": 3887,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.88066291809082
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 39,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6810930967330933
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10331,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3633,
+        "completion_tokens": 241,
+        "total_tokens": 3874,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.365882873535156
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 39,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6810930967330933
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10331,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3633,
+        "completion_tokens": 417,
+        "total_tokens": 4050,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 29.502620697021484
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 37,
+        "total_tokens": 115,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6113574504852295
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10328,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 17,
+        "total_tokens": 3648,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 15.547252655029297
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 215,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 38,
+        "total_tokens": 116,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6462252140045166
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10330,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3632,
+        "completion_tokens": 346,
+        "total_tokens": 3978,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 27.022886276245117
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 219,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 76,
+        "completion_tokens": 56,
+        "total_tokens": 132,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.2656090259552
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10321,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 312,
+        "total_tokens": 3943,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 25.833261489868164
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 37,
+        "total_tokens": 115,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6113574504852295
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10328,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 422,
+        "total_tokens": 4053,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 29.66872215270996
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 219,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 76,
+        "completion_tokens": 45,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.8820629119873047
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10321,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 250,
+        "total_tokens": 3881,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.67145538330078
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 215,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 38,
+        "total_tokens": 116,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6462252140045166
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10330,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3632,
+        "completion_tokens": 423,
+        "total_tokens": 4055,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 29.70771026611328
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 213,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 40,
+        "total_tokens": 118,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.7159608602523804
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10328,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 8000,
+        "total_tokens": 11631,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 293.8971252441406
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10328,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 302,
+        "total_tokens": 3933,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 25.484582901000977
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 219,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 76,
+        "completion_tokens": 48,
+        "total_tokens": 124,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.9866664409637451
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10321,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 227,
+        "total_tokens": 3858,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 22.869495391845703
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 39,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6810930967330933
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10327,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3632,
+        "completion_tokens": 262,
+        "total_tokens": 3894,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 24.0939884185791
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 37,
+        "total_tokens": 115,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6113574504852295
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10328,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 309,
+        "total_tokens": 3940,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 25.728656768798828
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 42,
+        "total_tokens": 120,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.7856965065002441
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10327,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3632,
+        "completion_tokens": 276,
+        "total_tokens": 3908,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 24.582138061523438
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 223,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 76,
+        "completion_tokens": 56,
+        "total_tokens": 132,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.2656090259552
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10317,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3627,
+        "completion_tokens": 232,
+        "total_tokens": 3859,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.027360916137695
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 37,
+        "total_tokens": 115,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6113574504852295
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:81ef44d9e3c23479f2d36df160279e89714f6b290cf48b829ba118707e0301eb",
+      "promptChars": 10328,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 428,
+        "total_tokens": 4059,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 29.8779296875
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f153d05ed16ba7949be0b223ef8a80fb6272f141f607414755eb3533db2292a8",
+      "promptChars": 16890,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 4979,
+        "completion_tokens": 445,
+        "total_tokens": 5424,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 36.02250289916992
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f153d05ed16ba7949be0b223ef8a80fb6272f141f607414755eb3533db2292a8",
+      "promptChars": 229,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 86,
+        "completion_tokens": 70,
+        "total_tokens": 156,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.7949442863464355
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f153d05ed16ba7949be0b223ef8a80fb6272f141f607414755eb3533db2292a8",
+      "promptChars": 10043,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3315,
+        "completion_tokens": 17,
+        "total_tokens": 3332,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 14.245786666870117
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f153d05ed16ba7949be0b223ef8a80fb6272f141f607414755eb3533db2292a8",
+      "promptChars": 239,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 90,
+        "completion_tokens": 74,
+        "total_tokens": 164,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.950889825820923
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f153d05ed16ba7949be0b223ef8a80fb6272f141f607414755eb3533db2292a8",
+      "promptChars": 10069,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3319,
+        "completion_tokens": 129,
+        "total_tokens": 3448,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 18.167457580566406
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f153d05ed16ba7949be0b223ef8a80fb6272f141f607414755eb3533db2292a8",
+      "promptChars": 231,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 83,
+        "completion_tokens": 71,
+        "total_tokens": 154,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.8174564838409424
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f153d05ed16ba7949be0b223ef8a80fb6272f141f607414755eb3533db2292a8",
+      "promptChars": 10041,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3312,
+        "completion_tokens": 167,
+        "total_tokens": 3479,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 19.463605880737305
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f153d05ed16ba7949be0b223ef8a80fb6272f141f607414755eb3533db2292a8",
+      "promptChars": 222,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 66,
+        "total_tokens": 146,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.6307616233825684
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f153d05ed16ba7949be0b223ef8a80fb6272f141f607414755eb3533db2292a8",
+      "promptChars": 10022,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3307,
+        "completion_tokens": 117,
+        "total_tokens": 3424,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 17.699621200561523
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f30851689a855c2067394c3203fa0a01f2ef530b839e41d6164d951363d1cf26",
+      "promptChars": 14278,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 4225,
+        "completion_tokens": 495,
+        "total_tokens": 4720,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 34.660499572753906
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f30851689a855c2067394c3203fa0a01f2ef530b839e41d6164d951363d1cf26",
+      "promptChars": 276,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 98,
+        "completion_tokens": 8000,
+        "total_tokens": 8098,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.34625244140625
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f30851689a855c2067394c3203fa0a01f2ef530b839e41d6164d951363d1cf26",
+      "promptChars": 276,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 98,
+        "completion_tokens": 153,
+        "total_tokens": 251,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 5.738396644592285
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f30851689a855c2067394c3203fa0a01f2ef530b839e41d6164d951363d1cf26",
+      "promptChars": 7486,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2581,
+        "completion_tokens": 173,
+        "total_tokens": 2754,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 16.66214370727539
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f30851689a855c2067394c3203fa0a01f2ef530b839e41d6164d951363d1cf26",
+      "promptChars": 255,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 91,
+        "completion_tokens": 8000,
+        "total_tokens": 8091,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.3174133300781
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f30851689a855c2067394c3203fa0a01f2ef530b839e41d6164d951363d1cf26",
+      "promptChars": 255,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 91,
+        "completion_tokens": 8000,
+        "total_tokens": 8091,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.3174133300781
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f30851689a855c2067394c3203fa0a01f2ef530b839e41d6164d951363d1cf26",
+      "promptChars": 255,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 91,
+        "completion_tokens": 111,
+        "total_tokens": 202,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 4.245117664337158
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f30851689a855c2067394c3203fa0a01f2ef530b839e41d6164d951363d1cf26",
+      "promptChars": 7443,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2565,
+        "completion_tokens": 318,
+        "total_tokens": 2883,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 21.652080535888672
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f30851689a855c2067394c3203fa0a01f2ef530b839e41d6164d951363d1cf26",
+      "promptChars": 255,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 91,
+        "completion_tokens": 109,
+        "total_tokens": 200,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 4.175382137298584
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f30851689a855c2067394c3203fa0a01f2ef530b839e41d6164d951363d1cf26",
+      "promptChars": 7443,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2565,
+        "completion_tokens": 225,
+        "total_tokens": 2790,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 18.409372329711914
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:d172502d8cd80cdf276065fa542ede479f46b5e338244f92faa988f896d4f5c0",
+      "promptChars": 14559,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 4040,
+        "completion_tokens": 1287,
+        "total_tokens": 5327,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 61.513885498046875
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:d172502d8cd80cdf276065fa542ede479f46b5e338244f92faa988f896d4f5c0",
+      "promptChars": 255,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 100,
+        "completion_tokens": 76,
+        "total_tokens": 176,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.0618109703063965
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:d172502d8cd80cdf276065fa542ede479f46b5e338244f92faa988f896d4f5c0",
+      "promptChars": 7782,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2409,
+        "completion_tokens": 300,
+        "total_tokens": 2709,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 20.38196563720703
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:d172502d8cd80cdf276065fa542ede479f46b5e338244f92faa988f896d4f5c0",
+      "promptChars": 279,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 102,
+        "completion_tokens": 8000,
+        "total_tokens": 8102,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.36273193359375
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:d172502d8cd80cdf276065fa542ede479f46b5e338244f92faa988f896d4f5c0",
+      "promptChars": 279,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 102,
+        "completion_tokens": 189,
+        "total_tokens": 291,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 7.010112762451172
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:d172502d8cd80cdf276065fa542ede479f46b5e338244f92faa988f896d4f5c0",
+      "promptChars": 7799,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2417,
+        "completion_tokens": 194,
+        "total_tokens": 2611,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 16.718923568725586
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:d172502d8cd80cdf276065fa542ede479f46b5e338244f92faa988f896d4f5c0",
+      "promptChars": 262,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 105,
+        "completion_tokens": 83,
+        "total_tokens": 188,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.3264787197113037
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:d172502d8cd80cdf276065fa542ede479f46b5e338244f92faa988f896d4f5c0",
+      "promptChars": 7796,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2421,
+        "completion_tokens": 327,
+        "total_tokens": 2748,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 21.372817993164062
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 15306,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 4597,
+        "completion_tokens": 1973,
+        "total_tokens": 6570,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 87.72724914550781
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 283,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 94,
+        "completion_tokens": 142,
+        "total_tokens": 236,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 5.338376522064209
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 8536,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2955,
+        "completion_tokens": 273,
+        "total_tokens": 3228,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 21.689268112182617
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 230,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 68,
+        "total_tokens": 148,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.7004971504211426
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 8436,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2926,
+        "completion_tokens": 276,
+        "total_tokens": 3202,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 21.6744327545166
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 288,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 107,
+        "completion_tokens": 192,
+        "total_tokens": 299,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 7.135309219360352
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 8555,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2982,
+        "completion_tokens": 514,
+        "total_tokens": 3496,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 30.203617095947266
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 218,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 44,
+        "total_tokens": 122,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.855432152748108
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 8413,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2920,
+        "completion_tokens": 411,
+        "total_tokens": 3331,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 26.35687828063965
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 218,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 8000,
+        "total_tokens": 8078,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.2638854980469
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 218,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 44,
+        "total_tokens": 122,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.855432152748108
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 8413,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2920,
+        "completion_tokens": 251,
+        "total_tokens": 3171,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 20.778026580810547
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 218,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 44,
+        "total_tokens": 122,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.855432152748108
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 8413,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2920,
+        "completion_tokens": 301,
+        "total_tokens": 3221,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 22.52141571044922
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 218,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 45,
+        "total_tokens": 123,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.8903000354766846
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:209a465b713386092fc62676342f7c2c3173c0e0b399735fbe942d1309cd70f2",
+      "promptChars": 8413,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2920,
+        "completion_tokens": 383,
+        "total_tokens": 3303,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 25.380578994750977
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:e8e007e6cf171b6d54366d27ffa410f0a561b6bf61c9247510b4d918668c1550",
+      "promptChars": 11209,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2925,
+        "completion_tokens": 190,
+        "total_tokens": 3115,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 18.671682357788086
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:ce3b1987792b387a421bb820e9b3520b5141d132493a8aefde251f745db826df",
+      "promptChars": 12187,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3098,
+        "completion_tokens": 152,
+        "total_tokens": 3250,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 18.059215545654297
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c39688f0702dd2a17be8c0c7978719f49988efcd4e890fbb52f9c32ea0898593",
+      "promptChars": 14662,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3555,
+        "completion_tokens": 880,
+        "total_tokens": 4435,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 45.32517623901367
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c39688f0702dd2a17be8c0c7978719f49988efcd4e890fbb52f9c32ea0898593",
+      "promptChars": 280,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 89,
+        "completion_tokens": 161,
+        "total_tokens": 250,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 5.980271816253662
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c39688f0702dd2a17be8c0c7978719f49988efcd4e890fbb52f9c32ea0898593",
+      "promptChars": 8039,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1934,
+        "completion_tokens": 309,
+        "total_tokens": 2243,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 18.739458084106445
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c39688f0702dd2a17be8c0c7978719f49988efcd4e890fbb52f9c32ea0898593",
+      "promptChars": 288,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 146,
+        "total_tokens": 238,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 5.469610214233398
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c39688f0702dd2a17be8c0c7978719f49988efcd4e890fbb52f9c32ea0898593",
+      "promptChars": 8046,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1940,
+        "completion_tokens": 498,
+        "total_tokens": 2438,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 25.354188919067383
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c39688f0702dd2a17be8c0c7978719f49988efcd4e890fbb52f9c32ea0898593",
+      "promptChars": 279,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 91,
+        "completion_tokens": 165,
+        "total_tokens": 256,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 6.127980709075928
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c39688f0702dd2a17be8c0c7978719f49988efcd4e890fbb52f9c32ea0898593",
+      "promptChars": 8051,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1943,
+        "completion_tokens": 323,
+        "total_tokens": 2266,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 19.26467514038086
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c39688f0702dd2a17be8c0c7978719f49988efcd4e890fbb52f9c32ea0898593",
+      "promptChars": 280,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 149,
+        "total_tokens": 241,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 5.574213981628418
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c39688f0702dd2a17be8c0c7978719f49988efcd4e890fbb52f9c32ea0898593",
+      "promptChars": 8027,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1942,
+        "completion_tokens": 259,
+        "total_tokens": 2201,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 17.029014587402344
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:305f2d61fd3d37e3ab1796ecf6f991447255c9afd3e9014e146184245962a778",
+      "promptChars": 20026,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 5545,
+        "completion_tokens": 444,
+        "total_tokens": 5989,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 38.31874084472656
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:305f2d61fd3d37e3ab1796ecf6f991447255c9afd3e9014e146184245962a778",
+      "promptChars": 211,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 41,
+        "total_tokens": 119,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.750828742980957
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:305f2d61fd3d37e3ab1796ecf6f991447255c9afd3e9014e146184245962a778",
+      "promptChars": 13565,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3960,
+        "completion_tokens": 89,
+        "total_tokens": 4049,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 19.412742614746094
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:a12a46c119b864dc6620b09fbc35c6915245f8d707da18ad00ea11a6fec1561e",
+      "promptChars": 18469,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 4970,
+        "completion_tokens": 444,
+        "total_tokens": 5414,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 35.95056915283203
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:a12a46c119b864dc6620b09fbc35c6915245f8d707da18ad00ea11a6fec1561e",
+      "promptChars": 252,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 88,
+        "completion_tokens": 112,
+        "total_tokens": 200,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 4.267630100250244
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:a12a46c119b864dc6620b09fbc35c6915245f8d707da18ad00ea11a6fec1561e",
+      "promptChars": 12018,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3398,
+        "completion_tokens": 421,
+        "total_tokens": 3819,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 28.67422866821289
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:a12a46c119b864dc6620b09fbc35c6915245f8d707da18ad00ea11a6fec1561e",
+      "promptChars": 237,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 82,
+        "completion_tokens": 76,
+        "total_tokens": 158,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.9876768589019775
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:a12a46c119b864dc6620b09fbc35c6915245f8d707da18ad00ea11a6fec1561e",
+      "promptChars": 11991,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3388,
+        "completion_tokens": 109,
+        "total_tokens": 3497,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 17.754281997680664
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 19494,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 5232,
+        "completion_tokens": 529,
+        "total_tokens": 5761,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 39.9933967590332
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 244,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (00f4d7ad-5a97-498b-b117-43403a7d51b5)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 244,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (cae4bd8f-0ea2-43d7-b41d-d744b7966b1e)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 244,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (8402e87c-2e2e-4d95-9f30-8f83b21f986c)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 244,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (836c195f-6b0c-416b-a554-8acb098c8256)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 244,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (27e4261b-0a85-4b7f-8699-df8fb5bbc702)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 244,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (7ef45b5c-07eb-4e82-bfe3-79112fcd94fe)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13069,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c3de1507-1b14-4591-a98d-d9dc8eebd03d)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13069,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (50aa2345-5346-4f1f-976c-f63bcb20e0f4)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13069,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e5ea1c6a-44e4-4db3-9f51-fc7f9af1be5b)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13069,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (88f894b5-b366-4884-a88c-8582afd12549)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13069,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (a612a54d-6abb-4a8e-859a-f2edcb7a2456)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13069,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (363607e0-c176-49b2-8d8e-36a48107e949)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 228,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (9c8807fc-9f0e-457c-b0f4-09197f09f4ce)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 228,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (59fce1c7-1bfd-4283-9953-505eccb2b2ca)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 228,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c5ed74c3-598c-42df-a8cb-7bb4cbf1aaa5)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 228,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (cead8ced-190f-4f94-9643-1d5d04793d71)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 228,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (71b03173-c68c-46ff-992d-7253d44343b0)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 228,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (aba63845-6f96-41f7-b10c-64534b3aeb40)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13021,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (57660f74-289f-4f34-80d0-b6434b04ee7f)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13021,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (397b4ac1-6846-4cc5-b9b0-e2c1ae23d2d6)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13021,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (30d0e008-b362-4aaf-aa1f-9245382bd8f9)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13021,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (49aff2f4-f3fe-41ad-a5d3-7d2a1f7c664f)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13021,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (42298f08-810c-48b3-9c28-0bca013651ce)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13021,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (489b9ec5-5a1c-436d-9162-b4335bbde503)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:6c6142afe8835fd0d7649407b2ad457eac298a8310159c29060cd363b96c8d61",
+      "promptChars": 10892,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (a9e07ac1-1c97-4100-8110-44faf681e63c)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:6c6142afe8835fd0d7649407b2ad457eac298a8310159c29060cd363b96c8d61",
+      "promptChars": 10892,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (2e6b67c8-16f7-4dcd-8196-1cf5c756a5d8)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:6c6142afe8835fd0d7649407b2ad457eac298a8310159c29060cd363b96c8d61",
+      "promptChars": 10892,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (9bf81d66-106e-4e33-bfa9-31aac0b001a3)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:6c6142afe8835fd0d7649407b2ad457eac298a8310159c29060cd363b96c8d61",
+      "promptChars": 10892,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (b9323d7e-654d-4fc5-a6a5-d78af4c45d8c)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:6c6142afe8835fd0d7649407b2ad457eac298a8310159c29060cd363b96c8d61",
+      "promptChars": 10892,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (fa5291f2-2be5-40dd-928c-78a68557b978)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:6c6142afe8835fd0d7649407b2ad457eac298a8310159c29060cd363b96c8d61",
+      "promptChars": 10892,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (1b1c0f9c-409b-49c8-840d-b28fb72fe5c2)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 19878,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (322b0d00-35db-41f1-a3b6-f8ef7903b7cd)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 19878,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f4554655-4a14-4bf4-bfbd-87da2e9a61d5)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 19878,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (9f7fcdc9-8ec8-4ebc-9ff1-93612509575b)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 19878,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (94d1b2ec-a00f-4aa3-81ab-739c55e48a29)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 19878,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (2dad3cf4-7172-4626-8ebe-eecd56d41fb7)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 19878,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (868c180d-79ee-473c-b5f3-19b9f9b40367)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:2737fb45f2a046b4808288caf6e17440f07230f1d13e44f6b713522a72aa502e",
+      "promptChars": 12226,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c6f0ac78-717b-4976-8cfa-24d32a51cd76)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:2737fb45f2a046b4808288caf6e17440f07230f1d13e44f6b713522a72aa502e",
+      "promptChars": 12226,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (342f5e66-7902-45c0-8d05-15867550b783)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:2737fb45f2a046b4808288caf6e17440f07230f1d13e44f6b713522a72aa502e",
+      "promptChars": 12226,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (cefddcf8-8107-4bce-be13-26d7200474cf)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:2737fb45f2a046b4808288caf6e17440f07230f1d13e44f6b713522a72aa502e",
+      "promptChars": 12226,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f0d064c3-321f-4ef2-bdfb-7d637aebf9b4)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:2737fb45f2a046b4808288caf6e17440f07230f1d13e44f6b713522a72aa502e",
+      "promptChars": 12226,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (f5697fa6-499c-4fef-aad2-7dbb4c8e5d60)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:2737fb45f2a046b4808288caf6e17440f07230f1d13e44f6b713522a72aa502e",
+      "promptChars": 12226,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (5959e877-36f1-4c5e-bd99-568ddd3205ae)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32591d577e67b32a3150325ef28854ed2c7858e0759eb4875f40d147759c659c",
+      "promptChars": 22507,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (0e8432a0-b1d5-45d2-98b9-2c1357ce52fa)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32591d577e67b32a3150325ef28854ed2c7858e0759eb4875f40d147759c659c",
+      "promptChars": 22507,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (58d7c33a-8039-4f46-a2e9-65f2cff26e88)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32591d577e67b32a3150325ef28854ed2c7858e0759eb4875f40d147759c659c",
+      "promptChars": 22507,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (8394c517-5b79-44af-8edc-9a68a9930659)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32591d577e67b32a3150325ef28854ed2c7858e0759eb4875f40d147759c659c",
+      "promptChars": 22507,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (e59d743a-652d-4382-8f74-770c3fd618d1)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32591d577e67b32a3150325ef28854ed2c7858e0759eb4875f40d147759c659c",
+      "promptChars": 22507,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (1809e87c-331c-4a16-8536-6d7eb79ef972)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32591d577e67b32a3150325ef28854ed2c7858e0759eb4875f40d147759c659c",
+      "promptChars": 22507,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (8d46f38e-9418-4630-a993-3fbbff49518b)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:de1d0a38f19761af53a880b93b6bc643819c0f36a4f44c2bb726950053621690",
+      "promptChars": 11033,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (7c345917-59da-4f25-b1e1-94eadadf7f3e)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:de1d0a38f19761af53a880b93b6bc643819c0f36a4f44c2bb726950053621690",
+      "promptChars": 11033,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (36f3c104-666b-4ed9-8132-e80236f6cc6b)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:de1d0a38f19761af53a880b93b6bc643819c0f36a4f44c2bb726950053621690",
+      "promptChars": 11033,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (ec25a176-b4dc-43cd-9629-9cdac37894cf)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:de1d0a38f19761af53a880b93b6bc643819c0f36a4f44c2bb726950053621690",
+      "promptChars": 11033,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (79b297b9-ad37-4b98-9b25-afd161ce1357)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:de1d0a38f19761af53a880b93b6bc643819c0f36a4f44c2bb726950053621690",
+      "promptChars": 11033,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (492cc0c6-b157-4a27-8560-c962cbc25ab6)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:de1d0a38f19761af53a880b93b6bc643819c0f36a4f44c2bb726950053621690",
+      "promptChars": 11033,
+      "success": false,
+      "status": 429,
+      "body": "{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (54830322-0fe2-4673-a117-1754188455c3)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+    }
+  ],
+  "published": [
+    {
+      "id": "ai-centar-kulture-korcula-2026-12-22-fantasy",
+      "en": "Fantasy",
+      "date": "2026-12-22",
+      "town": "korcula"
+    },
+    {
+      "id": "ai-centar-kulture-korcula-2026-12-18-fantasy",
+      "en": "Fantasy",
+      "date": "2026-12-18",
+      "town": "korcula"
+    }
+  ]
+}

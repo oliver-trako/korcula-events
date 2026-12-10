@@ -35224,6 +35224,118 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-11-27-advent-u-lumbardi",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-10T21:07:07.341Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Advent u Lumbardi",
+        "en": "Advent u Lumbardi",
+        "de": "Advent in Lumbardia",
+        "it": "Advento in Lumbardia",
+        "sl": "Advent v Lumbardiji",
+        "fr": "Advent en Lumbardie",
+        "date": "2026-11-27",
+        "time": "27. studenoga 2026.",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "festival"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-11-27-advent-u-lumbardi"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "title",
+        "venue"
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-11-16-lumblija-prezentirana-na-manifestaciji-storije-o-spize-u-spl",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-10T21:07:07.341Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Lumblija predstavljena na manifestaciji „Štorije o' spize“ u Splitu",
+        "en": "Lumblija prezentirana na manifestaciji „Štorije o' spize“ u Splitu",
+        "de": "Lumblija vorgestellt auf der Manifestation „Štorije o' spize“ in Split",
+        "it": "Lumblija presentata alla manifestazione „Štorije o' spize“ a Spalato",
+        "sl": "Lumblija predstavljena na manifestaciji „Štorije o' spize“ v Splitu",
+        "fr": "Lumblija présentée à la manifestation „Štorije o' spize“ à Split",
+        "date": "2026-11-16",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "folklore"
+        ],
+        "ticketUrl": "https://www.google.com/url?q=https://www.google.com/search?q=Kupi+ulaznice&sa=D&source=editors&daddr=Blato&ust=1667961762732473&usg=AOvVw3z4pP8JnOa7M6gWx4Q3t4B",
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-11-16-lumblija-prezentirana-na-manifestaciji-storije-o-spize-u-spl"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The title field is given in both Croatian and English. However, the English title is a direct translation of the Croatian title. This could suggest that the title is not the actual title from the source page, but rather a translation created by the extraction process. However, the source page does have the same information in both languages, so it's possible that the extraction process simply mirrored the text.",
+        "The date field is '2026-11-16', but the source page has a section with the title 'Lumblija prezentirana na manifestaciji „Štorije o' spize“ u Splitu' with the date 'Monday, 16 November 2026'. The date format is slightly different, but they are the same date. This suggests that the extraction process accurately extracted the date.",
+        "The town field is 'blato', which matches the source page's mention of 'Blato' as the location of the event. This suggests that the extraction process accurately extracted the location.",
+        "The venue field is 'Blato', which matches the source page's mention of 'Blato' as the location of the event. This suggests that the extraction process accurately extracted the venue.",
+        "The category field is 'folklore', but the source page's category is listed as 'Događanja' (Events) and the specific event is a 'Tematska gastro manifestacija'. The category 'folklore' might be too narrow, as the event is a type of festival. However, it's possible that the extraction process simply chose the most relevant category.",
+        "There is no specific concern about the category, but it's worth noting that the source page has a section for 'Događanja' (Events) and the specific event is listed under that category."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-11-10-dolasci-i-nocenja-za-prvih-deset-mjeseci-2026-godine",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-10T21:07:07.341Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Dolasci i noćenja za prvih deset mjeseci 2026. godine",
+        "en": "Dolasci i noćenja za prvih deset mjeseci 2026. godine",
+        "de": "Einzugs- und Übernachtungszahlen für die ersten zehn Monate 2026",
+        "it": "Arrivi e presenze per i primi dieci mesi dell'anno 2026",
+        "sl": "Prihodnje in nočitev za prvih deset mesecev 2026",
+        "fr": "Arrivées et séjours pour les dix premiers mois de 2026",
+        "date": "2026-11-10",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "folklore"
+        ],
+        "ticketUrl": "https://www.google.com/url?q=https://www.google.com/search?q=Kupi+ulaznice&sa=D&source=editors&daddr=Blato&ust=1667961762732473&usg=AOvVw3z4pP8JnOa7M6gWx4Q3t4B",
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-11-10-dolasci-i-nocenja-za-prvih-deset-mjeseci-2026-godine"
+      },
+      "verifierConfidence": 0.7,
+      "verifierConcerns": [
+        "The extracted date '2026-11-10' seems to be correct according to the text 'Dolasci i noćenja za prvih deset mjeseci 2026. godine' but it's hard to confirm because the phrase 'prvih deset mjeseci 2026. godine' suggests a period of time rather than a single date. However, the text 'Tuesday, 10 November 2026' appears to be a specific date that matches the extracted date.",
+        "The venue 'Blato' seems to be correct according to the text, but it's a bit ambiguous because 'Blato' is also the name of the tourist board and the town. However, the text does specify 'Blato' as the venue for the event.",
+        "The category 'folklore' seems to be incorrect because the text describes the event as 'Dolasci i noćenja za prvih deset mjeseci 2026. godine', which is more related to accommodation and tourism rather than folklore. However, the text does mention 'Dalmatian folk singing' which could be related to folklore, but it's not clear if it's the same event.",
+        "The title 'Dolasci i noćenja za prvih deset mjeseci 2026. godine' seems to be correct according to the text, but it's a bit long and could be shortened to something more concise."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.7"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

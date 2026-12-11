@@ -35336,6 +35336,43 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-vela-luka-2026-10-19-stajun-od-lumblije-2026-program-jubilarne-10-manifestacije",
+      "sourceId": "tz-vela-luka",
+      "sourceUrl": "https://tzvelaluka.hr/",
+      "discoveredAt": "2026-12-11T22:22:21.174Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Stajun od Lumblije 2026. – program jubilarne 10. manifestacije",
+        "en": "Staying in London 2026 – Programme of the 10th Anniversary Edition",
+        "de": "In London bleiben 2026 – Programm der Jubiläums-10. Auflage",
+        "it": "Restare a Londra 2026 – Programm della decima edizione anniversario",
+        "sl": "Ostajanje v Londonu 2026 – Program jubilejnega 10. festivala",
+        "fr": "Restez à Londres 2026 – Programme de la dixième édition anniversaire",
+        "date": "2026-10-19",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://tzvelaluka.hr/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-vela-luka-2026-10-19-stajun-od-lumblije-2026-program-jubilarne-10-manifestacije"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The date field '2026-10-19' seems to be supported by the source page text, but it appears as '10/19/26' in a list of events, which could be a formatting issue.",
+        "The title field 'Stajun od Lumblije 2026. – program jubilarne 10. manifestacije' is supported by the source page text, but it appears as a separate event in a list, which could indicate that the event is not directly related to the main content of the page.",
+        "The town field 'lumbarda' seems to be supported by the source page text, but it appears as 'Vela Luka' in multiple places on the page, which could indicate that 'lumbarda' is a misspelling or a different name for the same location.",
+        "The venue field 'Lumbarda' is not supported by the source page text, which lists 'Obala 3 br. 19, Vela Luka' as the address for the 'TZ Vela Luka' contact information.",
+        "The category field 'folklore' is not supported by the source page text, which does not mention folklore as a category for the event."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

@@ -37093,6 +37093,73 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-15-sprijecimo-daljnje-sirenje-zlatne-zutice-i-propadanje-vinogr",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-16T16:45:38.791Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Spriječimo daljnje širenje zlatne žutice i propadanje vinograda",
+        "en": "Prevent the further spread of golden smut and the decline of the vineyard",
+        "de": "Verhindere die weitere Ausbreitung der goldenen Rostkrankheit und den Niedergang des Weingartens",
+        "it": "Preveniamo la diffusione ulteriore della muffa dorata e il declino della vigna",
+        "sl": "Preprečimo daljše širjenje zlatnice in propadanje vinske trte",
+        "fr": "Prévenons la diffusion supplémentaire de la tavelure dorée et le déclin de la vigne",
+        "date": "2026-12-15",
+        "time": "N/A",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "festival"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-15-sprijecimo-daljnje-sirenje-zlatne-zutice-i-propadanje-vinogr"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-12-10-pregled-b2b",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-16T16:45:38.791Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "PREGLED B2B",
+        "en": "PREGLED B2B",
+        "de": "PREGLED B2B",
+        "it": "PREGLED B2B",
+        "sl": "PREGLED B2B",
+        "fr": "PREGLED B2B",
+        "date": "2026-12-10",
+        "time": "Thursday",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-12-10-pregled-b2b"
+      },
+      "verifierConfidence": 0,
+      "verifierConcerns": [
+        "verifier call failed: Model call failed: http-error:429:{\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (4d6be6b3-c151-4dc5-87ad-12083e6dbd17)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[]}"
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

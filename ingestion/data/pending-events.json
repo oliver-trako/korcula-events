@@ -38130,6 +38130,43 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-10-01-1991",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/",
+      "discoveredAt": "2026-12-19T10:50:06.920Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "1991.",
+        "en": "1991",
+        "de": "1991.",
+        "it": "1991.",
+        "sl": "1991.",
+        "fr": "1991.",
+        "date": "2026-10-01",
+        "endDate": "2026-10-31",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-10-01-1991"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field appears to be the year 1991, which is a number and not a descriptive title. It's possible that the extraction missed the actual title of the event, which could be something like 'Moreška: 1991' or 'Obnova društva 1991'.",
+        "The date field is '2026-10-01', but the source page text mentions 'Izvedbe sezone 2026.' which suggests that the event is part of a season that spans multiple dates. It's possible that the extraction only grabbed the start date of the season, but not the actual date of the event being described.",
+        "The venue field is 'Korčula', but the source page text mentions 'Knežev prolaz 1, 20260 Korčula, Hrvatska' which is a more specific address. It's possible that the extraction missed the address part of the venue.",
+        "The category field is 'folklore', but the source page text describes the event as a 'bojni ritual' and a 'ratni ples' which suggests that it's more of a historical or cultural event rather than a purely folkloric one. It's possible that the extraction missed the nuances of the event's description."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

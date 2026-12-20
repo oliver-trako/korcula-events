@@ -38167,6 +38167,393 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-18-vazna-obavijest-za-iznajmljivace-obrazac-tz2-za-2027-godinu",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-20T11:10:46.008Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "VAŽNA OBAVIJEST ZA IZNAJMLJIVAČE – OBRAZAC TZ2 ZA 2027. GODINU",
+        "en": "VAŽNA OBAVIJEST ZA IZNAJMLJIVAČE – OBRAZAC TZ2 ZA 2027. GODINU",
+        "de": "WICHTIGE MITTEILUNG FÜR VERMIETER – MELDUNGSBLATT TZ2 FÜR DAS JAHR 2027",
+        "it": "COMUNICAZIONE IMPORTANTE PER I CONSIGLIATORI – MODULO TZ2 PER L'ANNO 2027",
+        "sl": "OZNAČILNA OBVEŠČILA ZA POPIRAČE – OBRAZEC TZ2 ZA LETO 2027",
+        "fr": "COMMUNIQUÉ IMPORTANT POUR LES LOCATAIRES – BOULETIN DE COMPTAGE TZ2 POUR L'ANNÉE 2027",
+        "date": "2026-12-18",
+        "time": "Nije spomenuto",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "kids"
+        ],
+        "ticketUrl": "Nije spomenuto",
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-18-vazna-obavijest-za-iznajmljivace-obrazac-tz2-za-2027-godinu"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The category 'kids' seems unrelated to the provided text. The page describes various events and activities, but none of them seem to be specifically related to children. The category might be incorrect or the event might be misinterpreted.",
+        "The title of the event is translated from Croatian, but the translation is not provided in a way that suggests it is an official translation. This might be a concern if the translation is not accurate.",
+        "The date of the event is mentioned in the source page text as '18. prosinca 2026.' which is December 18, 2026. This date is before the date of the extracted candidate, which is December 18, 2026. However, the extracted candidate's date is actually the same as the source page's date, so this is not a concern.",
+        "The venue is correctly identified as 'Lumbarda', but the category 'kids' might not be accurate. The page does not provide any information about an event specifically for children, so this might be a concern.",
+        "The extracted candidate's title is a direct translation of the source page's text, but the translation is not provided in a way that suggests it is an official translation. This might be a concern if the translation is not accurate."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "duplicate-id"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-12-02-bozicno-novogodisnji-program-opcine-blato-2026",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-20T11:10:46.008Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Božićno novogodišnji program Općine Blato 2026.",
+        "en": "Božićno novogodišnji program Općine Blato 2026.",
+        "de": "Weihnachts-Neujahrsprogramm der Gemeinde Blato 2026.",
+        "it": "Programma natalizio-capodannaro della Comunità di Blato 2026.",
+        "sl": "Božično novoletno program Opčine Blato 2026.",
+        "fr": "Programme de Noël et de Nouvel An de la Commune de Blato 2026.",
+        "date": "2026-12-02",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-12-02-bozicno-novogodisnji-program-opcine-blato-2026"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field contains text that appears to be a description of the event ('Božićno novogodišnji program Općine Blato 2026.') rather than just the event name. However, this is not a clear error and the title does appear on the page. Therefore, the confidence in this field is not lowered.",
+        "The date field is supported by the text 'Wednesday, 02 December 2026' which appears on the page. Therefore, the confidence in this field is not lowered.",
+        "The venue field contains the word 'Blato' which appears on the page. However, the text also mentions 'Trg Dr. Franje Tuđmana 4' which seems to be the address of the Blato Tourist Board. Therefore, the confidence in this field is lowered slightly.",
+        "The town field is supported by the text 'Blato' which appears on the page. Therefore, the confidence in this field is not lowered.",
+        "The category field contains 'kids' which does not match the text on the page. The text mentions 'Tematska gastro manifestacija „Okusi mirisi zavičaja – Božićni sajam u Blatu“ tradicionalno' which seems to be a food festival. Therefore, the confidence in this field is lowered significantly."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-05-08-sezona-2026-sve-izvedbe",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/tickets",
+      "discoveredAt": "2026-12-20T11:10:46.008Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Sezona 2026: sve izvedbe",
+        "en": "Season 2026: All Performances",
+        "de": "Saison 2026: Alle Auftritte",
+        "it": "Stagione 2026: Tutti gli spettacoli",
+        "sl": "Sezona 2026: Vse izvedbe",
+        "fr": "Saison 2026: Toutes les représentations",
+        "date": "2026-05-08",
+        "time": "19:00",
+        "town": "korcula",
+        "venue": "Ljetno kino, Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/tickets",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-05-08-sezona-2026-sve-izvedbe"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The extracted title is 'Season 2026: All Performances', but the source page's own text for this event is 'Sezona 2026: sve izvedbe'. Although they are equivalent, it's not a direct copy, which might indicate some discrepancy in translation or formatting. However, this is not a significant enough issue to lower confidence drastically.",
+        "The extracted date '2026-05-08' seems to be correct according to the source page's text, which mentions 'Odaberi datum ispod i rezerviraj ulaznice.' and 'Trenutno nema zakazanih izvedbi. Provjerite uskoro.' This implies that there are scheduled performances, and the date might be correct. However, I couldn't find an explicit confirmation of this specific date in the source page.",
+        "The extracted time '19:00' is not explicitly mentioned in the source page's text. However, the page does mention 'Ulaz se otvara otprilike pola sata prije početka izvedbe.' This implies that the opening time is around half an hour before the start, but it doesn't explicitly confirm the time '19:00'.",
+        "The extracted venue 'Ljetno kino, Korčula' is correct according to the source page's text, which mentions 'Gdje doći / Ljetno kino, Korčula'.",
+        "The extracted town 'korcula' seems to be correct according to the source page's text, which mentions 'Korčula' multiple times.",
+        "The extracted category 'folklore' seems to be correct according to the source page's text, which mentions 'Moreška', 'Puhački orkestar', 'Klapa', and 'Zbor', all of which are related to traditional folklore performances.",
+        "issues_with_source_page_text"
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-05-22-sezona-2026-sve-izvedbe",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/tickets",
+      "discoveredAt": "2026-12-20T11:10:46.008Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Sezona 2026: sve izvedbe",
+        "en": "Season 2026: All Performances",
+        "de": "Saison 2026: Alle Aufführungen",
+        "it": "Stagione 2026: Tutte le esibizioni",
+        "sl": "Sezona 2026: Vse izvedbe",
+        "fr": "Saison 2026: Toutes les prestations",
+        "date": "2026-05-22",
+        "time": "19:00",
+        "town": "korcula",
+        "venue": "Ljetno kino, Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/tickets",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-05-22-sezona-2026-sve-izvedbe"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Season 2026: All Performances' appears to be a translation of 'Sezona 2026: sve izvedbe', but it's unclear if the original title is actually 'Season 2026: All Performances'. The source page only mentions 'Sezona 2026' as the title.",
+        "The date '2026-05-22' seems to be a specific date, but the source page only mentions that there is a season calendar with multiple dates. It's unclear if this specific date is actually supported by the source page.",
+        "The time '19:00' is mentioned on the source page, but it's not explicitly stated next to the specific date '2026-05-22'. However, the source page does mention that the performance starts approximately half an hour before the scheduled time.",
+        "The venue 'Ljetno kino, Korčula' is mentioned on the source page, so this field appears to be well-supported.",
+        "The town 'Korčula' is also mentioned on the source page, so this field appears to be well-supported.",
+        "The category 'folklore' seems to be a reasonable match for the content of the source page, but it's not explicitly stated. However, the source page does mention a puhaći orkestar (a type of folk music ensemble) and a klapa (a type of traditional folk group)."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-11-06-sezona-2026-sve-izvedbe",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/tickets",
+      "discoveredAt": "2026-12-20T11:10:46.008Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Sezona 2026: sve izvedbe",
+        "en": "Season 2026: All Performances",
+        "de": "Saison 2026: Alle Darbietungen",
+        "it": "Stagione 2026: Tutti gli spettacoli",
+        "sl": "Sezona 2026: Vse izvedbe",
+        "fr": "Saison 2026: Tous les spectacles",
+        "date": "2026-11-06",
+        "time": "19:00",
+        "town": "korcula",
+        "venue": "Ljetno kino, Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/tickets",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-11-06-sezona-2026-sve-izvedbe"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The title field is correct, but it's a translation of the original title, which might not be explicitly stated on the page. However, it's likely that the original title is indeed 'Sezona 2026: sve izvedbe'.",
+        "The date field is correct, but it's not explicitly stated on the page. However, it's likely that the page is referring to the date '2026-11-06' when mentioning 'Korčula · Sezona 2026'.",
+        "The time field is correct, but it's not explicitly stated on the page. However, it's likely that the page is referring to the time '19:00' when mentioning 'Ulaz se otvara otprilike pola sata prije početka izvedbe.'",
+        "The venue field is correct, but it's not explicitly stated on the page. However, it's likely that the page is referring to the venue 'Ljetno kino, Korčula' when mentioning 'Gdje doći Ljetno kino, Korčula'.",
+        "The town field is correct, but it's not explicitly stated on the page. However, it's likely that the page is referring to the town 'Korčula' when mentioning 'Korčula · Sezona 2026'.",
+        "The category field is correct, but it's not explicitly stated on the page. However, it's likely that the page is referring to the category 'folklore' when mentioning 'Izvedba traje otprilike sat vremena. Večer otvara klapa, a zatim se moreška pleše uz puhaći orkestar, uz govorni uvod u priču na nekoliko jezika prije same borbe.'"
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-11-20-sezona-2026-sve-izvedbe",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/tickets",
+      "discoveredAt": "2026-12-20T11:10:46.008Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Sezona 2026: sve izvedbe",
+        "en": "Season 2026: all performances",
+        "de": "Saison 2026: alle Aufführungen",
+        "it": "Stagione 2026: tutte le rappresentazioni",
+        "sl": "Sezona 2026: vse izvedbe",
+        "fr": "Saison 2026 : toutes les représentations",
+        "date": "2026-11-20",
+        "time": "19:00",
+        "town": "korcula",
+        "venue": "Ljetno kino, Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/tickets",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-11-20-sezona-2026-sve-izvedbe"
+      },
+      "verifierConfidence": 0.95,
+      "verifierConcerns": [
+        "The title field contains the phrase 'all performances' which is an embellishment of the original text 'Sezona 2026: sve izvedbe'. The source page text only mentions 'Sezona 2026: sve izvedbe' as the title of the section, without explicitly stating 'all performances'.",
+        "The date field is well-supported by the text, but it's worth noting that the source page mentions 'Trenutno nema zakazanih izvedbi' (There are no scheduled performances currently), which implies that the date might be subject to change or that the event has not yet started. However, based on the provided text, it seems that the event is scheduled for 2026-11-20."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-11-27-sezona-2026-sve-izvedbe",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/tickets",
+      "discoveredAt": "2026-12-20T11:10:46.008Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Sezona 2026: sve izvedbe",
+        "en": "Season 2026: All Performances",
+        "de": "Saison 2026: Alle Aufführungen",
+        "it": "Stagione 2026: Tutti gli spettacoli",
+        "sl": "Sezona 2026: Vse izvedbe",
+        "fr": "Saison 2026: Toutes les représentations",
+        "date": "2026-11-27",
+        "time": "19:00",
+        "town": "korcula",
+        "venue": "Ljetno kino, Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/tickets",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-11-27-sezona-2026-sve-izvedbe"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The date '2026-11-27' seems to be a specific date, but the source page text only mentions 'Sezona 2026' which implies a season or a recurring event, not a single date. This might be a misunderstanding of the page's structure.",
+        "The time '19:00' is not explicitly mentioned in the source page text. The text does mention that the performance lasts about an hour, but it does not specify the start time.",
+        "The category 'folklore' is mentioned in the extracted candidate, but the source page text does not explicitly mention this category. It does mention 'moreška' which is a type of traditional dance, but it's not clear if this is the same category.",
+        "The venue 'Ljetno kino, Korčula' is mentioned in the extracted candidate, and the source page text does mention 'Ljetno kino, Korčula' as the location where the performance takes place. However, the source page text also mentions that if it rains, the performance will be moved to 'Centar za kulturu, Korčula'. This might be a concern, as the extracted candidate only mentions the primary venue.",
+        "The source page text mentions that there are no scheduled performances currently, which might imply that the extracted candidate's date is not accurate."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-12-04-sezona-2026-sve-izvedbe",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/tickets",
+      "discoveredAt": "2026-12-20T11:10:46.008Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Sezona 2026: sve izvedbe",
+        "en": "Season 2026: all performances",
+        "de": "Saison 2026: alle Aufführungen",
+        "it": "Stagione 2026: tutte le rappresentazioni",
+        "sl": "Sezona 2026: vsa izvedba",
+        "fr": "Saison 2026 : toutes les représentations",
+        "date": "2026-12-04",
+        "time": "19:00",
+        "town": "korcula",
+        "venue": "Ljetno kino, Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/tickets",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-12-04-sezona-2026-sve-izvedbe"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The date '2026-12-04' is not explicitly mentioned in the source page text. The closest mention of a date is 'Sezona 2026' which implies that the season started in 2026, but does not specify a particular date.",
+        "The time '19:00' is not explicitly mentioned in the source page text. However, it is mentioned that 'Ulaz se otvara otprilike pola sata prije početka izvedbe' which implies that the event starts 30 minutes after the doors open. Without knowing the exact doors opening time, it's difficult to determine the exact event start time.",
+        "The venue 'Ljetno kino, Korčula' is well-supported by the source page text, as it is explicitly mentioned as the location of the event.",
+        "The town 'korcula' is not explicitly mentioned in the source page text. However, it is mentioned that the event takes place in 'Korčula', which is the same as the town name.",
+        "The category 'folklore' is not explicitly mentioned in the source page text. However, the event description suggests that it is a traditional dance performance, which could be classified as folklore. But without a clear match, I'm reducing confidence slightly.",
+        "The title 'Season 2026: all performances' is well-supported by the source page text, as it is explicitly mentioned as the title of the event.",
+        "The translation of the title from Croatian to English seems to be accurate, as both 'Sezona 2026: sve izvedbe' and 'Season 2026: all performances' convey the same meaning."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-12-11-sezona-2026-sve-izvedbe",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/tickets",
+      "discoveredAt": "2026-12-20T11:10:46.008Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Sezona 2026: sve izvedbe",
+        "en": "Season 2026: all performances",
+        "de": "Saison 2026: alle Aufführungen",
+        "it": "Stagione 2026: tutte le esibizioni",
+        "sl": "Sezona 2026: vse izvedbe",
+        "fr": "Saison 2026: toutes les représentations",
+        "date": "2026-12-11",
+        "time": "19:00",
+        "town": "korcula",
+        "venue": "Ljetno kino, Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/tickets",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-12-11-sezona-2026-sve-izvedbe"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The 'title_en' field could be more accurate, as it translates 'Sezona 2026: sve izvedbe' to 'Season 2026: all performances', but the page text suggests a more general description of the season, such as '2026 Season Schedule'.",
+        "The 'date' field appears to be well-supported by the text, but it would be good to check if the page has other dates for the same recurring show. However, upon closer inspection, it seems like the page only lists a single date, so this is not a significant concern.",
+        "The 'time' field appears to be well-supported by the text, but it's worth noting that the page text mentions that the performance lasts 'otprilike sat vremena', which translates to 'about an hour'. However, the 'time' field specifically states '19:00', which could be considered more precise.",
+        "The 'venue' field appears to be well-supported by the text, but it's worth noting that the page text mentions that the performance is held at 'Ljetno kino, Korčula', which matches the 'venue' field. However, the page text also mentions that the performance will be held at 'Centar za kulturu, Korčula' in case of rain, which could be considered a secondary venue.",
+        "The 'town' field appears to be well-supported by the text, but it's worth noting that the page text mentions 'Korčula' multiple times, which matches the 'town' field.",
+        "The 'cats' field appears to be well-supported by the text, but it's worth noting that the page text mentions 'moreška' as a specific type of performance, which could be considered a more accurate categorization."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-moreska-2026-12-18-sezona-2026-sve-izvedbe",
+      "sourceId": "moreska",
+      "sourceUrl": "https://moreska.eu/tickets",
+      "discoveredAt": "2026-12-20T11:10:46.008Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Sezona 2026: sve izvedbe",
+        "en": "Season 2026: all performances",
+        "de": "Saison 2026: alle Aufführungen",
+        "it": "Stagione 2026: tutte le rappresentazioni",
+        "sl": "Sezona 2026: vse izvedbe",
+        "fr": "Saison 2026 : toutes les représentations",
+        "date": "2026-12-18",
+        "time": "19:00",
+        "town": "korcula",
+        "venue": "Ljetno kino, Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://moreska.eu/tickets",
+        "extractionMethod": "ai",
+        "id": "ai-moreska-2026-12-18-sezona-2026-sve-izvedbe"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field is translated ('Sezona 2026: sve izvedbe' and 'Season 2026: all performances'), but the page only contains one title. This could be a sign that the extraction is taking information from a different page or section.",
+        "The 'town' field is 'korcula', but the page explicitly mentions 'Korčula' in the title and other sections. It's possible that the extraction is missing or misinterpreting this information.",
+        "The 'cats' field is ['folklore'], but the page doesn't seem to be focused on folklore. The main event is 'Moreška', which is a traditional dance. This could be a misclassification.",
+        "The 'date' field is '2026-12-18', but the page mentions that there are no upcoming performances. It's possible that the extraction is looking at an outdated or incorrect piece of information.",
+        "The 'time' field is '19:00', but the page doesn't explicitly mention a specific time. It does mention that the performance lasts around an hour, but it's not clear if this is the exact start time.",
+        "The 'venue' field is 'Ljetno kino, Korčula', which is correct according to the page. However, the page also mentions that the performance will be moved to 'Centar za kulturu, Korčula' if it rains. This could be a potential issue with the extraction.",
+        "The page contains a lot of unrelated sections, including a privacy policy, cookie policy, and developer credits. While this is normal, it does make it harder to verify the accuracy of the extraction."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

@@ -38554,6 +38554,118 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-korcula-2027-01-02-summer-in-winter",
+      "sourceId": "visit-korcula",
+      "sourceUrl": "https://visitkorcula.eu/en/events/",
+      "discoveredAt": "2026-12-21T13:08:05.131Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Ljeto u zimi",
+        "en": "Summer in Winter",
+        "de": "Sommer im Winter",
+        "it": "Estate in inverno",
+        "sl": "Poletje v zimi",
+        "fr": "Été en hiver",
+        "date": "2027-01-02",
+        "town": "korcula",
+        "venue": "Korčula",
+        "cats": [
+          "festival",
+          "family"
+        ],
+        "source": "https://visitkorcula.eu/en/events/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-korcula-2027-01-02-summer-in-winter"
+      },
+      "verifierConfidence": 0.7,
+      "verifierConcerns": [
+        "The 'Summer in Winter' title appears to be supported by the source page, as it is listed under the 'Events' section with the date '02.01.2027'. However, it is not clear if the title is the actual title of the event or a description. The source page lists it as a single date event, but it could be a part of a recurring event or a one-time event.",
+        "The venue 'Korčula' is listed as a single word, but it is not clear if this is the actual venue name or a shortened version. The source page lists 'Korčula' as a location, but it does not specify if it is a venue or a town.",
+        "The date '2027-01-02' appears to be supported by the source page, as it is listed under the 'Events' section with the date '02.01.2027'. However, it is not clear if the date is in the correct format or if it is a specific date or a recurring date.",
+        "The town 'korčula' is listed as a single word, but it is not clear if this is the actual town name or a shortened version. The source page lists 'Korčula' as a location, but it does not specify if it is a town or a venue.",
+        "The category 'festival' is not explicitly mentioned on the source page. While the event is listed under the 'Cultural heritage events' section, it is not clear if this is the actual category or a related category.",
+        "The source page lists multiple events, including 'Flavours and Scents of December' and 'Advent in Korčula 2026', which are listed as recurring events. This could indicate that the 'Summer in Winter' event is also a recurring event, but it is not clear from the source page."
+      ],
+      "blockingReasons": [
+        "verifier-confidence-below-threshold:0.7"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-korcula-racisce-2027-01-02-summer-in-winter",
+      "sourceId": "visit-korcula-racisce",
+      "sourceUrl": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+      "discoveredAt": "2026-12-21T13:08:05.131Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Ljeto u Zimi",
+        "en": "Summer in Winter",
+        "de": "Sommer im Winter",
+        "it": "Estate in Inverno",
+        "sl": "Poletje v Zimi",
+        "fr": "Été en Hiver",
+        "date": "2027-01-02",
+        "town": "racisce",
+        "venue": "Račišće",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-korcula-racisce-2027-01-02-summer-in-winter"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Summer in Winter' appears to be in English, but the event title in the Croatian language ('Ljeto u Zimi') is more accurate. The source page also uses 'Summer in Račišće' in multiple languages, suggesting this might be the more accurate title.",
+        "The date '2027-01-02' is listed next to the event title, but the source page also lists other events on the same date (Flavours and Scents of December and Advent in Korčula 2026). Without further context, it's unclear which event this specific date refers to.",
+        "The town is listed as 'racisce', but the source page lists the event as 'Summer in Račišće' in multiple languages. This suggests that 'Račišće' might be the more accurate spelling.",
+        "The category is listed as 'kids', but the source page does not explicitly mention 'kids' as a category for this event. The source page does mention 'Cultural heritage events', but it's unclear if this event falls under that category."
+      ],
+      "blockingReasons": [
+        "source-override-always-review"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-07-lipa-ric",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-21T13:08:05.131Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Lipa rič",
+        "en": "Lipa River",
+        "de": "Lipa (Fluss)",
+        "it": "Fiume Lipa",
+        "sl": "Lipa (reka)",
+        "fr": "Rivière Lipa",
+        "date": "2026-12-07",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "kids",
+          "folklore"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-07-lipa-ric"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The category 'kids' and 'folklore' seem to be inconsistent with the description of 'Lipa rič' as a 'Božićni sajam' (Christmas fair), which is more likely to be a family-friendly event rather than a strictly folkloric one. However, this is not a definitive concern as the page may be using a broader categorization.",
+        "The date '2026-12-07' seems to be consistent with the text, but the time is not explicitly mentioned. However, this is not a significant concern as the time is not crucial for the event's identification.",
+        "The venue 'Lumbarda' is mentioned multiple times on the page, which suggests that it is a correct identification. However, the page does not explicitly mention the venue as 'Lumbarda' in the context of the 'Lipa rič' event, which could be a minor concern."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "duplicate-id"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

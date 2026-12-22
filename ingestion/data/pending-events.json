@@ -38666,6 +38666,115 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-21-advent",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-22T13:19:29.769Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Advent",
+        "en": "Advent",
+        "de": "Advent",
+        "it": "Avvento",
+        "sl": "Advent",
+        "fr": "Advent",
+        "date": "2026-12-21",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "festival"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-21-advent"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field 'Advent' and 'Advent' appear to be the same, which might indicate a possible error or lack of diversity in the source page's content.",
+        "The date '2026-12-21' is mentioned in the context of the 'Advent' event, but there are other events listed on the same page with different dates, which might indicate a potential issue with the extraction process or the source page's formatting.",
+        "The venue 'Lumbarda' is mentioned, but it's not clear if this is the specific venue for the 'Advent' event or a general reference to the town.",
+        "The category 'festival' seems to be a reasonable match for the 'Advent' event, but it's not explicitly stated on the source page, which might indicate a potential issue with the extraction process or the source page's categorization."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "duplicate-id"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-15-edukacija",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-22T13:19:29.769Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Edukacija",
+        "en": "Education",
+        "de": "Bildung",
+        "it": "Istruzione",
+        "sl": "Izobraževanje",
+        "fr": "Éducation",
+        "date": "2026-12-15",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "sports"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-15-edukacija"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field 'Edukacija' and 'Education' seem to be directly translated from the Croatian and English text on the page. However, the page also mentions 'Lumbarajske užance' which could be a more accurate translation of 'Lumbarajska psefizma' and could be the actual event title. This suggests that the title field might be a direct translation rather than the actual event title.",
+        "The date field '2026-12-15' seems to be well-supported by the text '15. prosinca 2026.' which appears on the page. However, there are other dates mentioned on the page, such as '21. prosinca 2026.' and '18. prosinca 2026.' which could indicate that this specific date might not be the only date mentioned on the page.",
+        "The venue field 'Lumbarda' seems to be well-supported by the text 'Turistička zajednica Općine Lumbarda' which appears on the page. However, the page also mentions 'Prvi žal bb, 20263 Lumbarda' which could be the actual venue address.",
+        "The category field 'sports' seems to be incorrect based on the text on the page. The page mentions 'Lumbarajska psefizma', 'Lumbarajske užance', 'Biciklističke staze', 'Pješačke staze' and 'Camino Korčula' which could indicate that the category should be 'cultural' or 'tourism' rather than 'sports'."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-vela-luka-2022-12-22-8th-edition-of-live-nativity-in-vela-luka",
+      "sourceId": "tz-vela-luka",
+      "sourceUrl": "https://tzvelaluka.hr/",
+      "discoveredAt": "2026-12-22T13:19:29.769Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "8. izdanje Živih jaslica u Veloj Luci",
+        "en": "8th edition of Live Nativity in Vela Luka",
+        "de": "8. Ausgabe der Lebenden Schatten in Velika Lucica",
+        "it": "8ª edizione dei Fantasmi viventi a Velika Lucica",
+        "sl": "8. izdaja Živih jaslic v Veliki Luci",
+        "fr": "8ème édition des Vivants ombres à Velika Lucica",
+        "date": "2022-12-22",
+        "town": "korcula",
+        "venue": "Vela Luka",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://tzvelaluka.hr/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-vela-luka-2022-12-22-8th-edition-of-live-nativity-in-vela-luka"
+      },
+      "verifierConfidence": 0.95,
+      "verifierConcerns": [
+        "The title contains a call-to-action text ('izdanje', which can be translated to 'edition') that might be misleading, as it suggests the event is a numbered edition rather than just a title. However, the source text does use the word 'izdanje' in the title, so this is not a strong concern.",
+        "The date '2022-12-22' seems to be in the past relative to the stated page context, which is a concern. However, the source page does list this event as a past event, so this is not a strong concern.",
+        "The category 'folklore' seems to be a good match for the event description, but it's worth noting that the source page also lists other categories such as 'Aktivni odmor' (Active leisure) and 'Lokalna izletišta' (Local excursions) that might be more accurate depending on the context.",
+        "The venue 'Vela Luka' is mentioned multiple times on the source page, including in the address and contact information, which suggests that it is a well-supported fact."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

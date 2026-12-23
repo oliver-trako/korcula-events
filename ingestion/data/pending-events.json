@@ -38775,6 +38775,83 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-15-edukacija",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-23T12:24:52.576Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Edukacija",
+        "en": "Edukacija",
+        "de": "Bildung",
+        "it": "Educazione",
+        "sl": "Osvit",
+        "fr": "Éducation",
+        "date": "2026-12-15",
+        "time": "· 00:00 ·",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "sports"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-15-edukacija"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The extracted candidate mentions the category as 'sports', but the source page doesn't explicitly mention sports. The category 'Lumbarajske užance' (Lumbarajske recreations) seems more relevant, as it includes activities like plesovima (dances), pjesmama (songs), zanatima (crafts), umjetnicima (artists), jelima (food) and vinu (wine). This discrepancy lowers our confidence in the extracted candidate's category.",
+        "The extracted candidate mentions the title as 'Edukacija' (Education), but the source page has multiple mentions of this title. It's possible that this is a recurring event, but we can't be certain without more context.",
+        "The extracted candidate mentions the date as '2026-12-15', but the source page has multiple events listed for the same date. We should be cautious when extracting dates from a page with multiple events."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-aminess-korcula-entertainment-2026-01-01-kids-club-activities",
+      "sourceId": "aminess-korcula-entertainment",
+      "sourceUrl": "https://www.aminess.com/en/accommodation/hotels-and-resorts/korcula/marko-polo-hotel-by-aminess/aminess-entertainment/",
+      "discoveredAt": "2026-12-23T12:24:52.576Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Dječji klub & aktivnosti",
+        "en": "Kids' club & activities",
+        "de": "Kinderclub & Aktivitäten",
+        "it": "Club bambini & attività",
+        "sl": "Dječji klub & aktivnosti",
+        "fr": "Club enfant & activités",
+        "date": "2026-01-01",
+        "endDate": "2026-12-31",
+        "time": "Every day",
+        "town": "korcula",
+        "venue": "Marko Polo Maradiso Hotel",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://www.aminess.com/en/accommodation/hotels-and-resorts/korcula/marko-polo-hotel-by-aminess/aminess-entertainment/",
+        "extractionMethod": "ai",
+        "id": "ai-aminess-korcula-entertainment-2026-01-01-kids-club-activities"
+      },
+      "verifierConfidence": 0.5,
+      "verifierConcerns": [
+        "The page's main focus appears to be a list of hotels and resorts, not a single event. The extracted candidate's title and description seem to be taken from a specific section of the page, but it's unclear if this is a dedicated event page or a general information page.",
+        "The 'Kids' club & activities' title and description could be related to a specific hotel or resort (Marko Polo Maradiso Hotel) rather than a standalone event.",
+        "The time 'Every day' is mentioned, but it's unclear if this refers to the duration of the event or the frequency of the event. The page does mention 'Adult activity programmes are held at Aminess Vival Port9 Resort' which suggests that activities might be held at different times or locations.",
+        "The venue 'Marko Polo Maradiso Hotel' seems to be mentioned multiple times on the page, which might indicate that the hotel is a central location for various activities, including the kids' club.",
+        "The category 'kids' seems to be accurate, but it's unclear if this is the only category or if other categories are also mentioned on the page.",
+        "The date range '2026-01-01' to '2026-12-31' seems to be a general time frame rather than a specific event date. The page does mention 'already a member' and 'not a member yet', which suggests that the page might be focused on membership or loyalty programs rather than a specific event.",
+        "fields with low confidence"
+      ],
+      "blockingReasons": [
+        "verifier-confidence-below-threshold:0.5"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

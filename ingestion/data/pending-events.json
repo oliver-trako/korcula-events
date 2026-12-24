@@ -38852,6 +38852,237 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-korcula-racisce-2027-01-17-free-guided-tour",
+      "sourceId": "visit-korcula-racisce",
+      "sourceUrl": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+      "discoveredAt": "2026-12-24T12:44:29.882Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Free Guided Tour",
+        "en": "Free Guided Tour",
+        "de": "Freie Führung",
+        "it": "Visita Guidata Gratuita",
+        "sl": "Prostovoljna vodena tura",
+        "fr": "Visite guidée gratuite",
+        "date": "2027-01-17",
+        "town": "racisce",
+        "venue": "racisce",
+        "cats": [
+          "theatre"
+        ],
+        "source": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-korcula-racisce-2027-01-17-free-guided-tour"
+      },
+      "verifierConfidence": 0.6,
+      "verifierConcerns": [
+        "The page contains a section with events in August 2025, which suggests that the event listing might not be up-to-date. However, this is not a direct concern for the specific fields of the candidate event.",
+        "The 'Free Guided Tour' title appears to be accurate, as it is listed on the page under the date '17.01.2027'.",
+        "The venue 'racisce' appears to be a correct extraction, as it is listed as the location for the 'Sport games in Račišće' event on the page.",
+        "The date '2027-01-17' appears to be accurate, as it is listed on the page under the title 'Free Guided Tour'.",
+        "The town 'racisce' appears to be a correct extraction, as it is listed as the location for the 'Sport games in Račišće' event on the page.",
+        "The category 'theatre' appears to be a possible extraction, as the page contains a section on 'Cultural heritage events'. However, this is not a direct concern for the specific fields of the candidate event.",
+        "The extracted fields do not appear to contain any booking-status or call-to-action text, which is a positive aspect.",
+        "The page does not contain any generic recurring notices with no real date that could be confused with the candidate event.",
+        "The candidate event's date does not appear to be in the past relative to the stated page context."
+      ],
+      "blockingReasons": [
+        "source-override-always-review",
+        "verifier-confidence-below-threshold:0.6"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-centar-kulture-korcula-2026-11-25-workshop",
+      "sourceId": "centar-kulture-korcula",
+      "sourceUrl": "https://kulturakorcula.hr/kino-najave/",
+      "discoveredAt": "2026-12-24T12:44:29.882Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Radionica",
+        "en": "Workshop",
+        "de": "Arbeitsschau",
+        "it": "Laboratorio",
+        "sl": "Delovna razstava",
+        "fr": "Atelier",
+        "date": "2026-11-25",
+        "town": "korcula",
+        "venue": "Centar za kulturu Korčula",
+        "cats": [
+          "kids",
+          "festival",
+          "folklore"
+        ],
+        "source": "https://kulturakorcula.hr/kino-najave/",
+        "extractionMethod": "ai",
+        "id": "ai-centar-kulture-korcula-2026-11-25-workshop"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Radionica' is correct, but the description 'Workshop' seems to be an embellishment, as the source text only mentions 'Radionica' without any additional context.",
+        "The date '2026-11-25' is not explicitly mentioned in the source text, but it is implied by the context of the other events listed. However, it's possible that the date is incorrect or that the source text is incomplete.",
+        "The venue 'Centar za kulturu Korčula' is correct, but it's worth noting that the source text mentions 'Kul kviz / MEĐUNARODNI DAN MEDITERANA' as an event that takes place at the same venue on a different date.",
+        "The category 'kids' is not explicitly mentioned in the source text, but it's implied by the context of the other events listed. However, it's possible that the category is incorrect or that the source text is incomplete.",
+        "The category 'festival' is not explicitly mentioned in the source text, but it's implied by the context of the other events listed. However, it's possible that the category is incorrect or that the source text is incomplete.",
+        "The category 'folklore' is not explicitly mentioned in the source text, but it's implied by the context of the other events listed. However, it's possible that the category is incorrect or that the source text is incomplete."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-21-christmas-event",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-24T12:44:29.882Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Božićna priredba",
+        "en": "Christmas event",
+        "de": "Weihnachtsveranstaltung",
+        "it": "Festa di Natale",
+        "sl": "Božična prireditve",
+        "fr": "Fête de Noël",
+        "date": "2026-12-21",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-21-christmas-event"
+      },
+      "verifierConfidence": 0.95,
+      "verifierConcerns": [
+        "The date '2026-12-21' appears to be correct, but it's worth noting that it's mentioned in the context of 'Advent' and 'Božićna priredba' (Christmas event), which might suggest that the date is part of a recurring event or a season. However, the specific date and event title do appear together in the source text, so this is not a major concern.",
+        "The title 'Božićna priredba' (Christmas event) appears to be correct, but it's a translation of the original title. It's worth noting that the original title might be more specific or detailed, but the translation provided is accurate according to the source text.",
+        "The town 'lumbarda' appears to be correct, as it matches the name of the location mentioned in the source text. However, it's worth noting that the source text mentions 'Lumbarda' as a town, but the extracted candidate mentions 'lumbarda' as the town. This might be a minor formatting issue, but it's not a major concern.",
+        "The venue 'Lumbarda' appears to be correct, as it matches the name of the location mentioned in the source text. However, it's worth noting that the source text mentions 'Lumbarda' as a town, but the extracted candidate mentions 'Lumbarda' as the venue. This might be a minor formatting issue, but it's not a major concern.",
+        "The category 'kids' appears to be correct, as it matches the type of event mentioned in the source text. However, it's worth noting that the source text mentions 'Božićna priredba' (Christmas event) as a general category, but the extracted candidate mentions 'kids' as a specific category. This might be a minor interpretation issue, but it's not a major concern."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-18-private-renters",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-24T12:44:29.882Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Privatni iznajmljivači",
+        "en": "Private renters",
+        "de": "Private Vermieter",
+        "it": "Privati locatori",
+        "sl": "Osebni najemniki",
+        "fr": "Locataires privés",
+        "date": "2026-12-18",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "festival"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-18-private-renters"
+      },
+      "verifierConfidence": 0.95,
+      "verifierConcerns": [
+        "The title 'Privatni iznajmljivači' and 'Private renters' seem to be accurate translations of the same phrase, which appears on the page. However, the translation of the title might not be the original title on the page. It's unclear if the original title was 'Privatni iznajmljivači' or if it was translated to 'Private renters' from another language.",
+        "The date '2026-12-18' appears to be supported by the text '18. prosinca 2026.' which is a date mentioned in the context of a news article on the page. However, it's unclear if this date refers to the event or another event mentioned on the page.",
+        "The venue 'Lumbarda' appears to be supported by the text 'Turistička zajednica Općine Lumbarda' which is a phrase that appears on the page and seems to be related to the venue.",
+        "The town 'lumbarda' seems to be supported by the text 'Lumbarda' which is a phrase that appears on the page and seems to be related to the location.",
+        "The category 'festival' seems to be supported by the text 'Događanja' which is a phrase that appears on the page and seems to be related to events.",
+        "The extracted candidate mentions 'Kutak za iznajmljivače' as a possible title, but this phrase appears to be a section title on the page and not the title of the event. However, it's unclear if this section is related to the event mentioned in the extracted candidate."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-15-preventing-the-spread-of-golden-yellow-and-grapevine-decay",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-24T12:44:29.882Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Spriječimo daljnje širenje zlatne žutice i propadanje vinograda",
+        "en": "Preventing the spread of golden yellow and grapevine decay",
+        "de": "Hindern wir die weitere Ausbreitung der Goldruten und den Verfall des Weingartens",
+        "it": "Impediamo la diffusione ulteriore della giacintella dorata e la decadenza dei vigneti",
+        "sl": "Preprečimo širjenju zlate rumene in propadanju vinske trte",
+        "fr": "Empêchons la propagation supplémentaire de la jacinthe dorée et la décadence des vignobles",
+        "date": "2026-12-15",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "festival"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-15-preventing-the-spread-of-golden-yellow-and-grapevine-decay"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The extracted candidate's title field is in Croatian and English, but there is a Croatian title on the page that is 'Spriječimo daljnje širenje zlatne žutice i propadanje vinograda', which is the same as the extracted candidate's title in Croatian. However, the English title on the page is 'Preventing the spread of golden yellow and grapevine decay and Lumbarda festival'. The extracted candidate's English title does not mention the festival, which might be a slight discrepancy.",
+        "The date field is '2026-12-15', but there are other dates mentioned on the page, including '15. prosinca 2026.' and '21. prosinca 2026.' and '24. prosinca 2026.' It's possible that the extracted date is correct, but it's worth noting that there are other dates mentioned on the page.",
+        "The venue field is 'Lumbarda', but the page mentions 'Turistička zajednica Općine Lumbarda' which is the Tourist Board of Lumbarda, and the address is 'Prvi žal bb, 20263 Lumbarda'. It's possible that the extracted venue is correct, but it's worth noting that the page mentions a more specific address.",
+        "The category field is 'festival', but the page mentions 'Lumbarajske užance' which is a festival, but also mentions 'Vino i vinari' which is a category related to wine and vineyards. It's possible that the extracted category is correct, but it's worth noting that the page mentions other categories."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-vela-luka-2026-10-19-stajun-od-lumblije-2026-program-of-the-10th-anniversary-mani",
+      "sourceId": "tz-vela-luka",
+      "sourceUrl": "https://tzvelaluka.hr/",
+      "discoveredAt": "2026-12-24T12:44:29.882Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Stajun od Lumblije 2026. – program jubilarne 10. manifestacije",
+        "en": "Stajun od Lumblije 2026. – program of the 10th anniversary manifestation",
+        "de": "Aufenthalt in Lumbli 2026 – Programm der jubiläumssüdlichen 10. Veranstaltung",
+        "it": "Stagione da Lumblija 2026 - programma della decima edizione anniversaria",
+        "sl": "Stanovanje v Lumbliji 2026 - program jubilejnega 10. festivala",
+        "fr": "Séjour de Lumblija 2026 – programme de la 10e édition anniversaire",
+        "date": "2026-10-19",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://tzvelaluka.hr/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-vela-luka-2026-10-19-stajun-od-lumblije-2026-program-of-the-10th-anniversary-mani"
+      },
+      "verifierConfidence": 0.7,
+      "verifierConcerns": [
+        "The source page contains a list of dates for various events, but the candidate's date field is not explicitly mentioned next to it. However, the date '10/19/26' is listed as a separate event, and it matches the candidate's date field. This is a weak indication that the candidate's date field is correct.",
+        "The title field contains a phrase 'jubilarne 10. manifestacije', which is a translation of '10th anniversary manifestation'. This suggests that the title field is correct, but it's not a strong indication.",
+        "The venue field is listed as 'Lumbarda', but the source page lists the address as 'Obala 3 br. 19, Vela Luka'. This is a discrepancy that could indicate that the candidate's venue field is incorrect.",
+        "The category field is listed as 'folklore', but the source page does not explicitly mention folklore as a category. However, the event is listed under a section called 'Događanja', which could imply that it's a cultural event. This is a weak indication that the candidate's category field is correct.",
+        "suggestions-for-improvement"
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.7"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

@@ -39083,6 +39083,156 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-korcula-racisce-2026-12-02-summer-in-winter",
+      "sourceId": "visit-korcula-racisce",
+      "sourceUrl": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+      "discoveredAt": "2026-12-25T12:44:41.725Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Summer in Winter",
+        "en": "Summer in Winter",
+        "de": "Sommer im Winter",
+        "it": "Estate in Inverno",
+        "sl": "Poletje v Zimi",
+        "fr": "Été en Hiver",
+        "date": "2026-12-02",
+        "town": "racisce",
+        "venue": "racisce",
+        "cats": [
+          "festival"
+        ],
+        "source": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-korcula-racisce-2026-12-02-summer-in-winter"
+      },
+      "verifierConfidence": 0.7,
+      "verifierConcerns": [
+        "Title: The title field is consistent in both languages, but the source page text does not explicitly mention 'Summer in Winter' as a title. Instead, it appears as a single line of text in the 'Events' section, which includes dates. This could be a potential issue with the extraction.",
+        "Date: The date field is '2026-12-02', but the source page text lists the event as '02.01.2027' in the 'Events' section. This discrepancy suggests that the extraction may be incorrect.",
+        "Town: The town field is 'racisce', but the source page text lists the event as 'Summer in Winter' in the context of 'Račišće', which could be a different location. This discrepancy suggests that the extraction may be incorrect.",
+        "Venue: The venue field is 'racisce', which is consistent with the town field. However, the source page text lists the event as 'Summer in Winter' in the context of 'Račišće', which could be a different location. This discrepancy suggests that the extraction may be incorrect.",
+        "Category: The category field is 'festival', but the source page text does not explicitly mention 'festival' as a category. Instead, it lists the event as part of the 'Cultural heritage events' section, which could be a different category. This discrepancy suggests that the extraction may be incorrect."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "source-override-always-review",
+        "verifier-confidence-below-threshold:0.7"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-24-advent",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-25T12:44:41.725Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Doba priprave",
+        "en": "Advent",
+        "de": "Advent",
+        "it": "Avvento",
+        "sl": "Doba pripravljenosti",
+        "fr": "L'Advent",
+        "date": "2026-12-24",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-24-advent"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The date '2026-12-24' appears to be mentioned in the source page text as a correct date for the event 'Advent', so this field is well-supported.",
+        "The title 'Doba priprave' is not explicitly mentioned in the source page text, but 'Advent' is mentioned. This discrepancy in titles may indicate that the extraction was not accurate.",
+        "The venue 'Lumbarda' is mentioned in the source page text as the location of the event, so this field is well-supported.",
+        "The town 'lumbarda' is mentioned in the source page text as the location of the event, which matches the venue field, so this field is well-supported.",
+        "The category 'folklore' is not explicitly mentioned in the source page text, but the event 'Advent' is described as a 'predstava' (presentation) and a 'božićna priredba' (Christmas celebration), which suggests a cultural or festive event. This discrepancy in categories may indicate that the extraction was not accurate."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "duplicate-id"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-21-performance",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-25T12:44:41.725Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Predstava",
+        "en": "Performance",
+        "de": "Aufführung",
+        "it": "Spettacolo",
+        "sl": "Predstavitev",
+        "fr": "Représentation",
+        "date": "2026-12-21",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-21-performance"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The title field contains a generic term 'Predstava' which could be translated to 'Performance' but doesn't specifically refer to this event, whereas the description mentions a 'Božićna priredba' which translates to 'Christmas event'. This could be the actual title of the event.",
+        "The category field is set to 'kids' which may not be accurate based on the text provided. The description mentions a 'Božićna priredba' which could be a Christmas event that may not be specifically targeted towards children.",
+        "The date field is set to '2026-12-21' but the source text mentions the date as '21. prosinca 2026.' which is the same date but in a different format. This could be a minor issue but it's worth noting.",
+        "The venue field is set to 'Lumbarda' which is correct but it's worth noting that the source text mentions 'Lumbarda' as the location but it's not explicitly stated as the venue for this event."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-18-news",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-25T12:44:41.725Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Novosti",
+        "en": "News",
+        "de": "Neuigkeiten",
+        "it": "Notizie",
+        "sl": "Novice",
+        "fr": "Actualités",
+        "date": "2026-12-18",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-18-news"
+      },
+      "verifierConfidence": 0.6,
+      "verifierConcerns": [
+        "The title field ('News') seems to be a generic translation of the Croatian title ('Novosti'), rather than a distinct title for a specific event. It's possible that this is an incorrect extraction, or that the event is not actually listed on this page.",
+        "The date field ('2026-12-18') appears to be a specific date, but it's not clear if this is the date of the event or a different date. There are multiple dates listed on the page, including '24. prosinca 2026.' and '21. prosinca 2026.', which could be relevant to the event.",
+        "The venue field ('Lumbarda') is a location, but it's not clear if this is the specific venue for the event or a general location. There are multiple locations listed on the page, including 'Prvi žal bb, 20263 Lumbarda', which could be relevant to the event.",
+        "The category field ('kids') seems to be an incorrect extraction, as there is no indication on the page that the event is related to children."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.6"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

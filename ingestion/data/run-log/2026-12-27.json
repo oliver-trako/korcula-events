@@ -1,0 +1,2800 @@
+{
+  "runDate": "2026-12-27",
+  "shadow": false,
+  "sources": [
+    {
+      "sourceId": "visit-korcula",
+      "url": "https://visitkorcula.eu/en/events/",
+      "published": 0,
+      "review": 3
+    },
+    {
+      "sourceId": "visit-korcula-racisce",
+      "url": "https://visitkorcula.eu/en/events/summer-in-racisce/",
+      "published": 0,
+      "review": 10
+    },
+    {
+      "sourceId": "centar-kulture-korcula",
+      "url": "https://kulturakorcula.hr/kino-najave/",
+      "published": 0,
+      "review": 18
+    },
+    {
+      "sourceId": "visit-lumbarda",
+      "url": "https://www.visitlumbarda.eu/",
+      "published": 0,
+      "review": 4
+    },
+    {
+      "sourceId": "tz-vela-luka",
+      "url": "https://tzvelaluka.hr/",
+      "published": 0,
+      "review": 3
+    },
+    {
+      "sourceId": "tz-blato",
+      "url": "https://tzo-blato.hr/en/",
+      "published": 0,
+      "review": 3
+    },
+    {
+      "sourceId": "visit-orebic",
+      "url": "https://visitorebic-croatia.hr/",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/",
+      "published": 0,
+      "review": 11
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/tickets",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "blue-korcula",
+      "url": "https://bluekorcula.com/club",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "blue-korcula",
+      "url": "https://core-event.co/en/search?query=Kor%C4%8Dula",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "la-banya",
+      "url": "https://labanya.hr",
+      "published": 0,
+      "review": 4
+    },
+    {
+      "sourceId": "core-event-korcula",
+      "url": "https://core-event.co/en/search?query=Kor%C4%8Dula",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "core-event-korcula",
+      "url": "https://core-event.co/en/search?query=Korcula",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "adriatic-pearl-weekly-events",
+      "url": "https://adriaticpearlkorcula.com/weeklyevents",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/zrnovo/",
+      "published": 0,
+      "review": 1
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/pupnat/",
+      "published": 0,
+      "review": 2
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/cara/",
+      "published": 0,
+      "review": 2
+    },
+    {
+      "sourceId": "zrnovo-local-sources",
+      "url": "https://www.zrnovo.com/",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "cara-zavalatica-local-sources",
+      "url": "https://www.korculainfo.com/cara/",
+      "published": 0,
+      "review": 2
+    },
+    {
+      "sourceId": "smokvica-brna-expanded",
+      "url": "https://visitsmokvicabrna.com/",
+      "published": 0,
+      "review": 1
+    },
+    {
+      "sourceId": "aminess-korcula-entertainment",
+      "url": "https://www.aminess.com/en/accommodation/hotels-and-resorts/korcula/marko-polo-hotel-by-aminess/aminess-entertainment/",
+      "published": 0,
+      "review": 1
+    },
+    {
+      "sourceId": "hajduk-split-fixtures",
+      "url": "https://hajduk.hr/utakmice",
+      "published": 0,
+      "review": 0
+    },
+    {
+      "sourceId": "hajduk-split-fixtures",
+      "url": "https://www.sofascore.com/football/team/hnk-hajduk-split/2036",
+      "published": 0,
+      "review": 0
+    }
+  ],
+  "errors": [
+    {
+      "sourceId": "tz-vela-luka",
+      "url": "https://tzvelaluka.hr/",
+      "stage": "translate",
+      "candidateId": "ai-tz-vela-luka-2022-12-22-8th-live-lanterns-in-vela-luka",
+      "error": "Model call failed: response-not-valid-json"
+    },
+    {
+      "sourceId": "visit-orebic",
+      "url": "https://visitorebic-croatia.hr/",
+      "stage": "fetch",
+      "error": "socket hang up"
+    },
+    {
+      "sourceId": "blue-korcula",
+      "url": "https://core-event.co/en/search?query=Kor%C4%8Dula",
+      "stage": "fetch",
+      "error": "Safe retrieval blocked: http-error:403"
+    },
+    {
+      "sourceId": "core-event-korcula",
+      "url": "https://core-event.co/en/search?query=Kor%C4%8Dula",
+      "stage": "fetch",
+      "error": "Safe retrieval blocked: http-error:403"
+    },
+    {
+      "sourceId": "core-event-korcula",
+      "url": "https://core-event.co/en/search?query=Korcula",
+      "stage": "fetch",
+      "error": "Safe retrieval blocked: http-error:403"
+    },
+    {
+      "sourceId": "adriatic-pearl-weekly-events",
+      "url": "https://adriaticpearlkorcula.com/weeklyevents",
+      "stage": "fetch",
+      "error": "Safe retrieval blocked: http-error:404"
+    },
+    {
+      "sourceId": "hajduk-split-fixtures",
+      "url": "https://www.sofascore.com/football/team/hnk-hajduk-split/2036",
+      "stage": "fetch",
+      "error": "Safe retrieval blocked: http-error:403"
+    }
+  ],
+  "rejectedCandidates": [
+    {
+      "sourceId": "tz-blato",
+      "url": "https://tzo-blato.hr/en/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Božićno novogodišnji program Općine Blato 2026.",
+        "en": "Božićno novogodišnji program Općine Blato 2026.",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "blagdanski program",
+          "de": "",
+          "it": "",
+          "sl": "",
+          "fr": ""
+        },
+        "ticketUrl": ""
+      }
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/tickets",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Sezona 2026: sve izvedbe",
+        "en": "Season 2026: all performances",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "korcula",
+        "venue": "Ljetno kino, Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Večer otvara klapa, a zatim se moreška pleše uz puhaći orkestar, uz govorni uvod u priču na nekoliko jezika prije same borbe.",
+          "de": "",
+          "it": "",
+          "sl": "",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "moreska",
+      "url": "https://moreska.eu/tickets",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Izvedbe se sele u",
+        "en": "Performances are moved to",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "korcula",
+        "venue": "Centar za kulturu, Korčula",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Ako pada kiša.",
+          "de": "",
+          "it": "",
+          "sl": "",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "blue-korcula",
+      "url": "https://bluekorcula.com/club",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Upcoming Events",
+        "en": "Upcoming Events",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "korcula",
+        "venue": "Blue Club Korčula",
+        "cats": [
+          "nightlife"
+        ],
+        "desc": {
+          "hr": "",
+          "de": "",
+          "it": "",
+          "sl": "",
+          "fr": ""
+        },
+        "ticketUrl": "Book Your Table"
+      }
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/zrnovo/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Sveti Martin",
+        "en": "Feast of Sveti Martin",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "time": "",
+        "town": "lumbarda",
+        "venue": "Sveti Martin church in Kampus",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Žrnovo je jedan od najautentičnijih folklorističkih izraza na otoku Korčuli.",
+          "sl": "Žrnovo je eden izmed najavtentičnejših folklorističnih izrazov na otoku Korčuli."
+        }
+      }
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/zrnovo/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Wine making",
+        "en": "Wine making",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "time": "",
+        "town": "lumbarda",
+        "venue": "Žrnovo village",
+        "cats": [
+          "kids"
+        ],
+        "desc": {
+          "hr": "Žrnovo je jedan od najautentičnijih folklorističkih izraza na otoku Korčuli.",
+          "sl": "Žrnovo je eden izmed najavtentičnejših folklorističnih izrazov na otoku Korčuli."
+        }
+      }
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/pupnat/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Kumpanija",
+        "en": "Kumpanija",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "pupnat",
+        "venue": "Pupnat",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Pupnat je jedno od pet sela na Korčuli koje čuva tradicionalni Kumpanija mačevac. Izveden je u ljeto, a Kumpanija je mačevac koji se izvodi u lancu, a njegovi korijeni seže u stoljeće.",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "korculainfo-guides",
+      "url": "https://www.korculainfo.com/cara/",
+      "reason": "missing-venue",
+      "candidate": {
+        "hr": "Kumpanija",
+        "en": "Kumpanija",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "cara",
+        "venue": "",
+        "cats": [
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Čara is one of the five villages on Korčula Island that preserves the Kumpanija sword dance, a chain sword dance of great antiquity performed in summer and listed as UNESCO intangible cultural heritage.",
+          "sl": "",
+          "fr": ""
+        }
+      }
+    },
+    {
+      "sourceId": "cara-zavalatica-local-sources",
+      "url": "https://www.korculainfo.com/cara/",
+      "reason": "bad-date:",
+      "candidate": {
+        "hr": "Kumpanija",
+        "en": "Kumpanija",
+        "de": "",
+        "it": "",
+        "sl": "",
+        "fr": "",
+        "date": "",
+        "endDate": "",
+        "time": "",
+        "town": "cara",
+        "venue": "Sveti Petar",
+        "cats": [
+          "kids",
+          "folklore"
+        ],
+        "desc": {
+          "hr": "Izvođenje tradicionalne kumpanije u Čari.",
+          "fr": "Exécution de la kumpanija traditionnelle à Čara."
+        },
+        "ticketUrl": ""
+      }
+    }
+  ],
+  "totals": {
+    "published": 0,
+    "review": 65,
+    "aiCalls": 157
+  },
+  "aiUsage": [
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:1e862c1c2ecb3a595b885430c4c18484ae6615e07a9e31c8b4d925b699767f90",
+      "promptChars": 11263,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2811,
+        "completion_tokens": 372,
+        "total_tokens": 3183,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 24.548110961914062
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:1e862c1c2ecb3a595b885430c4c18484ae6615e07a9e31c8b4d925b699767f90",
+      "promptChars": 245,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 85,
+        "completion_tokens": 79,
+        "total_tokens": 164,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.1046361923217773
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:1e862c1c2ecb3a595b885430c4c18484ae6615e07a9e31c8b4d925b699767f90",
+      "promptChars": 4423,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1146,
+        "completion_tokens": 175,
+        "total_tokens": 1321,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 10.821742057800293
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:1e862c1c2ecb3a595b885430c4c18484ae6615e07a9e31c8b4d925b699767f90",
+      "promptChars": 236,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 85,
+        "completion_tokens": 84,
+        "total_tokens": 169,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.278975248336792
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:1e862c1c2ecb3a595b885430c4c18484ae6615e07a9e31c8b4d925b699767f90",
+      "promptChars": 4405,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1148,
+        "completion_tokens": 435,
+        "total_tokens": 1583,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 19.895614624023438
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:1e862c1c2ecb3a595b885430c4c18484ae6615e07a9e31c8b4d925b699767f90",
+      "promptChars": 230,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 60,
+        "total_tokens": 140,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.4215545654296875
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:1e862c1c2ecb3a595b885430c4c18484ae6615e07a9e31c8b4d925b699767f90",
+      "promptChars": 4370,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1127,
+        "completion_tokens": 202,
+        "total_tokens": 1329,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 11.684921264648438
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 11679,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3010,
+        "completion_tokens": 1215,
+        "total_tokens": 4225,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 54.76128387451172
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 245,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 85,
+        "completion_tokens": 80,
+        "total_tokens": 165,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.1395039558410645
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 4849,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1345,
+        "completion_tokens": 393,
+        "total_tokens": 1738,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 19.242523193359375
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 236,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 85,
+        "completion_tokens": 82,
+        "total_tokens": 167,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.2092397212982178
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 4831,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1347,
+        "completion_tokens": 258,
+        "total_tokens": 1605,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 14.543601989746094
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 230,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 80,
+        "completion_tokens": 64,
+        "total_tokens": 144,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.561025857925415
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 4796,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1326,
+        "completion_tokens": 188,
+        "total_tokens": 1514,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 12.016365051269531
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 249,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 90,
+        "completion_tokens": 73,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.9160218238830566
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 4841,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1347,
+        "completion_tokens": 306,
+        "total_tokens": 1653,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 16.21725845336914
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 231,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 81,
+        "completion_tokens": 64,
+        "total_tokens": 145,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.5651445388793945
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 4794,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1329,
+        "completion_tokens": 211,
+        "total_tokens": 1540,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 12.830680847167969
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 249,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 89,
+        "completion_tokens": 69,
+        "total_tokens": 158,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.7724320888519287
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 4813,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1336,
+        "completion_tokens": 82,
+        "total_tokens": 1418,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 8.361560821533203
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 254,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 89,
+        "completion_tokens": 68,
+        "total_tokens": 157,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.7375643253326416
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 4828,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1340,
+        "completion_tokens": 325,
+        "total_tokens": 1665,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 16.85091781616211
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 230,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 81,
+        "completion_tokens": 65,
+        "total_tokens": 146,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.6000123023986816
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 4795,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1328,
+        "completion_tokens": 370,
+        "total_tokens": 1698,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 18.370546340942383
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 241,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 86,
+        "completion_tokens": 78,
+        "total_tokens": 164,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.0738868713378906
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 4834,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1346,
+        "completion_tokens": 230,
+        "total_tokens": 1576,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 13.56318473815918
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 239,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 85,
+        "completion_tokens": 53,
+        "total_tokens": 138,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.198072671890259
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83eec03712277750b32a80ddad9917bddda9c8a750312c139553ae9b26d03822",
+      "promptChars": 4821,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1339,
+        "completion_tokens": 256,
+        "total_tokens": 1595,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 14.44091796875
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 17231,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 5312,
+        "completion_tokens": 1810,
+        "total_tokens": 7122,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 84.98857116699219
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 39,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6810930967330933
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10337,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3633,
+        "completion_tokens": 314,
+        "total_tokens": 3947,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 25.91123390197754
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 39,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6810930967330933
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10337,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3633,
+        "completion_tokens": 17,
+        "total_tokens": 3650,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 15.555489540100098
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 213,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 40,
+        "total_tokens": 118,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.7159608602523804
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10334,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 219,
+        "total_tokens": 3850,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 22.590553283691406
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 39,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6810930967330933
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10337,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3633,
+        "completion_tokens": 476,
+        "total_tokens": 4109,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 31.55982208251953
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 39,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6810930967330933
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10337,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3633,
+        "completion_tokens": 216,
+        "total_tokens": 3849,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 22.494186401367188
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 38,
+        "total_tokens": 116,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6462252140045166
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10334,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 659,
+        "total_tokens": 4290,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 37.932395935058594
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 215,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 38,
+        "total_tokens": 116,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6462252140045166
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10336,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3632,
+        "completion_tokens": 293,
+        "total_tokens": 3925,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 25.17489242553711
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 219,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 76,
+        "completion_tokens": 45,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.8820629119873047
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10327,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 189,
+        "total_tokens": 3820,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 21.544517517089844
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 44,
+        "total_tokens": 122,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.855432152748108
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10365,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3641,
+        "completion_tokens": 200,
+        "total_tokens": 3841,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 21.969249725341797
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 219,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 76,
+        "completion_tokens": 45,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.8820629119873047
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10327,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 319,
+        "total_tokens": 3950,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 26.077335357666016
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 215,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 38,
+        "total_tokens": 116,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6462252140045166
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10336,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3632,
+        "completion_tokens": 271,
+        "total_tokens": 3903,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 24.407798767089844
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 213,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 39,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6810930967330933
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10334,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 360,
+        "total_tokens": 3991,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 27.506916046142578
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 219,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 76,
+        "completion_tokens": 45,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.8820629119873047
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10327,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 240,
+        "total_tokens": 3871,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.322776794433594
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 39,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6810930967330933
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10333,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3632,
+        "completion_tokens": 268,
+        "total_tokens": 3900,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 24.30319595336914
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 43,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.8205643892288208
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10334,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 364,
+        "total_tokens": 3995,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 27.64638900756836
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 39,
+        "total_tokens": 117,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.6810930967330933
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10333,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3632,
+        "completion_tokens": 175,
+        "total_tokens": 3807,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 21.060487747192383
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 223,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 76,
+        "completion_tokens": 54,
+        "total_tokens": 130,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.195873498916626
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10323,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3626,
+        "completion_tokens": 236,
+        "total_tokens": 3862,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.1627140045166
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 214,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 43,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.8205643892288208
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7821878d1ace5a875df9b9f8041c248f440922d899eb6ef7f0d250bf4bc8eb02",
+      "promptChars": 10334,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3631,
+        "completion_tokens": 251,
+        "total_tokens": 3882,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.706323623657227
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32ad7f3634db1e7176decb288912d47135219d5993ac56a2b2b296239f4be05c",
+      "promptChars": 16901,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 4985,
+        "completion_tokens": 702,
+        "total_tokens": 5687,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 45.00824737548828
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32ad7f3634db1e7176decb288912d47135219d5993ac56a2b2b296239f4be05c",
+      "promptChars": 247,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 102,
+        "total_tokens": 194,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.9354259967803955
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32ad7f3634db1e7176decb288912d47135219d5993ac56a2b2b296239f4be05c",
+      "promptChars": 10130,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3340,
+        "completion_tokens": 18,
+        "total_tokens": 3358,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 14.383618354797363
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32ad7f3634db1e7176decb288912d47135219d5993ac56a2b2b296239f4be05c",
+      "promptChars": 223,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 83,
+        "completion_tokens": 50,
+        "total_tokens": 133,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.0852320194244385
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32ad7f3634db1e7176decb288912d47135219d5993ac56a2b2b296239f4be05c",
+      "promptChars": 10068,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3325,
+        "completion_tokens": 272,
+        "total_tokens": 3597,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.178268432617188
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32ad7f3634db1e7176decb288912d47135219d5993ac56a2b2b296239f4be05c",
+      "promptChars": 221,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 82,
+        "completion_tokens": 56,
+        "total_tokens": 138,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.29032039642334
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32ad7f3634db1e7176decb288912d47135219d5993ac56a2b2b296239f4be05c",
+      "promptChars": 10063,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3321,
+        "completion_tokens": 20,
+        "total_tokens": 3341,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 14.375101089477539
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32ad7f3634db1e7176decb288912d47135219d5993ac56a2b2b296239f4be05c",
+      "promptChars": 267,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 109,
+        "completion_tokens": 145,
+        "total_tokens": 254,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 5.504757881164551
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:32ad7f3634db1e7176decb288912d47135219d5993ac56a2b2b296239f4be05c",
+      "promptChars": 10145,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3360,
+        "completion_tokens": 272,
+        "total_tokens": 3632,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.322418212890625
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 14275,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 4226,
+        "completion_tokens": 500,
+        "total_tokens": 4726,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 34.838958740234375
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 242,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 8000,
+        "total_tokens": 8092,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.321533203125
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 242,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 8000,
+        "total_tokens": 8092,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.321533203125
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 242,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 8000,
+        "total_tokens": 8092,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.321533203125
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 242,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 8000,
+        "total_tokens": 8092,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.321533203125
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 242,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 8000,
+        "total_tokens": 8092,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.321533203125
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 242,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 8000,
+        "total_tokens": 8092,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.321533203125
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 7425,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2562,
+        "completion_tokens": 387,
+        "total_tokens": 2949,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 24.045604705810547
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 267,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 98,
+        "completion_tokens": 112,
+        "total_tokens": 210,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 4.308815956115723
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 7483,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2578,
+        "completion_tokens": 322,
+        "total_tokens": 2900,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 21.8450927734375
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 246,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 91,
+        "completion_tokens": 8000,
+        "total_tokens": 8091,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.3174133300781
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 246,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 91,
+        "completion_tokens": 8000,
+        "total_tokens": 8091,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.3174133300781
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 246,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 91,
+        "completion_tokens": 82,
+        "total_tokens": 173,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.2339510917663574
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:83f50c5e77e39521b15066047bdb110464b17ed7ea9fcad16ee52df701d8234d",
+      "promptChars": 7441,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2564,
+        "completion_tokens": 589,
+        "total_tokens": 3153,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 31.097143173217773
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:ad1362caf46259f3a44cdeb17e8c3e27b2e5a92d32e6c474ff7c6ceeadf3d246",
+      "promptChars": 14563,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 4038,
+        "completion_tokens": 681,
+        "total_tokens": 4719,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 40.3757438659668
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:ad1362caf46259f3a44cdeb17e8c3e27b2e5a92d32e6c474ff7c6ceeadf3d246",
+      "promptChars": 259,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 93,
+        "completion_tokens": 127,
+        "total_tokens": 220,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 4.811240196228027
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:ad1362caf46259f3a44cdeb17e8c3e27b2e5a92d32e6c474ff7c6ceeadf3d246",
+      "promptChars": 7756,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2391,
+        "completion_tokens": 198,
+        "total_tokens": 2589,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 16.751312255859375
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:ad1362caf46259f3a44cdeb17e8c3e27b2e5a92d32e6c474ff7c6ceeadf3d246",
+      "promptChars": 261,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 93,
+        "completion_tokens": 8000,
+        "total_tokens": 8093,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.3256530761719
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:ad1362caf46259f3a44cdeb17e8c3e27b2e5a92d32e6c474ff7c6ceeadf3d246",
+      "promptChars": 261,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 93,
+        "completion_tokens": 141,
+        "total_tokens": 234,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 5.299389839172363
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:ad1362caf46259f3a44cdeb17e8c3e27b2e5a92d32e6c474ff7c6ceeadf3d246",
+      "promptChars": 7767,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2395,
+        "completion_tokens": 18,
+        "total_tokens": 2413,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 10.4915771484375
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:ad1362caf46259f3a44cdeb17e8c3e27b2e5a92d32e6c474ff7c6ceeadf3d246",
+      "promptChars": 266,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 98,
+        "completion_tokens": 155,
+        "total_tokens": 253,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 5.808132648468018
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:ad1362caf46259f3a44cdeb17e8c3e27b2e5a92d32e6c474ff7c6ceeadf3d246",
+      "promptChars": 7792,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2410,
+        "completion_tokens": 394,
+        "total_tokens": 2804,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.663658142089844
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 15306,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 4597,
+        "completion_tokens": 1622,
+        "total_tokens": 6219,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 75.4886474609375
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 283,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 94,
+        "completion_tokens": 162,
+        "total_tokens": 256,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 6.035733222961426
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 8518,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2949,
+        "completion_tokens": 591,
+        "total_tokens": 3540,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 32.752525329589844
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 225,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 83,
+        "completion_tokens": 68,
+        "total_tokens": 151,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.712852954864502
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 8426,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2921,
+        "completion_tokens": 268,
+        "total_tokens": 3189,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 21.374897003173828
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 279,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 107,
+        "completion_tokens": 153,
+        "total_tokens": 260,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 5.775463581085205
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 8531,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2961,
+        "completion_tokens": 8000,
+        "total_tokens": 10961,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 291.1376953125
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 8531,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2961,
+        "completion_tokens": 194,
+        "total_tokens": 3155,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 18.959421157836914
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 218,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 44,
+        "total_tokens": 122,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.855432152748108
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 8390,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2911,
+        "completion_tokens": 336,
+        "total_tokens": 3247,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.704723358154297
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 218,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 43,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.8205643892288208
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 8390,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2911,
+        "completion_tokens": 374,
+        "total_tokens": 3285,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 25.029701232910156
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 218,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 44,
+        "total_tokens": 122,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.855432152748108
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 8390,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2911,
+        "completion_tokens": 331,
+        "total_tokens": 3242,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.530384063720703
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 218,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 45,
+        "total_tokens": 123,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.8903000354766846
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 8390,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2911,
+        "completion_tokens": 293,
+        "total_tokens": 3204,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 22.205408096313477
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 221,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 77,
+        "completion_tokens": 44,
+        "total_tokens": 121,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.851313591003418
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 8395,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2911,
+        "completion_tokens": 349,
+        "total_tokens": 3260,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 24.15800666809082
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 230,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 82,
+        "completion_tokens": 62,
+        "total_tokens": 144,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.4995272159576416
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 8413,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2921,
+        "completion_tokens": 375,
+        "total_tokens": 3296,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 25.105754852294922
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 234,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 82,
+        "completion_tokens": 69,
+        "total_tokens": 151,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.7436020374298096
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 8421,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2921,
+        "completion_tokens": 211,
+        "total_tokens": 3132,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 19.387432098388672
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 218,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 77,
+        "completion_tokens": 41,
+        "total_tokens": 118,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.746710181236267
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:c1d2ce41d346410fdfb380d4158aba15f603cedab21b38f90b5d5a309a1df529",
+      "promptChars": 8388,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2910,
+        "completion_tokens": 420,
+        "total_tokens": 3330,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 26.62950325012207
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:442a507432be8af7487c792cc0eda3fc76d49a25fe7d0bfa3d8717dfde2bebf8",
+      "promptChars": 11209,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2925,
+        "completion_tokens": 337,
+        "total_tokens": 3262,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.797252655029297
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f24f0a0a81c68a4dd0d9278e39e041a4a22640504e8c5573f4d0770ab683b8a1",
+      "promptChars": 12187,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3098,
+        "completion_tokens": 138,
+        "total_tokens": 3236,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 17.57106590270996
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:bce0a5391353a88dd087b02a70beb55661668a8312df054d92d08bfc17ff8179",
+      "promptChars": 14667,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3562,
+        "completion_tokens": 656,
+        "total_tokens": 4218,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 37.54361343383789
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:bce0a5391353a88dd087b02a70beb55661668a8312df054d92d08bfc17ff8179",
+      "promptChars": 280,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 89,
+        "completion_tokens": 155,
+        "total_tokens": 244,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 5.7710652351379395
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:bce0a5391353a88dd087b02a70beb55661668a8312df054d92d08bfc17ff8179",
+      "promptChars": 7894,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1916,
+        "completion_tokens": 342,
+        "total_tokens": 2258,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 19.815961837768555
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:bce0a5391353a88dd087b02a70beb55661668a8312df054d92d08bfc17ff8179",
+      "promptChars": 288,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 150,
+        "total_tokens": 242,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 5.609081745147705
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:bce0a5391353a88dd087b02a70beb55661668a8312df054d92d08bfc17ff8179",
+      "promptChars": 7892,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1915,
+        "completion_tokens": 415,
+        "total_tokens": 2330,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 22.357194900512695
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:bce0a5391353a88dd087b02a70beb55661668a8312df054d92d08bfc17ff8179",
+      "promptChars": 279,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 91,
+        "completion_tokens": 154,
+        "total_tokens": 245,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 5.744434356689453
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:bce0a5391353a88dd087b02a70beb55661668a8312df054d92d08bfc17ff8179",
+      "promptChars": 7883,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1915,
+        "completion_tokens": 390,
+        "total_tokens": 2305,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 21.48550033569336
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:bce0a5391353a88dd087b02a70beb55661668a8312df054d92d08bfc17ff8179",
+      "promptChars": 280,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 8000,
+        "total_tokens": 8092,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 279.321533203125
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:bce0a5391353a88dd087b02a70beb55661668a8312df054d92d08bfc17ff8179",
+      "promptChars": 280,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 92,
+        "completion_tokens": 148,
+        "total_tokens": 240,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 5.539346218109131
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:bce0a5391353a88dd087b02a70beb55661668a8312df054d92d08bfc17ff8179",
+      "promptChars": 7874,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1914,
+        "completion_tokens": 405,
+        "total_tokens": 2319,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 22.004398345947266
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:305f2d61fd3d37e3ab1796ecf6f991447255c9afd3e9014e146184245962a778",
+      "promptChars": 20026,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 5545,
+        "completion_tokens": 505,
+        "total_tokens": 6050,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 40.4456787109375
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:305f2d61fd3d37e3ab1796ecf6f991447255c9afd3e9014e146184245962a778",
+      "promptChars": 211,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 78,
+        "completion_tokens": 44,
+        "total_tokens": 122,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 1.855432152748108
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:305f2d61fd3d37e3ab1796ecf6f991447255c9afd3e9014e146184245962a778",
+      "promptChars": 13565,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3960,
+        "completion_tokens": 253,
+        "total_tokens": 4213,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 25.131065368652344
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:a12a46c119b864dc6620b09fbc35c6915245f8d707da18ad00ea11a6fec1561e",
+      "promptChars": 18469,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 4970,
+        "completion_tokens": 472,
+        "total_tokens": 5442,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 36.9268684387207
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:a12a46c119b864dc6620b09fbc35c6915245f8d707da18ad00ea11a6fec1561e",
+      "promptChars": 257,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 94,
+        "completion_tokens": 70,
+        "total_tokens": 164,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.827892780303955
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:a12a46c119b864dc6620b09fbc35c6915245f8d707da18ad00ea11a6fec1561e",
+      "promptChars": 12046,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3403,
+        "completion_tokens": 162,
+        "total_tokens": 3565,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 19.66405487060547
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:a12a46c119b864dc6620b09fbc35c6915245f8d707da18ad00ea11a6fec1561e",
+      "promptChars": 243,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 88,
+        "completion_tokens": 75,
+        "total_tokens": 163,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.97752046585083
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:a12a46c119b864dc6620b09fbc35c6915245f8d707da18ad00ea11a6fec1561e",
+      "promptChars": 12018,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3395,
+        "completion_tokens": 276,
+        "total_tokens": 3671,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 23.60603904724121
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 19494,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 5232,
+        "completion_tokens": 458,
+        "total_tokens": 5690,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 37.51778030395508
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 236,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 81,
+        "completion_tokens": 85,
+        "total_tokens": 166,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.2973690032958984
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13046,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3655,
+        "completion_tokens": 516,
+        "total_tokens": 4171,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 33.045143127441406
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 228,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 77,
+        "completion_tokens": 65,
+        "total_tokens": 142,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.583538055419922
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13021,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3646,
+        "completion_tokens": 17,
+        "total_tokens": 3663,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 15.609031677246094
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:6c6142afe8835fd0d7649407b2ad457eac298a8310159c29060cd363b96c8d61",
+      "promptChars": 10892,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2624,
+        "completion_tokens": 7,
+        "total_tokens": 2631,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 11.05118179321289
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 19878,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 5315,
+        "completion_tokens": 472,
+        "total_tokens": 5787,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 38.34777069091797
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 244,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 85,
+        "completion_tokens": 112,
+        "total_tokens": 197,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 4.255274295806885
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13073,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3672,
+        "completion_tokens": 263,
+        "total_tokens": 3935,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 24.293598175048828
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 228,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 77,
+        "completion_tokens": 61,
+        "total_tokens": 138,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 2.4440667629241943
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:f278109e8597b2bb116d059ccb9ea2cf1cd1f6824ed14efcd81366d7d2722979",
+      "promptChars": 13033,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3649,
+        "completion_tokens": 669,
+        "total_tokens": 4318,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 38.35520935058594
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:dd6bcf1dd35eec674c49f847673973113ac50ef44853a3784e008229f66c1fc7",
+      "promptChars": 12229,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3214,
+        "completion_tokens": 175,
+        "total_tokens": 3389,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 19.33892822265625
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:dd6bcf1dd35eec674c49f847673973113ac50ef44853a3784e008229f66c1fc7",
+      "promptChars": 242,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 86,
+        "completion_tokens": 94,
+        "total_tokens": 180,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 3.631772041320801
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:dd6bcf1dd35eec674c49f847673973113ac50ef44853a3784e008229f66c1fc7",
+      "promptChars": 5410,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1558,
+        "completion_tokens": 256,
+        "total_tokens": 1814,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 15.342884063720703
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:8a6b7f0778db50e69ef827e22e6d4c8854478754038587a5d65c4a55b47e9d18",
+      "promptChars": 14026,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 3491,
+        "completion_tokens": 151,
+        "total_tokens": 3642,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 19.642942428588867
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:8a6b7f0778db50e69ef827e22e6d4c8854478754038587a5d65c4a55b47e9d18",
+      "promptChars": 7185,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 1825,
+        "completion_tokens": 305,
+        "total_tokens": 2130,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 18.151063919067383
+      }
+    },
+    {
+      "model": "@cf/meta/llama-3.1-8b-instruct",
+      "evidenceHash": "sha256:7737dda5469cdc74fa3858b3cb9e0a33883b7e1585dbd5bb3d5dc538db674a0e",
+      "promptChars": 11022,
+      "success": true,
+      "usage": {
+        "prompt_tokens": 2974,
+        "completion_tokens": 10,
+        "total_tokens": 2984,
+        "prompt_tokens_details": {
+          "cached_tokens": 0
+        },
+        "neurons": 12.597282409667969
+      }
+    }
+  ],
+  "published": []
+}

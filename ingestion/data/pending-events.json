@@ -40662,6 +40662,88 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-korculainfo-guides-2024-11-11-feast-of-sveti-martin",
+      "sourceId": "korculainfo-guides",
+      "sourceUrl": "https://www.korculainfo.com/zrnovo/",
+      "discoveredAt": "2026-12-28T14:17:31.664Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Sveti Martin",
+        "en": "Feast of Sveti Martin",
+        "de": "Heiliger Martin",
+        "it": "San Martino",
+        "sl": "Sveti Martin",
+        "fr": "Saint Martin",
+        "date": "2024-11-11",
+        "time": "afternoon",
+        "town": "lumbarda",
+        "venue": "Sveti Martin church in Kampus",
+        "cats": [
+          "folklore"
+        ],
+        "source": "https://www.korculainfo.com/zrnovo/",
+        "extractionMethod": "ai",
+        "id": "ai-korculainfo-guides-2024-11-11-feast-of-sveti-martin"
+      },
+      "verifierConfidence": 0.7,
+      "verifierConcerns": [
+        "The extracted candidate's date '2024-11-11' is not explicitly mentioned on the source page. The closest mention of the feast of Sveti Martin is in the 'Events' section, which does not provide a specific date. However, the event is described as 'celebrated at the Sveti Martin church in Kampus', which matches the venue in the extracted candidate.",
+        "The extracted candidate's time 'afternoon' is not explicitly mentioned on the source page. The 'Events' section only mentions the feast of Sveti Martin without specifying the time.",
+        "The extracted candidate's town 'lumbarda' does not match the information on the source page. The source page mentions Žrnovo as the location, which is the main village on Korčula Island.",
+        "The extracted candidate's category 'folklore' is not explicitly mentioned on the source page. However, the 'Events' section does mention 'folk traditions', which could be related to the category.",
+        "The extracted candidate's title 'Feast of Sveti Martin' matches the information on the source page. However, the source page does not explicitly mention the title as 'Feast of Sveti Martin'. Instead, it only mentions 'Feast of Sveti Martin' in the context of the event.",
+        "The extracted candidate's venue 'Sveti Martin church in Kampus' matches the information on the source page. However, the source page does not explicitly mention the venue as 'Sveti Martin church in Kampus'. Instead, it only mentions 'Sveti Martin church' in the context of the event."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "ambiguous-time",
+        "verifier-confidence-below-threshold:0.7"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-korculainfo-guides-2024-09-15-wine-making",
+      "sourceId": "korculainfo-guides",
+      "sourceUrl": "https://www.korculainfo.com/zrnovo/",
+      "discoveredAt": "2026-12-28T14:17:31.664Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Winemaking",
+        "en": "Wine making",
+        "de": "Weinherstellung",
+        "it": "Produzione di vino",
+        "sl": "Proizvodnja vina",
+        "fr": "Fabrication de vin",
+        "date": "2024-09-15",
+        "time": "morning",
+        "town": "lumbarda",
+        "venue": "Žrnovo",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://www.korculainfo.com/zrnovo/",
+        "extractionMethod": "ai",
+        "id": "ai-korculainfo-guides-2024-09-15-wine-making"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The extracted candidate mentions 'kids' as a category, but the source page does not mention anything about the event being suitable for children. It's possible that the category was misread or incorrectly extracted.",
+        "The extracted candidate mentions 'morning' as the time, but the source page does not specify a time for the 'Wine making' event. It only mentions that 'autumn grape harvest and winemaking is a village tradition still practised in Žrnovo.' It's possible that the time was misread or incorrectly extracted.",
+        "The extracted candidate mentions 'Žrnovo' as the venue, but the source page does not specifically mention Žrnovo as the location for the 'Wine making' event. It only mentions Žrnovo as a village on the island of Korčula. It's possible that the venue was misread or incorrectly extracted.",
+        "The extracted candidate mentions 'lumbarda' as the town, but the source page does not mention lumbarda as being related to the 'Wine making' event. It's possible that the town was misread or incorrectly extracted.",
+        "The extracted candidate mentions 'kids' as a category, but the source page does not mention anything about the event being suitable for children. It's possible that the category was misread or incorrectly extracted.",
+        "The extracted candidate mentions 'Žrnovo' as the venue, but the source page does not specifically mention Žrnovo as the location for the 'Wine making' event. It only mentions Žrnovo as a village on the island of Korčula. It's possible that the venue was misread or incorrectly extracted.",
+        "The extracted candidate mentions 'lumbarda' as the town, but the source page does not mention lumbarda as being related to the 'Wine making' event. It's possible that the town was misread or incorrectly extracted."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "ambiguous-time"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

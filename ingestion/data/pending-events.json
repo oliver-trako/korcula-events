@@ -40744,6 +40744,152 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-28-oprezno-s-dugom-turisticke-prostojbe",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-29T13:40:40.723Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Oprezno s dugom turističke prostojbe!",
+        "en": "Be Careful with Long Tourist Leave!",
+        "de": "Vorsicht mit langer Urlaubsabwesenheit!",
+        "it": "Attenzione con lunga pausa turistica!",
+        "sl": "Opozorilo: Oprezno z dolgo turistično prostojbo!",
+        "fr": "Attention avec une longue pause touristique !",
+        "date": "2026-12-28",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "kids",
+          "folklore"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-28-oprezno-s-dugom-turisticke-prostojbe"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title and date fields seem to be taken from a notice or announcement within the page's content, rather than a specific event listing. While this is not necessarily a problem, it does make me wonder if the extraction is accurate.",
+        "The category 'kids' seems out of place in this context, as there is no mention of events or activities for children in the surrounding text.",
+        "The page contains a lot of unrelated content, such as information about the town's history, culture, and tourism infrastructure. However, this does not necessarily affect the accuracy of the extracted fields."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-27-vazna-obavijest-za-iznajmljivace-obrazac-tz2-za-2027-godinu",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-29T13:40:40.723Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "VAŽNA OBAVIJEST ZA IZNAJMLJIVAČE – OBRAZAC TZ2 ZA 2027. GODINU",
+        "en": "IMPORTANT NOTICE FOR LANDLORDS - FORM TZ2 FOR 2027 YEAR",
+        "de": "WICHTIGE ANKÜNDIGUNG FÜR PACHTFRAUEN UND PACHTFREUNDE - FORMULAR TZ2 FÜR DAS JAHR 2027",
+        "it": "NOTIZIA IMPORTANTE PER I PROPRIETARI - MODULO TZ2 PER L'ANNO 2027",
+        "sl": "POZNANO OBVESEVANJE ZA ZASEBNIKE - OBRAZEC TZ2 ZA LETA 2027",
+        "fr": "AVIS IMPORTANT POUR LES LOCATAIRES - FORMULAIRE TZ2 POUR L'ANNÉE 2027",
+        "date": "2026-12-27",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "kids",
+          "folklore"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-27-vazna-obavijest-za-iznajmljivace-obrazac-tz2-za-2027-godinu"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The date listed in the extracted candidate (2026-12-27) is before the date of the notice (27. prosinca 2026.), which suggests that the event has already occurred. This discrepancy lowers confidence in the extracted candidate.",
+        "The title listed in the extracted candidate includes the phrase 'OBRAZAC TZ2 ZA 2027. GODINU', which appears to be a specific form for landlords, but the source page does not explicitly state that this is an event or a notice. This ambiguity lowers confidence in the extracted candidate.",
+        "The category listed in the extracted candidate includes 'folklore', but the source page does not explicitly mention folklore in the context of the notice. This discrepancy lowers confidence in the extracted candidate.",
+        "The venue listed in the extracted candidate is 'Lumbarda', but the source page lists the address of the Turistička zajednica Općine Lumbarda as 'Prvi žal bb, 20263 Lumbarda'. This discrepancy may indicate that the extracted candidate is referring to a different location or entity. This lowers confidence in the extracted candidate."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-24-sretni-blagdani",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-29T13:40:40.723Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Sretni blagdani…",
+        "en": "Happy Holidays…",
+        "de": "Glückliche Feiertage…",
+        "it": "Felici festività…",
+        "sl": "Srečni prazniki…",
+        "fr": "Joyeuses fêtes…",
+        "date": "2026-12-24",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "kids",
+          "folklore"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-24-sretni-blagdani"
+      },
+      "verifierConfidence": 0.95,
+      "verifierConcerns": [
+        "The date '2026-12-24' is well-supported by the source text as the date of the event 'Sretni blagdani…'.",
+        "The title 'Sretni blagdani…' is well-supported by the source text as it appears in the page's event listing.",
+        "The venue 'Lumbarda' is well-supported by the source text as it appears in the page's event listing.",
+        "The town 'Lumbarda' is well-supported by the source text as it appears in the page's event listing.",
+        "The category 'kids' and 'folklore' are not explicitly mentioned in the source text. However, the event 'Sretni blagdani…' appears in the 'Advent' section, which suggests that it may be related to folklore or cultural events. The categories 'kids' and 'folklore' may be inferred, but they are not explicitly stated in the source text."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-vela-luka-2026-12-28-important-notice-for-rental-providers-form-tz2-for-2027",
+      "sourceId": "tz-vela-luka",
+      "sourceUrl": "https://tzvelaluka.hr/",
+      "discoveredAt": "2026-12-29T13:40:40.723Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "VAŽNA OBAVIJEST ZA IZNAJMLJIVAČE – OBRAZAC TZ2 ZA 2027. GODINU",
+        "en": "IMPORTANT NOTICE FOR RENTAL PROVIDERS - FORM TZ2 FOR 2027",
+        "de": "WICHTIGE ANKÜNDIGUNG FÜR VERMIETER – MELDUNGSBLATT TZ2 FÜR DAS JAHR 2027",
+        "it": "IMPORTANTE ANNUNCIO PER I CONSIGLIERI - MODULO DI INFORMAZIONE TZ2 PER L'ANNO 2027",
+        "sl": "PRIROČNA OBAVIŠČA ZA POSLOVODJE - OBRAZEC TZ2 ZA LETO 2027",
+        "fr": "IMPORTANT ANNOUNCEMENT POUR LES LOCATAIRES – BULLETIN D'INFORMATION TZ2 POUR L'ANNÉE 2027",
+        "date": "2026-12-28",
+        "town": "vela-luka",
+        "venue": "Vela Luka",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://tzvelaluka.hr/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-vela-luka-2026-12-28-important-notice-for-rental-providers-form-tz2-for-2027"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title in the extracted candidate ('IMPORTANT NOTICE FOR RENTAL PROVIDERS - FORM TZ2 FOR 2027') seems to be a translation of the title in the source page ('VAŽNA OBAVIJEST ZA IZNAJMLJIVAČE – OBRAZAC TZ2 ZA 2027. GODINU'). However, the source page also contains another notice with a similar title ('VAŽNA OBAVIJEST IZNAJMLJIVAČIMA: Novi Zakon o ugostiteljskoj djelatnosti') which is dated 12/29/26, suggesting that the extracted candidate's date may be in the past relative to the page's context. The extracted candidate's date is '2026-12-28', which is indeed before the date of the other notice. This raises a concern about the accuracy of the extracted candidate's date.",
+        "The source page contains a section labeled 'Događanja' (Events) which lists several events, including the one mentioned in the extracted candidate. However, the events are listed in reverse chronological order, with the most recent event at the top. The extracted candidate's date is '2026-12-28', which is not the most recent date listed in the 'Događanja' section. This raises a concern about the accuracy of the extracted candidate's date and whether it is indeed a past event.",
+        "The extracted candidate's title contains the phrase 'FORM TZ2 FOR 2027', which suggests that the event is related to a form or document for 2027. However, the source page does not explicitly mention anything about a form or document for 2027. This raises a concern about the accuracy of the extracted candidate's title and whether it is indeed related to the event described on the source page."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

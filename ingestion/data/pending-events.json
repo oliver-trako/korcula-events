@@ -40890,6 +40890,1193 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-12-28-pregled-b2b",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-30T12:58:44.072Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "PREGLED B2B",
+        "en": "PREGLED B2B",
+        "de": "ÜBERBLICK B2B",
+        "it": "VISIONE B2B",
+        "sl": "PREGLED B2B",
+        "fr": "POINT DE VUE B2B",
+        "date": "2026-12-28",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-12-28-pregled-b2b"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The 'date' field is '2026-12-28', but there is an event listed on the page with the title 'PREGLED B2B' and a date of 'Monday, 28 December 2026', which seems to be the same event. However, the 'date' field in the extracted candidate is a year-month-day format, while the event on the page is in a month-day-year format. It's possible that the extracted candidate's date is correct, but it's also possible that the page's date is correct and the extracted candidate's date is incorrect. Further investigation is needed to determine the correct date.",
+        "The 'title_en' field is 'PREGLED B2B', but the title appears to be in Croatian ('PREGLED B2B'). It's possible that the title is correct, but it's also possible that the extracted candidate's title is incorrect and the correct title is not provided.",
+        "The 'town' field is 'blato', but the page lists 'Blato' as the town. It's possible that the extracted candidate's town is correct, but it's also possible that the page's town is correct and the extracted candidate's town is incorrect.",
+        "The 'venue' field is 'Blato', but the page lists 'Trg Dr. Franje Tuđmana 4' as the venue. It's possible that the extracted candidate's venue is correct, but it's also possible that the page's venue is correct and the extracted candidate's venue is incorrect.",
+        "The 'cats' field is ['kids'], but the page lists 'B2B' as the category. It's possible that the extracted candidate's category is correct, but it's also possible that the page's category is correct and the extracted candidate's category is incorrect."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-12-02-the-island-of-korcula-was-declared-the-most-attractive-desti",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-30T12:58:44.072Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Otok Korčula proglašen najpoželjnijom destinacijom na otocima u sklopu Dana hrvatskog turizma",
+        "en": "The island of Korčula was declared the most attractive destination in the Adriatic in the context of Croatian Tourism Day",
+        "de": "Die Insel Korčula wird zur am wenigsten gewünschten Destination auf den Inseln in Rahmen des kroatischen Tourismustags erklärt",
+        "it": "L'isola di Korčula è stata dichiarata la destinazione meno desiderata tra le isole in occasione del Giorno del turismo croato",
+        "sl": "Otok Korčula je bil razglašen za najmanj željen destination na otokih na dan hrvaškega turizma",
+        "fr": "L'île de Korčula est déclarée la destination la moins désirée parmi les îles lors de la Journée du tourisme croate",
+        "date": "2026-12-02",
+        "town": "blato",
+        "venue": "Blato",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-12-02-the-island-of-korcula-was-declared-the-most-attractive-desti"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The extracted title seems to be a summary or a quote from the source page, rather than the actual title of the event. The source page uses the phrase 'Otok Korčula proglašen najpoželjnijom destinacijom na otocima u sklopu Dana hrvatskog turizma' as a standalone sentence, and the extracted title is a translation of this sentence. This suggests that the extracted title may be an embellishment or a summary of the actual title, rather than the actual title itself.",
+        "The extracted date is '2026-12-02', but the source page lists several events on this date, including 'Okusi mirisi zavičaja – Božićni sajam u Blatu / subota, 05.12.2026.' and 'Blato u Božićnoj priči Etnografskog muzeja u Zagrebu (subota, 12.12.2026.)'. This suggests that the extracted date may be ambiguous or incorrect, as it appears to be a generic date rather than a specific event date.",
+        "The extracted venue is 'Blato', but the source page lists several locations with this name, including 'Trg Dr. Franje Tuđmana 4' and 'Črnja Luka'. This suggests that the extracted venue may be ambiguous or incorrect, as it appears to be a generic location rather than a specific event location."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-06-16-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.072Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-06-16",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-06-16-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Night Club' seems to be a repeated phrase on the page, but it's not entirely clear if it's a title or a navigation link. The original Croatian title 'Noćni klub' appears to be a more accurate representation of the page's title.",
+        "The venue 'Blue Club' is mentioned in the page's text, but it's not entirely clear if 'Blue Club' and 'Blue Bar' refer to the same location. The text mentions 'Blue Bar' as the location where the energy transforms into nightlife, but it also mentions 'Blue Club' as the venue for the event.",
+        "The date '2023-06-16' and time '23:00' appear to be supported by the page's text, which mentions 'Club: 23:00 – 05:00'. However, it's not entirely clear if this refers to a specific event or the general operating hours of the club.",
+        "The town 'korcula' is mentioned in the page's text, but it's not entirely clear if it's the correct spelling. The page mentions 'Korčula' as the location, which is the correct spelling.",
+        "The category 'nightlife' is mentioned in the page's text, but it's not entirely clear if it's the correct category. The page mentions 'Nightlife Vibes' as a section, but it's not entirely clear if this refers to the category or a separate section."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-06-23-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.072Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-06-23",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-06-23-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The 'title_en' field appears to be a direct translation of 'Noćni klub', but the source page text actually lists 'Night Club' as a title multiple times. This suggests that 'Noćni klub' might be a translation of 'Night Club' and not a separate title.",
+        "The 'venue' field lists 'Blue Club', but the source page text lists 'Blue Centar Korčula' as the venue. This appears to be a discrepancy.",
+        "The 'date' field lists '2023-06-23', but the source page text does not explicitly mention a date. However, the 'Upcoming Events' section and the 'Table reservations can be made up to 4 hours prior to the desired arrival time' text suggest that the event is scheduled for a specific date, but it's not clear if it's the same date listed in the 'date' field.",
+        "The 'time' field lists '23:00', which matches the 'Club' working hours listed in the 'Quick Links' section. However, the source page text does not explicitly mention the time of the event.",
+        "The 'town' field lists 'korcula', but the source page text lists 'Korčula' with a capital 'K'. This appears to be a discrepancy.",
+        "The 'cats' field lists ['nightlife'], but the source page text describes the event as a 'Nightlife experience' and lists 'Nightlife Vibes' as a section. This suggests that the category might be accurate, but it's not explicitly stated in the source page text.",
+        "confidence_reasoning"
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-06-30-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.072Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-06-30",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-06-30-night-club"
+      },
+      "verifierConfidence": 0.7,
+      "verifierConcerns": [
+        "The title 'Night Club' seems to be duplicated in the source page text, which might indicate that the extracted title is not the actual title of the event on the page, but rather a repeated heading.",
+        "The date '2023-06-30' appears to be a specific date, but there is no explicit mention of it in the source page text. The text does mention 'Upcoming Events' and 'See all events', which might imply that the date is not explicitly stated, but rather implied.",
+        "The time '23:00' is mentioned in the source page text as part of the working hours for the Club, but it is not explicitly stated as the time for the event on the specific date mentioned.",
+        "The venue 'Blue Club' is mentioned in the source page text, but it is not explicitly stated as the venue for the event on the specific date mentioned.",
+        "The town 'Korčula' is mentioned in the source page text, but it is not explicitly stated as the town for the event on the specific date mentioned.",
+        "The category 'nightlife' seems to be a reasonable fit based on the source page text, but it is not explicitly stated as the category for the event on the specific date mentioned."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.7"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-07-07-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.072Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Nuit club",
+        "date": "2023-07-07",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-07-07-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field contains 'Night Club' in English, but the source page also mentions 'Noćni klub' in Croatian. This could indicate that the title field is not well-supported by the source text, as it appears to be a translation. However, the translation is correct, so this is not a major concern.",
+        "The venue field contains 'Blue Club', but the source page actually mentions 'Blue Centar Korčula'. This is a significant error, as 'Blue Club' is not mentioned on the source page. The correct venue is 'Blue Centar Korčula'.",
+        "The date field contains '2023-07-07', but the source page does not explicitly mention a specific date. However, it does mention 'Upcoming Events', which suggests that the event is scheduled to take place in the future. The date field is well-supported by the source text, as it is implied by the context.",
+        "The time field contains '23:00', which matches the source page's mention of 'Club: 23:00 – 05:00'. The time field is well-supported by the source text.",
+        "The town field contains 'korcula', which matches the source page's mention of 'Centre of Korcula town'. The town field is well-supported by the source text.",
+        "The category field contains 'nightlife', which matches the source page's mention of 'Nightlife Vibes'. The category field is well-supported by the source text."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-07-14-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-07-14",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-07-14-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field contains a translation ('Noćni klub' and 'Night Club') which may indicate that the page has a title that is not explicitly stated, but rather generated based on the content. However, the title 'Night Club' is indeed explicitly mentioned on the page, and it seems to be the main title of the page. Therefore, this is not a significant concern.",
+        "The date field is '2023-07-14', but the page does not explicitly mention this date. However, the page does mention 'Upcoming Events' and a list of working hours, which suggests that the page may be listing events or activities that are happening in the near future. The date '2023-07-14' is close to the current date, and it is possible that the page is listing an upcoming event. However, this is not a definitive proof, and more information would be needed to confirm this.",
+        "The time field is '23:00', which is explicitly mentioned on the page as part of the working hours for the club. This is a strong indication that the time field is accurate.",
+        "The venue field is 'Blue Club', which is explicitly mentioned on the page as the location of the Night Club. This is a strong indication that the venue field is accurate.",
+        "The town field is 'korcula', which is explicitly mentioned on the page as part of the address of the Blue Club. This is a strong indication that the town field is accurate.",
+        "The category field is 'nightlife', which is explicitly mentioned on the page as part of the 'Upcoming Events' section. This is a strong indication that the category field is accurate."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-07-21-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtclub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-07-21",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-07-21-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Night Club' appears to be a generic navigation link on the page, rather than the actual title of the event. The actual title 'Noćni klub' is in Croatian, but the page does not explicitly state that 'Night Club' is the English translation.",
+        "The venue 'Blue Club' is listed as 'Blue Centar Korčula' on the page, suggesting that 'Blue Club' might be an incorrect extraction. However, it's possible that 'Blue Centar Korčula' is a full name and 'Blue Club' is a shortened version.",
+        "The date '2023-07-21' appears to be a correct extraction, but it's not explicitly stated on the page. However, the page does mention 'Upcoming Events' and lists the working hours for the club, which suggests that the event is scheduled to take place in the future.",
+        "The time '23:00' appears to be a correct extraction, as it matches the working hours listed on the page for the club.",
+        "The town 'korcula' appears to be a correct extraction, as it's mentioned in the page's working hours and contact information.",
+        "The category 'nightlife' appears to be a correct extraction, as the page is focused on the club's nightlife events."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-07-28-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-07-28",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-07-28-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Night Club' seems to be repeated multiple times on the page, and it's not entirely clear which one is the actual title of the event. However, the 'Noćni klub' title in Croatian seems to match the 'Blue Club' venue name, suggesting that 'Night Club' might be a generic title or a navigation link.",
+        "The date '2023-07-28' and time '23:00' are mentioned in the extracted candidate, but they don't seem to be explicitly mentioned in the source page text. However, the 'Upcoming Events' section does mention that the club is open from 23:00 to 05:00, which could imply that the event is happening at this time. Still, this is not a direct confirmation.",
+        "The venue 'Blue Club' is mentioned multiple times on the page, and it seems to match the 'Noćni klub' title in Croatian. This suggests that the venue name is correct.",
+        "The town 'korcula' is mentioned in the extracted candidate, but it's not explicitly mentioned in the source page text. However, the 'Obala korčulanskih brodograditelja 9, 20260 Korčula, Croatia' address does mention the town of Korčula, which suggests that the town name is correct.",
+        "The category 'nightlife' seems to match the description of the event on the page, which mentions a 'nightlife experience' and a 'dance floor'. This suggests that the category is correct."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-08-04-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-08-04",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-08-04-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The venue name 'Blue Club' seems to be inconsistent with the source page's own text, which mentions 'Blue Centar Korčula'. This could indicate a potential error in the extraction.",
+        "The time '23:00' is supported by the source page's text, which mentions 'Club: 23:00 – 05:00'. However, it's worth noting that the source page's text does not explicitly mention a specific date for this time, which might be a concern. However, since the date is explicitly mentioned in the extracted candidate, I'm not lowering the confidence significantly for this reason."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-08-11-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-08-11",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-08-11-night-club"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The title 'Night Club' in the extracted candidate is not the exact phrase found on the source page, where it appears as 'Night Club - Blue Centar Korčula'. Although the extracted title is a reasonable paraphrase, it's still a slight discrepancy that lowers confidence."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-08-18-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Nuit club",
+        "date": "2023-08-18",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-08-18-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Night Club' seems to be repeated multiple times on the page, but the source text actually has 'Night Club - Blue Centar Korčula'. The extracted title 'Night Club' is a simplified version of the original title. This could be a minor issue, but it's worth noting.",
+        "The extracted title's English translation 'Night Club' doesn't match the English text on the page, which is 'Blue Club'. This discrepancy might indicate that the translation is not accurate or that the page has a different title in English.",
+        "The page has a section with 'Upcoming Events' and 'SEE ALL EVENTS', which could indicate that the extracted event date '2023-08-18' is not the only event date for this venue. However, this is not a red flag, as the page is a season calendar, and multiple dates for the same show are normal.",
+        "The extracted date '2023-08-18' is supported by the source text, which mentions 'As the sun sets over the picturesque Island of Korcula, the energy at Blue Bar transforms into an electrifying nightlife experience at Blue Club'. This phrase suggests that the event is taking place on the island of Korcula, which matches the extracted town 'korcula'.",
+        "The extracted time '23:00' is supported by the source text, which mentions 'Club: 23:00 – 05:00'. This phrase explicitly states the club's operating hours, including the opening time.",
+        "The extracted venue 'Blue Club' is supported by the source text, which mentions 'Night Club - Blue Centar Korčula' and 'Blue Club'. This phrase explicitly states the venue's name.",
+        "The extracted town 'korcula' is supported by the source text, which mentions 'Enjoy the unique experience of our new spot on southern Adriatic coast, in the Centre of Korcula town.' This phrase explicitly states the town's name.",
+        "The extracted category 'nightlife' is supported by the source text, which mentions 'Nightlife Vibes' and 'Night Club'. This phrase explicitly states the event's category.",
+        "There is a discrepancy between the extracted title's English translation 'Night Club' and the English text on the page, which is 'Blue Club'. This discrepancy might indicate that the translation is not accurate or that the page has a different title in English."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-08-25-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-08-25",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-08-25-night-club"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The title 'Night Club' seems to be repeated multiple times on the page. It's unclear if the first instance is the actual title, or if it's a repeated header.",
+        "The date '2023-08-25' is not explicitly mentioned in the source page text. However, the working hours for the club are mentioned as '23:00 – 05:00', which suggests that the club operates at night. This might imply that the date is correct, but it's not directly stated.",
+        "The venue 'Blue Club' is mentioned multiple times on the page, but the address 'Obala korčulanskih brodograditelja 9, 20260 Korčula, Croatia' is also present. It's unclear if the venue is actually named 'Blue Club' or if it's a shortened version of the full address.",
+        "The category 'nightlife' seems to be accurate, as the page mentions 'Nightlife Vibes' and 'Night Club' as separate sections.",
+        "The time '23:00' is mentioned in the working hours section, but it's not explicitly stated that this is the time for the specific event on '2023-08-25'. However, given the context, it's likely that this is the correct time."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-09-01-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-09-01",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-09-01-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The 'date' field appears to be well-supported by the text, as it mentions 'Upcoming Events' and lists various dates and times, including '23:00'. However, the 'date' field only contains a date, not a date and time, which might be a slight issue.",
+        "The 'title_hr' and 'title_en' fields appear to be well-supported by the text, as they both mention 'Night Club'. However, the 'title_en' field seems to be a direct translation of the 'title_hr' field, which might not be the most accurate translation.",
+        "The 'time' field appears to be well-supported by the text, as it lists '23:00' as a possible reservation time.",
+        "The 'venue' field appears to be well-supported by the text, as it mentions 'Blue Club' and lists its address as 'Obala korčulanskih brodograditelja 9, 20260 Korčula, Croatia'.",
+        "The 'town' field appears to be well-supported by the text, as it mentions 'Korčula' and lists its address as 'Obala korčulanskih brodograditelja 9, 20260 Korčula, Croatia'.",
+        "The 'cats' field appears to be well-supported by the text, as it mentions 'Nightlife' and lists 'Night Club', 'Lounge Bar', and 'Bistro Levant' as possible reservation options.",
+        "The text does not mention any specific event on '2023-09-01', but rather lists various dates and times for reservations. This might be a concern, but it's not a concrete error, so I won't lower the confidence score significantly."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-09-08-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-09-08",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-09-08-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Night Club' appears to be a generic term used multiple times on the page, rather than a specific title for this event. It is not clear if this is the actual title used by the source page.",
+        "The 'date' field is '2023-09-08', but there is no explicit mention of this date in the surrounding text. The page does mention 'Upcoming Events', but it does not specify a date for this event. It is possible that this date is inferred or not explicitly stated on the page.",
+        "The 'time' field is '23:00', which matches the 'Club' working hours listed on the page. However, it is not clear if this is a specific event time or a general operating hour.",
+        "The 'venue' field is 'Blue Club', which matches the text on the page. However, the page also mentions 'Blue Centar Korčula' as the name of the venue, which could be a more specific or official name.",
+        "The 'town' field is 'korcula', which matches the text on the page. However, the page also mentions 'Korčula' as the name of the town, which could be a more specific or official name.",
+        "The 'category' field is 'nightlife', which matches the general theme of the page. However, it is not clear if this is a specific category for this event or a general description of the page."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-09-15-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-09-15",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-09-15-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Night Club' in English is not directly supported by the source text. The text only mentions 'Night Club' in the context of 'Night Club - Blue Centar Korčula', but this appears to be a navigation link and not the actual event title.",
+        "The venue 'Blue Club' is mentioned in the source text, but the actual text reads 'Blue Centar Korčula'. This could be a mistake in the extraction, or it could be that 'Blue Club' is a common name for the venue and 'Blue Centar Korčula' is a specific instance of it.",
+        "The date '2023-09-15' and time '23:00' are not directly supported by the source text. The text mentions 'Club: 23:00 – 05:00' but this appears to be the general working hours of the club, not a specific event time.",
+        "The town 'korcula' is mentioned in the source text, but the actual text reads 'Centre of Korcula town'. This could be a mistake in the extraction, or it could be that 'korcula' is a shortened form of the actual town name.",
+        "The category 'nightlife' is mentioned in the source text, but the actual text reads 'Nightlife Vibes'. This could be a mistake in the extraction, or it could be that 'nightlife' is a general category and 'Nightlife Vibes' is a specific instance of it."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-09-22-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-09-22",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-09-22-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Night Club' seems to be a generic title that appears multiple times on the page. The actual name of the venue might be 'Blue Club' or 'Blue Centar Korčula', as mentioned in the source page text.",
+        "The date '2023-09-22' is not explicitly mentioned in the source page text. However, it's possible that it's a future event and the page is providing a schedule for upcoming events. Nevertheless, it would be more reliable if the exact date was mentioned.",
+        "The time '23:00' is mentioned in the source page text as part of the working hours for the Club, but it's not explicitly linked to the event on the specific date.",
+        "The venue 'Blue Club' is mentioned multiple times on the page, but it's not clear if it's the same Blue Club that hosts the Night Club event. The source page text mentions 'Blue Bar' and 'Blue Centar Korčula' as possible alternatives.",
+        "The town 'Korcula' is mentioned in the source page text, but it's not explicitly linked to the event on the specific date.",
+        "The category 'nightlife' seems to be accurate based on the source page text, which describes the event as a nightlife experience."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-09-29-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtclub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Nuit club",
+        "date": "2023-09-29",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-09-29-night-club"
+      },
+      "verifierConfidence": 0.7,
+      "verifierConcerns": [
+        "The title 'Night Club' appears multiple times on the page, which could indicate that the 'title_en' field was extracted from a repeated section rather than the main title. However, the 'title_hr' field 'Noćni klub' seems to match the main title's Croatian translation, so this is not a strong concern.",
+        "The 'date' field '2023-09-29' is supported by the text 'Upcoming Events' which suggests that the event is in the future. However, the text also mentions 'Working hours' which could imply that the event has already occurred in the past, but this is not explicitly stated.",
+        "The 'time' field '23:00' is supported by the 'Working hours' section which lists the club's hours as '23:00 – 05:00'. This suggests that the event is likely to occur during these hours.",
+        "The 'venue' field 'Blue Club' is supported by the text 'Blue Club' which appears multiple times on the page. However, the text also mentions 'Blue Bar' which could be a different venue, but it's likely that 'Blue Club' is the correct venue.",
+        "The 'town' field 'korcula' is supported by the text 'Centre of Korcula town' which appears in the 'General firm data' section. This suggests that the event is likely to occur in Korčula.",
+        "The 'cats' field 'nightlife' is supported by the text 'Nightlife Vibes' which appears on the page. This suggests that the event is likely to be a nightlife event."
+      ],
+      "blockingReasons": [
+        "past-event",
+        "verifier-confidence-below-threshold:0.7"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-10-06-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-10-06",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-10-06-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Night Club' appears to be repeated multiple times on the page, but it's not clear if this is the actual title or just a navigation link. The source page text does mention 'Night Club' as a section title, but it's not explicitly stated as the event title.",
+        "The venue 'Blue Club' seems to match the source page text, but the page also mentions 'Blue Centar Korčula'. It's unclear if 'Blue Club' is a correct abbreviation or a separate venue.",
+        "The date '2023-10-06' and time '23:00' appear to be supported by the source page text, which mentions 'Upcoming Events' and 'Club: 23:00 – 05:00'. However, the page also mentions 'Table reservations can be made up to 4 hours prior to the desired arrival time', which could imply that the event is not fixed at 23:00.",
+        "The town 'korcula' appears to match the source page text, which mentions 'Korčula town'. However, the page also mentions 'Island of Korcula', which could imply that the event is not actually in Korcula town.",
+        "The category 'nightlife' appears to match the source page text, which mentions 'Nightlife Vibes' and 'Night Club'. However, the page also mentions 'Lounge Bar' and 'Bistro Levant', which could imply that the event is not exclusively a nightlife event."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-10-13-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Nuit club",
+        "date": "2023-10-13",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-10-13-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Night Club' appears multiple times on the page, but the first instance also mentions 'Blue Centar Korčula', which is not reflected in the extracted candidate's title. This might be a case of the title being misread or not fully captured.",
+        "The page contains a 'Book' and 'Get your Reservation' call-to-action, but the extracted candidate's 'venue' field only contains 'Blue Club'. It's unclear whether 'Blue Club' is the name of the venue or a part of the event's name.",
+        "The page mentions 'Upcoming Events' and 'SEE ALL EVENTS', which suggests that the events listed on the page might not be actual events but rather a navigation link or a placeholder. However, since the extracted candidate's date and time are specific, it's possible that this is an actual event.",
+        "The page contains a section about 'Working hours' which might indicate that the '23:00 – 05:00' time listed in the extracted candidate's 'time' field is actually the working hours of the venue rather than the event's start time. However, this is not a strong concern as the text does not explicitly state that the time is for the venue's working hours.",
+        "The page mentions 'Table reservations can be made up to 4 hours prior to the desired arrival time' which might suggest that the event's start time is not fixed and can vary depending on the reservation time. However, this is not a strong concern as the text does not explicitly state that the event's start time is variable."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-10-20-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-10-20",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-10-20-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The venue listed as 'Blue Club' in the extracted candidate does not match the venue name 'Blue Centar Korčula' mentioned in the source page text. This could indicate that the title or venue field was embellished beyond what the page text actually says.",
+        "The category 'nightlife' is well-supported by the source page text, but the term 'nightlife' might not be the most accurate translation of the Croatian term used on the page, which is not explicitly stated.",
+        "The date '2023-10-20' and time '23:00' listed in the extracted candidate are not explicitly mentioned in the source page text. However, the working hours section mentions 'Club: 23:00 – 05:00', which could support the time but not the date. It is unclear if the event actually took place on this date.",
+        "The town listed as 'korcula' in the extracted candidate matches the town mentioned in the source page text, but the page also mentions the town as 'Korčula' in some sections. This could indicate a minor discrepancy in the town name."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-10-27-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtclub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-10-27",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-10-27-night-club"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The title 'Night Club' seems to be a generic title that appears multiple times on the page, and it's not entirely clear if this specific row refers to the same 'Night Club' mentioned in the page's content. However, the description and venue ('Blue Club') seem to match the page's content, so this is not a major concern.",
+        "The date '2023-10-27' seems to be supported by the page's content, as it mentions 'Upcoming Events' and 'Table reservations can be made up to 4 hours prior to the desired arrival time' for the same date.",
+        "The time '23:00' is mentioned in the page's content as part of the working hours for the 'Club', so this seems to be supported.",
+        "The venue 'Blue Club' is mentioned in the page's content, and it seems to match the description provided in the candidate's fields.",
+        "The town 'korcula' is mentioned in the page's content as part of the address 'Obala korčulanskih brodograditelja 9, 20260 Korčula, Croatia', so this seems to be supported.",
+        "The category 'nightlife' seems to be supported by the page's content, as it mentions 'Nightlife Vibes' and 'Night Club'.",
+        "However, I do have some minor concerns about the page's content being a bit inconsistent and repetitive, which might indicate that the extraction was not perfect. For example, the title 'Night Club' is mentioned multiple times, and the description and venue seem to be repeated in different sections of the page."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-11-03-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-11-03",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-11-03-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Night Club' is not explicitly stated on the page as a title, but rather appears as a repeated header. This could be a minor issue, but it's not a significant enough problem to lower confidence much.",
+        "The 'date' field is not directly supported by the page text. The page mentions 'Upcoming Events' and 'See all events', but it does not explicitly state the date '2023-11-03'. This is a more significant concern, as it's unclear whether the page actually supports this date.",
+        "The 'time' field of '23:00' is not explicitly stated on the page as a time for the 'Night Club' event. The page does mention working hours for the 'Club' as '23:00 – 05:00', but it's unclear whether this is the same event or a different event altogether.",
+        "The 'town' field of 'korcula' is not explicitly stated on the page as the town for the 'Night Club' event. The page does mention 'Korčula town' in the 'General firm data' section, but it's unclear whether this is the same event or a different event altogether.",
+        "The 'venue' field of 'Blue Club' is not explicitly stated on the page as the venue for the 'Night Club' event. The page does mention 'Blue Bar' and 'Blue Club' in the text, but it's unclear whether these are the same event or different events altogether.",
+        "The 'cats' field of ['nightlife'] is supported by the page text, as the page is clearly about nightlife events."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-11-10-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-11-10",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-11-10-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The venue 'Blue Club' is mentioned in the source text, but the title 'Night Club' seems to be a repeated header and not the actual title of the event. The source text actually mentions 'Night Club - Blue Centar Korčula'. This discrepancy could indicate that the title is incorrect or at least not as specific as it could be.",
+        "The date and time of the event '2023-11-10 23:00' is not explicitly mentioned in the source text. However, the working hours section does mention 'Club: 23:00 – 05:00', which could imply that the event occurs at 23:00. Nevertheless, this is not a direct confirmation of the event's date and time.",
+        "The town 'korcula' is mentioned in the source text, but it's not explicitly stated as the location of the event. The address 'Obala korčulanskih brodograditelja 9, 20260 Korčula, Croatia' does mention Korčula, but it's not clear if it's the same as the town mentioned in the event listing.",
+        "The category 'nightlife' seems to be a reasonable fit for the event, given the description of the event as a 'nightlife experience'. However, it's not explicitly mentioned in the source text as the category of the event."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-11-17-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-11-17",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-11-17-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title field 'Night Club' seems to be a repetition of the event's name, which is already present in the source page text. This could be a sign of the extraction process being overly simplistic or not accurately capturing the event's title.",
+        "The time field '23:00' is supported by the source page text, which mentions 'Club: 23:00 – 05:00'. However, the source page text also mentions that the club is open until 05:00, which might suggest that the event starts at 23:00 and goes on until 05:00, rather than ending at 23:00.",
+        "The venue field 'Blue Club' seems to be correct, but it's worth noting that the source page text also mentions 'Blue Centar Korčula' as the name of the venue, which could be a more accurate representation of the event's location.",
+        "The town field 'korcula' is supported by the source page text, which mentions 'Centre of Korcula town'.",
+        "The category field 'nightlife' seems to be correct, but it's worth noting that the source page text also mentions 'Night Club' and 'Lounge Bar' as categories, which could be more specific and accurate representations of the event's category."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-11-24-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-11-24",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-11-24-night-club"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "Possible discrepancy in the venue name: the source page mentions 'Blue Centar Korčula' in the title, but the extracted candidate says 'Blue Club'. Although 'Blue Club' is mentioned later in the page, it's possible that the title is referring to a different venue or a different section of the club.",
+        "Missing information on the event's description: the source page mentions that the event is an 'electrifying nightlife experience' with DJs, but this information is not present in the extracted candidate. It's possible that the extracted candidate is missing relevant information or that the source page is not clear about the event's description.",
+        "Possible issue with the date format: the source page does not explicitly mention the date '2023-11-24', but it does mention 'Upcoming Events' which suggests that the events are for the current or future dates. It's possible that the extracted candidate is assuming the date based on the context, but it's not explicitly stated in the source page.",
+        "Possible issue with the time format: the source page mentions 'Club: 23:00 – 05:00', but the extracted candidate says '23:00' without specifying the end time. It's possible that the extracted candidate is assuming the end time based on the context, but it's not explicitly stated in the source page."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-12-01-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Nuit club",
+        "date": "2023-12-01",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-12-01-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Night Club' appears to be a repeated header on the page, rather than the specific title of the event. However, the subtitle 'Noćni klub' does appear to be the name of the event, which is listed as 'Night Club' in English. This discrepancy might suggest that the English title is not the primary title, but rather a translation. Still, the event's name is well-supported by the text.",
+        "The date '2023-12-01' is listed as the date of the event. However, there is no explicit mention of this date in the text. The text does mention 'Upcoming Events', which implies that the events listed on the page are not necessarily happening immediately. It's possible that this date is correct, but it's not explicitly stated in the text. This reduces confidence in the date field.",
+        "The time '23:00' is listed as the time of the event. This is supported by the text, which lists the working hours of the club as '23:00 – 05:00'. This reduces concern about the time field.",
+        "The venue 'Blue Club' is listed as the venue of the event. This is supported by the text, which repeatedly mentions 'Blue Club' as the location of the event. This reduces concern about the venue field.",
+        "The town 'korcula' is listed as the town of the event. This is supported by the text, which mentions 'Korčula town' as the location of the event. This reduces concern about the town field.",
+        "The category 'nightlife' is listed as the category of the event. This is supported by the text, which repeatedly mentions 'Night Club' and 'Nightlife Vibes' as the category of the event. This reduces concern about the category field."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-12-08-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-12-08",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-12-08-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The source page appears to contain a mix of promotional text and actual information about the venue. The extracted title 'Night Club' seems to be accurate, but it's unclear if the promotional phrase 'Noćni klub' is a title or a separate phrase. It would be more accurate to extract only the title that appears on the page, which is 'Night Club'.",
+        "The extracted date '2023-12-08' and time '23:00' do not appear on the page. Instead, the page contains working hours for the club, which are 'Club: 23:00 – 05:00'. This suggests that the extracted date and time may be incorrect.",
+        "The extracted venue 'Blue Club' appears to be accurate, but it's unclear if the page's own text refers to the venue as 'Blue Centar Korčula' or 'Blue Club'. It would be more accurate to extract the exact name that appears on the page, which is 'Blue Centar Korčula'.",
+        "The extracted town 'korcula' appears to be accurate, but it's unclear if the page's own text refers to the town as 'Korčula' or 'korcula'. It would be more accurate to extract the exact name that appears on the page, which is 'Korčula'.",
+        "The category 'nightlife' appears to be accurate, but it's unclear if the page's own text refers to the venue as a 'night club' or a 'lounge bar'. It would be more accurate to extract the exact category that appears on the page, which is 'night club' or 'lounge bar'."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-12-15-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Nuit club",
+        "date": "2023-12-15",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-12-15-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Night Club' seems to match the page's own text, but it appears multiple times on the page. It's possible that this is a navigation link or a generic title, rather than the actual event title.",
+        "The date '2023-12-15' and time '23:00' seem to match the text 'Club: 23:00 – 05:00', which appears to be the working hours for the Blue Club. However, this could be a general statement about the club's hours, rather than a specific event.",
+        "The venue 'Blue Club' is mentioned multiple times on the page, and it seems to match the text 'Obala korčulanskih brodograditelja 9, 20260 Korčula, Croatia'. However, this could be a general description of the club's location, rather than a specific event venue.",
+        "The town 'korcula' is mentioned in the extracted candidate, but it's not explicitly stated on the page. However, the text 'Centre of Korcula town' does appear on the page, which suggests that the event is indeed located in Korčula.",
+        "The category 'nightlife' seems to match the text 'Nightlife Vibes' on the page, which suggests that the event is indeed a nightlife event."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-12-22-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-12-22",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-12-22-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The 'title_en' field is 'Night Club', but the page text contains multiple instances of 'Night Club' that seem to be navigation links or generic headings, rather than a specific event title. This makes me wonder if the extracted title is actually a title or just a repeated link.",
+        "The 'venue' field is 'Blue Club', but the page text actually says 'Blue Centar Korčula'. This could be a simple typo, but it's still a discrepancy that lowers my confidence in the extraction.",
+        "The 'town' field is 'korcula', but the page text contains the full address 'Obala korčulanskih brodograditelja 9, 20260 Korčula, Croatia'. This suggests that the extracted town name is an abbreviation or a truncated version of the actual town name.",
+        "The 'date' field is '2023-12-22', but I couldn't find any specific event or mention of this date on the page. The page does mention 'Upcoming Events', but it doesn't provide any concrete information about specific events or dates.",
+        "The 'time' field is '23:00', but the page text mentions that the 'Club' has working hours from '23:00 – 05:00'. This suggests that the extracted time might be a part of the working hours, rather than a specific event time.",
+        "I couldn't find any information on the page that suggests the category is 'nightlife'. The page does mention 'Nightlife Vibes', but it's not clear if this is a category or just a generic phrase."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-blue-korcula-2023-12-29-night-club",
+      "sourceId": "blue-korcula",
+      "sourceUrl": "https://bluekorcula.com/club",
+      "discoveredAt": "2026-12-30T12:58:44.073Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Noćni klub",
+        "en": "Night Club",
+        "de": "Nachtklub",
+        "it": "Club notturno",
+        "sl": "Nočni klub",
+        "fr": "Club nocturne",
+        "date": "2023-12-29",
+        "time": "23:00",
+        "town": "korcula",
+        "venue": "Blue Club",
+        "cats": [
+          "nightlife"
+        ],
+        "source": "https://bluekorcula.com/club",
+        "extractionMethod": "ai",
+        "id": "ai-blue-korcula-2023-12-29-night-club"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The title 'Night Club' appears in multiple places on the page, but it's not clear if this is the actual title of the event or just a repeated heading.",
+        "The venue 'Blue Club' appears to be a correct translation of 'Blue Centar Korčula' from the source page text, but it's not clear if 'Blue Centar' is actually the venue name or just a description.",
+        "The date '2023-12-29' appears to be supported by the text 'Upcoming Events' and the list of dates and times for reservations, but it's not clear if this is the specific event date or just a general upcoming event.",
+        "The time '23:00' appears to be supported by the working hours section of the page, which lists the club hours as '23:00 – 05:00', but it's not clear if this is the specific event time or just the general operating hours of the club.",
+        "The town 'Korčula' appears to be supported by the address listed on the page, but it's not clear if this is the specific town where the event is taking place or just a general location of the club.",
+        "The category 'nightlife' appears to be supported by the text 'Nightlife Vibes' and the description of the event as an 'electrifying nightlife experience', but it's not clear if this is the specific category of the event or just a general description."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

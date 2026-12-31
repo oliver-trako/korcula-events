@@ -42077,6 +42077,153 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-28-promocija",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2026-12-31T13:11:02.507Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Promocija",
+        "en": "Graduation",
+        "de": "Abschlussfeier",
+        "it": "La cerimonia di laurea",
+        "sl": "Predstavitvena večerja",
+        "fr": "Cérémonie de promotion",
+        "date": "2026-12-28",
+        "time": "Nije navedeno",
+        "town": "lumbarda",
+        "venue": "Nije navedeno",
+        "cats": [
+          "kids",
+          "folklore",
+          "music"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-28-promocija"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "venue",
+        "town"
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-vela-luka-2026-12-29-important-notice-for-renters-new-law-on-hospitality-activiti",
+      "sourceId": "tz-vela-luka",
+      "sourceUrl": "https://tzvelaluka.hr/",
+      "discoveredAt": "2026-12-31T13:11:02.507Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "VAŽNA OBAVIJEST IZNAJMLJIVAČIMA: Novi Zakon o ugostiteljskoj djelatnosti",
+        "en": "IMPORTANT NOTICE FOR RENTERS: New Law on Hospitality Activities",
+        "de": "WICHTIGE ERKLÄRUNG FÜR HOTELBESITZER: Neuer Gaststätten-Gesetz",
+        "it": "IMPORTANTE DICHARAZIONE PER I PROPRIETARI DI ALBERGHI: Nuova Legge sulla attività di ristorazione",
+        "sl": "POVEZANA OBVEŠČENJA ZA HOTELERE: Novi Zakon o gostinski dejavnosti",
+        "fr": "IMPORTANT COMMUNIQUÉ AUX PROPRIÉTAIRES D'HÔTELS : Nouveau Loi sur l'activité hôtelière",
+        "date": "2026-12-29",
+        "town": "vela-luka",
+        "venue": "Vela Luka",
+        "cats": [
+          "festival"
+        ],
+        "source": "https://tzvelaluka.hr/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-vela-luka-2026-12-29-important-notice-for-renters-new-law-on-hospitality-activiti"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The extracted date '2026-12-29' seems to be supported by the source page text, which lists a news item with the same title and date. However, the date format in the source page is '12/29/26', which is different from the extracted date. This could be a minor discrepancy or a formatting issue.",
+        "The extracted title 'IMPORTANT NOTICE FOR RENTERS: New Law on Hospitality Activities' seems to be supported by the source page text, which lists a news item with the same title. However, the title is in both Croatian and English, and the extracted title only includes the English translation. This could be a minor issue or a formatting quirk.",
+        "The extracted category 'festival' does not seem to be supported by the source page text, which does not mention any festival-related information. The source page text appears to be about tourism and local events in Vela Luka, but it does not specifically mention a festival. This could be a major concern, as the category does not seem to match the content of the source page.",
+        "The extracted venue 'Vela Luka' seems to be supported by the source page text, which mentions Vela Luka as the location of various hotels, restaurants, and other tourist attractions. However, the extracted venue is not explicitly mentioned as the location of the event described in the news item. This could be a minor issue or a formatting quirk."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-vela-luka-2026-12-22-8th-edition-of-live-lanterns-in-vela-luka",
+      "sourceId": "tz-vela-luka",
+      "sourceUrl": "https://tzvelaluka.hr/",
+      "discoveredAt": "2026-12-31T13:11:02.507Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "8. izdanje Živih jaslica u Veloj Luci",
+        "en": "8th edition of Live Lanterns in Vela Luka",
+        "de": "8. Auflage der Lebenden Lichter in Velika Lucica",
+        "it": "8ª edizione dei Viventi lumini a Velika Lucica",
+        "sl": "8. izdaja Živih luči v Veliki Luciji",
+        "fr": "8e édition des Lumières vivantes à Velika Lucica",
+        "date": "2026-12-22",
+        "town": "vela-luka",
+        "venue": "Vela Luka",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://tzvelaluka.hr/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-vela-luka-2026-12-22-8th-edition-of-live-lanterns-in-vela-luka"
+      },
+      "verifierConfidence": 0.9,
+      "verifierConcerns": [
+        "The title '8. izdanje Živih jaslica u Veloj Luci' appears to be a direct quote from the source page, but the surrounding text does not provide clear evidence that this is the only event happening on the page. The section 'Događanja' (Events) could potentially contain other events, but it is not explicitly stated.",
+        "The date '2026-12-22' appears to be a specific date, but it is located near a news section with a date of '12/22/26' which is close, but not exactly the same. This could be a minor error, but it's worth noting.",
+        "The category 'kids' does not appear to be explicitly mentioned in the source page. The text does mention 'Lokalna izletišta i plaže' (Local excursions and beaches) which could be related to children, but it's not a clear indication.",
+        "The venue 'Vela Luka' is mentioned multiple times in the source page, but it's not explicitly stated as the venue for the event. However, it is the main location of the page, so it's likely to be correct.",
+        "The town 'vela-luka' is not explicitly mentioned in the source page, but it can be inferred from the context. However, it's worth noting that the source page uses 'Vela Luka' as the main location, which might be a more common spelling."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
+    },
+    {
+      "id": "ai-tz-blato-2026-11-16-lumblija-presented-at-the-storije-o-spize-manifestation-in-s",
+      "sourceId": "tz-blato",
+      "sourceUrl": "https://tzo-blato.hr/en/",
+      "discoveredAt": "2026-12-31T13:11:02.507Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Lumblija prezentirana na manifestaciji „Štorije o' spize“ u Splitu",
+        "en": "Lumblija presented at the „Štorije o' spize“ manifestation in Split",
+        "de": "Lumblija präsentiert sich auf der Veranstaltung „Štorije o' spize“ in Split",
+        "it": "Lumblija presenta la sua manifestazione „Štorije o' spize“ a Spalato",
+        "sl": "Lumblija se je predstavila na manifestaciji „Štorije o' spize“ v Splitu",
+        "fr": "Lumblija présente son événement „Štorije o' spize“ à Split",
+        "date": "2026-11-16",
+        "time": "ponedjeljak",
+        "town": "blato",
+        "venue": "Split",
+        "cats": [
+          "kids"
+        ],
+        "source": "https://tzo-blato.hr/en/",
+        "extractionMethod": "ai",
+        "id": "ai-tz-blato-2026-11-16-lumblija-presented-at-the-storije-o-spize-manifestation-in-s"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The date '2026-11-16' is mentioned in the source text, but it is in the context of a past event ('Lumblija prezentirana na manifestaciji „Štorije o' spize“ u Splitu'). This suggests that the event may have already occurred, which could be a reason to lower confidence in the extracted date.",
+        "The title 'Lumblija prezentirana na manifestaciji „Štorije o' spize“ u Splitu' is a direct quote from the source text, which suggests that it is accurate. However, the title is a bit long and may have been truncated or modified in the extraction process.",
+        "The category 'kids' does not seem to match the content of the source text, which appears to be focused on tourism and events in the town of Blato. This could be a reason to lower confidence in the extracted category.",
+        "The venue 'Split' is mentioned in the source text, but it is in the context of a manifestation, which may not be the same as the venue where the event took place. This could be a reason to lower confidence in the extracted venue."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }

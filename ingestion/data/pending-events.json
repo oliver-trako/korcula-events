@@ -42339,6 +42339,44 @@
       ],
       "duplicateMatches": [],
       "status": "needs-review"
+    },
+    {
+      "id": "ai-visit-lumbarda-2026-12-28-be-careful-with-long-holiday-stay",
+      "sourceId": "visit-lumbarda",
+      "sourceUrl": "https://www.visitlumbarda.eu/",
+      "discoveredAt": "2027-01-02T12:26:03.729Z",
+      "extractionMethod": "ai",
+      "event": {
+        "hr": "Oprezno s dugom turističke prostojbe!",
+        "en": "Be Careful with Long Holiday Stay!",
+        "de": "Vorsicht mit der langen Urlaubsreise!",
+        "it": "Attenzione con il lungo periodo di ferie!",
+        "sl": "Opozorilo: dolga turistična odmor!",
+        "fr": "Attention avec la longue période de vacances!",
+        "date": "2026-12-28",
+        "time": "28. prosinca 2026.",
+        "town": "lumbarda",
+        "venue": "Lumbarda",
+        "cats": [
+          "festival"
+        ],
+        "source": "https://www.visitlumbarda.eu/",
+        "extractionMethod": "ai",
+        "id": "ai-visit-lumbarda-2026-12-28-be-careful-with-long-holiday-stay"
+      },
+      "verifierConfidence": 0.8,
+      "verifierConcerns": [
+        "The 'title_hr' and 'title_en' fields appear to be translated versions of the same text, but the 'title_en' field contains the phrase 'Be Careful with Long Holiday Stay!' which is not the exact text from the source page. The source page contains the phrase 'Oprezno s dugom turističke prostojbe!' which is a direct translation of the Croatian title. This discrepancy in the English title may indicate a mistranslation or an incorrect extraction.",
+        "The 'date' field is supported by the source page, but it would be beneficial to confirm that the date is accurate and not a typo.",
+        "The 'time' field is supported by the source page, but it is in a different language and may not be directly comparable to the time format used in other events. This could be a potential issue if the time is not accurately translated or if the format is not compatible with other events.",
+        "The 'venue' and 'town' fields are supported by the source page, but the 'venue' field contains the phrase 'Lumbarda' which is also the name of the town. This could be a potential issue if the venue is not accurately specified or if the town name is not distinct from the venue name.",
+        "The 'cats' field contains the category 'festival', but the source page does not explicitly mention the word 'festival'. This could be a potential issue if the category is not accurately specified or if the source page does not contain the word 'festival'."
+      ],
+      "blockingReasons": [
+        "past-event"
+      ],
+      "duplicateMatches": [],
+      "status": "needs-review"
     }
   ]
 }
